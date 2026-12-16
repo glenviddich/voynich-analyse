@@ -1,0 +1,14 @@
+D3 q,mut=(0.6, 0.5) Abstand 10.7  r=0.583 T=0.295 hap=0.585 loc=1.13 edge=0.137 L=5.03
+D3 q,mut=(0.6, 0.8) Abstand 8.7  r=0.594 T=0.362 hap=0.660 loc=1.35 edge=0.107 L=5.12
+D3 q,mut=(0.7, 0.5) Abstand 12.2  r=0.586 T=0.274 hap=0.548 loc=1.24 edge=0.096 L=5.08
+D3 q,mut=(0.7, 0.8) Abstand 8.5  r=0.597 T=0.353 hap=0.659 loc=1.43 edge=0.076 L=5.24
+D3 q,mut=(0.8, 0.5) Abstand 11.6  r=0.590 T=0.286 hap=0.529 loc=1.70 edge=0.069 L=5.53
+D3 q,mut=(0.8, 0.8) Abstand 10.7  r=0.601 T=0.351 hap=0.628 loc=1.86 edge=0.048 L=5.27
+D3 q,mut=(0.9, 0.5) Abstand 17.8  r=0.595 T=0.260 hap=0.507 loc=1.91 edge=0.036 L=5.39
+D3 q,mut=(0.9, 0.8) Abstand 25.0  r=0.618 T=0.396 hap=0.636 loc=2.81 edge=0.026 L=5.91
+BEST (0.7, 0.8) 8.5
+  Werte  : r=0.597 L=5.239 T=0.353 D=0.172 loc=1.434 hap=0.659 edge=0.076 nxt=0.013 wmi=0.082 
+  Abstand: r=0.8 L=0.9 T=1.3 D=0.5 loc=1.8 hap=0.5 edge=2.3 nxt=0.0 wmi=0.5
+BEST (0.6, 0.8) 8.7
+  Werte  : r=0.594 L=5.125 T=0.362 D=0.178 loc=1.352 hap=0.660 edge=0.107 nxt=0.014 wmi=0.058 
+  Abstand: r=0.8 L=0.7 T=1.4 D=0.7 loc=2.6 hap=0.5 edge=1.2 nxt=0.1 wmi=0.7

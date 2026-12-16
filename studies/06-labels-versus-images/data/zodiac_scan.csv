@@ -1,0 +1,299 @@
+id,schweif,strahlen,brueste,hand,blick,kleid,zuber,krone,notiz
+f70v2.2,j,8,j,H,f,n,j,j,Schleier/Haube; Arme an Brust
+f70v2.3,j,8,j,H,f,n,j,n,Haarknoten; Haende an Brust
+f70v2.4,n,8,j,?,cw,n,j,n,Stern direkt in erhobener Hand
+f70v2.5,j,8,?,?,f,n,j,n,
+f70v2.6,j,7,?,?,f,n,j,?,sichelfoermige Kappe/Nimbus hinter Kopf
+f70v2.7,j,8,j,?,f,n,j,n,
+f70v2.8,n,7,j,?,f,n,j,j,blaue Haube; Stern in erhobener Hand
+f70v2.9,n,8,j,H,cw,n,j,n,Stern in erhobener Hand
+f70v2.10,?,8,j,H,cw,n,j,j,blaue Haube; Hand an Brust/Kinn
+f70v2.11,j,7,j,?,f,n,j,j,blaue Haube
+f70v2.12,j,7,j,H,f,n,j,j,blaue Haube
+f70v2.13,j,6,j,?,f,n,j,j,blaue Haube
+f70v2.14,j,8,?,H,f,?,j,j,blaue Haube; Arm quer ueber Brust
+f70v2.15,j,8,j,H,f,n,j,n,
+f70v2.16,n,8,j,H,f,n,j,n,Stern in erhobener Hand
+f70v2.17,j,8,j,H,cw,n,j,n,
+f70v2.18,n,8,?,H,f,?,j,j,Kapuze/Schleier
+f70v2.19,j,8,j,Z,ccw,n,j,n,Hand auf Zuberrand
+f70v2.20,j,8,j,H,f,n,j,n,beide Arme in die Hueften
+f70v2.22,n,8,?,?,cw,n,j,n,Stern frei; Falz nahe
+f70v2.23,n,8,?,A,f,n,j,n,erhobene offene Hand zum Stern (Stern nicht gehalten)
+f70v2.24,n,7,?,A,f,n,j,n,beide Arme V-foermig erhoben; Stern frei
+f70v2.25,n,6,?,A,ccw,n,j,n,Arm entlang Zuberrand ausgestreckt; Stern frei
+f70v2.26,j,6,j,Z,ccw,n,j,n,haelt Sternstiel mit ausgestrecktem Arm
+f70v2.27,j,6,j,Z,ccw,n,j,n,haelt Sternstiel mit ausgestrecktem Arm
+f70v2.28,n,6,?,Z,f,n,j,j,blaeuliche Haube; Stern frei
+f70v2.29,n,8,j,A,f,n,j,n,erhobene offene Hand zum Stern; andere Hand am Zuber
+f70v2.30,n,8,?,?,?,?,j,n,auf Falz; Gesicht nicht erkennbar (Rueckenansicht?)
+f70v2.31,j,8,j,H,ccw,n,j,n,Sternstiel zur Hand an Bauch
+f70v1.2,j,7,j,?,cw,n,j,n,kurzer Stiel in erhobener Hand
+f70v1.3,n,8,j,H,cw,n,j,n,Stern in erhobener Hand
+f70v1.4,j,8,j,H,f,j,j,?,Mantel mit Punktsaum; Halskette; Schleier?
+f70v1.5,n,8,n,H,cw,j,j,j,Kleid und Haube; Stern in erhobener Hand
+f70v1.6,j,8,n,H,f,j,j,n,Kleid mit Kragen; Arme um Taille
+f70v1.7,j,6,?,H,cw,j,j,j,Kleid; Haube mit rotem Rand; gruener Zuber
+f70v1.8,j,7,?,H,cw,j,j,j,Kleid; Haube; beide Haende in Hueften
+f70v1.9,j,7,j,H,cw,n,j,?,gepunkteter Haarrand/Haube?
+f70v1.10,j,8,?,?,f,j,j,?,gepunktetes Gewand; Halskette; Stiel in erhobener Hand
+f70v1.11,j,8,j,?,f,n,j,j,Schleier mit Knoten; Zuber mit Kreisen
+f70v1.13,?,8,?,?,f,n,j,n,gestreifter Stiel oder Aermel vom Stern zur Schulter
+f70v1.14,j,7,?,?,f,n,j,n,Arme in Zuber
+f70v1.15,j,8,n,H,f,j,j,j,Kapuze und Gewand; Stiel zur Hand an Taille
+f70v1.16,j,7,?,H,ccw,j,j,?,Gewand?; Haarband
+f70v1.17,j,8,?,H,f,?,j,j,Haube/Helm; Halskragen; Haende in Hueften
+f71r.2,j,6,n,?,cw,j,j,j,dunkle Kappe; rotes Kleid; kurzer Stiel in erhobener Hand
+f71r.3,j,7,n,?,f,j,j,j,Schleier; Kleid
+f71r.4,j,8,n,H,f,j,j,n,rotes Kleid; Haarknoten; kurzer Stiel
+f71r.5,j,8,n,?,f,j,j,j,rotbraune Haube; Kleid
+f71r.6,j,8,?,H,f,j,j,?,gruenes Gewand; dunkles Haarband/Kappe?
+f71r.7,j,7,n,?,f,j,j,j,Schleier; rotes Kleid
+f71r.8,j,6,n,?,f,j,j,j,runder Hut; rotes Kleid
+f71r.9,j,7,n,H,cw,j,j,n,gruenes Oberteil
+f71r.10,j,7,n,?,f,j,j,j,Kappe/Hut; rotes Kleid
+f71r.11,j,7,n,?,cw,j,j,?,Haube oder Haar; rotes Kleid
+f71r.13,n,8,n,?,f,j,j,j,roter Hut; Kleid
+f71r.14,j,7,n,?,f,j,j,j,Schleier; rotes Kleid
+f71r.15,n,7,n,H,cw,j,j,j,roter Hut (Fleck); Kleid
+f71r.16,n,8,n,H,f,j,j,n,gruenes Kleid
+f71r.17,n,8,j,?,f,n,j,j,Turban/Kappe mit Knopf
+f71v.2,n,8,n,H,cw,j,j,?,Umriss um Haar (Haube?); rotes Kleid
+f71v.3,j,8,n,?,f,j,j,n,rotes Kleid
+f71v.4,j,8,n,H,f,j,j,j,gruener Hut; rotes Kleid
+f71v.5,j,8,n,?,f,j,j,j,gruener Hut; rotes Kleid
+f71v.6,j,8,n,?,cw,j,j,j,Haube mit Lasche; rotes Kleid
+f71v.7,n,8,n,H,cw,j,j,j,gruene Kappe; rotes Kleid
+f71v.8,?,7,j,?,cw,n,j,n,Hand nahe Stern
+f71v.9,j,7,j,?,f,n,j,n,Stern mit Schweif nach oben
+f71v.10,j,8,?,?,f,j,j,j,Kappe; roter Aermel
+f71v.11,j,8,n,?,f,j,j,n,langes dunkles Haar; rotes Kleid
+f71v.13,j,8,n,?,f,j,j,n,rotes Kleid
+f71v.14,j,8,n,H,f,j,j,j,gruener Hut; rot gestreiftes Kleid; Zuber mit Boegen
+f71v.15,j,7,?,?,f,j,j,n,rot gestreiftes Gewand
+f71v.16,j,8,j,H,f,n,j,j,gruene Haube/Haar
+f71v.17,n,9,n,Z,f,j,j,j,Haube; Hand offen zum Stern (nicht gehalten); Arm auf Zuberrand
+f72r1.2,j,8,j,?,f,n,n,n,stehend; Arm haengt
+f72r1.3,j,8,j,H,f,n,n,n,stehend; auf Falz
+f72r1.4,n,7,j,H,f,n,n,n,stehend; Arm am Oberschenkel
+f72r1.5,n,7,j,H,cw,n,n,n,stehend
+f72r1.6,j,7,j,H,f,n,n,n,stehend
+f72r1.7,j,8,j,A,cw,n,n,n,stehend; freier Arm abgespreizt
+f72r1.8,j,8,j,H,f,n,n,?,stehend; Kapuze/Haarschleier?
+f72r1.9,n,8,j,H,f,n,n,n,stehend
+f72r1.10,j,7,?,H,f,n,n,?,stehend; Haarknoten/Haube?
+f72r1.11,n,7,j,H,f,n,n,n,stehend
+f72r1.13,j,8,?,H,f,?,j,n,Loch im Pergament verdeckt Teile
+f72r1.14,j,10,j,H,f,n,j,n,
+f72r1.15,j,8,j,?,f,n,j,j,gelber Hut
+f72r1.16,n,10,j,H,cw,n,j,n,
+f72r1.17,j,8,?,?,f,n,j,n,
+f72r2.1,?,?,?,?,?,n,n,?,durch Falz/Verfaerbung fast unlesbar
+f72r2.2,j,8,j,H,cw,n,n,n,stehend
+f72r2.3,n,8,j,H,cw,n,n,n,stehend; Stern nahe Hand
+f72r2.4,j,?,j,H,cw,n,n,n,stehend; langer Stiel
+f72r2.5,j,8,j,H,cw,n,n,j,stehend; gepunktete Haube
+f72r2.7,n,8,j,A,f,n,n,n,stehend; freier Arm ausgestreckt
+f72r2.8,n,9,j,H,f,n,n,n,stehend
+f72r2.9,n,8,j,H,f,n,n,n,stehend
+f72r2.10,n,9,j,H,f,n,n,n,stehend; Hand an Brust
+f72r2.11,n,9,j,H,f,n,n,n,stehend
+f72r2.12,j,8,j,A,cw,n,n,n,stehend; freier Arm ausgestreckt
+f72r2.13,n,8,j,H,cw,n,n,n,stehend
+f72r2.14,?,?,j,H,f,n,n,n,stehend; kein Stern erkennbar
+f72r2.15,j,8,j,G,cw,n,n,n,stehend; Arm hinter Ruecken
+f72r2.16,j,8,j,H,f,n,n,n,steht auf rundem Polster/Ring
+f72r2.17,j,7,n,A,cw,j,n,?,Tunika; steht auf Ring; Kopfbedeckung?
+f72r2.18,j,8,n,H,f,j,n,n,Tunika; steht auf Block/Ring
+f72r2.19,j,8,n,H,f,j,n,n,langes Kleid; Zuordnung unsicher (im Scan 7 Figuren 06:00-09:15 fuer 6 Listenplaetze; Figur bei ca. 08:15 im Kleid nicht zugeordnet)
+f72r2.20,n,7,j,A,cw,n,n,n,stehend; Zuordnung unsicher
+f72r2.21,n,7,?,S,cw,n,n,n,stehend; beide Haende am Stern; Zuordnung unsicher; Falzverfaerbung
+f72r2.23,n,7,j,H,f,n,n,j,gepunktete Haube/Haarband; stehend
+f72r2.24,n,8,j,H,f,n,n,n,stehend
+f72r2.25,n,7,j,H,f,n,n,n,Hand offen nahe Stern
+f72r2.26,n,?,j,H,f,n,n,n,Stern frei schwebend
+f72r2.27,n,8,j,H,cw,n,n,n,stehend
+f72r2.28,n,7,?,H,cw,n,n,n,stehend
+f72r2.29,n,7,?,H,f,n,n,n,Stern am Kopf
+f72r2.30,n,7,j,H,f,n,n,n,Stern am Gesicht
+f72r2.31,n,8,?,H,cw,n,n,n,Hand offen zum Stern
+f72r3.2,j,8,j,H,f,n,n,n,stehend
+f72r3.3,j,9,j,H,f,n,n,n,stehend
+f72r3.4,n,8,?,H,f,n,n,n,stehend; Stern frei neben Kopf
+f72r3.5,n,8,?,H,cw,n,n,n,stehend
+f72r3.6,j,8,?,?,?,n,n,?,von Falz/Verfaerbung verdeckt
+f72r3.7,j,9,j,H,f,n,n,n,stehend
+f72r3.8,j,8,j,A,cw,n,n,n,stehend; freier Arm nach hinten gestreckt; undeutlich
+f72r3.9,j,7,j,?,cw,n,n,n,stehend
+f72r3.10,j,7,j,H,cw,n,n,n,stehend
+f72r3.11,?,?,j,?,f,n,n,n,kein Stern erkennbar
+f72r3.12,j,8,?,?,cw,n,n,n,stehend; undeutlich
+f72r3.13,j,7,?,?,cw,n,n,n,stehend; undeutlich (Falz); oberhalb 08:15-09:15 zusaetzliche kopfstehende Figuren ausserhalb des Bandes nicht kodiert
+f72r3.15,j,9,j,H,f,n,n,n,stehend
+f72r3.16,n,8,?,H,f,n,n,n,stehend
+f72r3.17,n,7,?,H,cw,n,n,n,stehend
+f72r3.18,?,?,?,?,?,n,n,?,von Falz/Fleck verdeckt
+f72r3.19,j,9,?,?,?,n,n,n,stehend; blass
+f72r3.20,?,?,j,?,cw,n,n,n,kein Stern erkennbar; auf Ringlinie
+f72r3.21,j,9,?,A,cw,n,n,n,stehend; freier Arm nach hinten
+f72r3.22,j,9,j,H,cw,n,n,n,stehend
+f72r3.23,j,9,j,H,f,n,n,n,stehend; Haarknoten
+f72r3.24,n,8,?,?,cw,n,n,n,Stern frei; undeutlich
+f72r3.25,n,7,?,H,ccw,n,n,n,haelt Stern auf ccw-Seite
+f72r3.27,n,8,j,H,f,n,n,n,stehend
+f72r3.28,n,8,j,H,f,n,n,n,stehend
+f72r3.29,n,9,?,H,cw,n,n,n,stehend
+f72r3.30,j,9,j,H,f,n,n,j,Zackenkrone
+f72r3.31,j,8,?,H,cw,n,n,n,stehend
+f72r3.32,j,8,j,H,cw,n,n,n,stehend
+f72r3.33,n,8,?,H,cw,n,n,?,Haarknoten/Haube?
+f72v3.2,?,?,?,?,?,n,n,?,durch Falz/Gutter verdeckt; Figur nicht sicher erkennbar
+f72v3.3,j,8,j,?,cw,n,n,n,blass
+f72v3.4,j,8,j,?,cw,n,n,n,blass
+f72v3.5,j,8,j,H,f,n,n,n,stehend
+f72v3.6,j,8,?,H,cw,n,n,n,langes Haar
+f72v3.7,j,8,j,A,cw,n,n,n,freier Arm zum Kopf erhoben
+f72v3.8,j,7,j,?,cw,n,n,n,langes Haar
+f72v3.9,j,?,?,H,f,n,n,n,Hand in Hueft
+f72v3.10,j,?,?,?,?,n,n,n,blass/verwischt
+f72v3.11,j,8,j,?,?,n,n,n,blass/verwischt
+f72v3.12,j,8,j,H,f,n,n,n,blass
+f72v3.13,j,8,?,H,cw,n,n,n,langes Haar
+f72v3.14,j,?,j,A,f,n,n,n,blass
+f72v3.15,?,?,?,?,?,n,n,?,Fleck; kein Stern erkennbar
+f72v3.16,j,8,?,?,cw,n,n,n,blass; nahe Falz
+f72v3.17,j,8,j,?,cw,n,n,n,
+f72v3.18,j,8,j,?,cw,n,n,n,
+f72v3.19,j,8,j,?,cw,n,n,n,
+f72v3.21,j,7,j,H,cw,n,n,n,langes Haar
+f72v3.22,j,7,j,?,?,n,n,n,
+f72v3.23,j,8,j,H,cw,n,n,n,langes Haar; Arm quer ueber Koerper
+f72v3.24,j,8,j,H,cw,n,n,n,
+f72v3.25,j,8,j,A,cw,n,n,n,freier Arm zum Kopf erhoben
+f72v3.26,j,8,j,?,cw,n,n,j,rote Zackenkrone; kniend
+f72v3.27,j,8,j,?,cw,n,n,n,
+f72v3.28,j,8,j,?,cw,n,n,n,langes Haar
+f72v3.29,j,8,j,A,f,n,n,n,freier Arm seitlich ausgestreckt
+f72v3.30,?,?,?,?,?,n,n,?,Flecken; sehr blass
+f72v3.31,?,?,?,?,?,n,n,?,Flecken/Falz; sehr blass
+f72v3.32,?,?,?,?,?,n,n,?,Flecken/Falz; sehr blass
+f72v2.2,j,8,?,?,cw,n,n,n,
+f72v2.3,j,7,?,?,cw,n,n,n,
+f72v2.4,j,7,j,H,cw,n,n,n,dunkler Haarschopf
+f72v2.5,j,8,j,?,f,n,n,n,
+f72v2.6,j,8,j,?,f,n,n,n,
+f72v2.7,j,?,j,?,f,n,n,n,
+f72v2.8,?,?,?,?,?,n,n,?,unter Falz; sehr blass
+f72v2.9,?,?,?,?,?,n,n,?,unter Falz; sehr blass (weitere blasse Linien bei ca. 03:25 nicht als Figur gewertet)
+f72v2.10,j,?,j,?,cw,n,n,n,blass
+f72v2.11,j,8,j,?,cw,n,n,n,
+f72v2.12,j,8,j,?,cw,n,n,n,dunkler Haarumriss
+f72v2.13,n,7,j,H,cw,n,n,n,offene Hand zum Stern; kein Stiel sichtbar
+f72v2.14,j,?,j,?,f,n,n,n,dunkles lockiges Haar
+f72v2.15,j,8,j,H,f,n,n,n,langes Haar
+f72v2.16,j,8,j,H,f,n,n,n,dunkles lockiges Haar
+f72v2.17,?,?,j,?,?,n,n,n,blass
+f72v2.18,j,8,j,?,cw,n,n,n,
+f72v2.19,j,7,j,?,cw,n,n,n,
+f72v2.21,n,8,?,?,cw,n,n,n,Arm im Bogen unter Stern
+f72v2.22,j,8,j,H,cw,n,n,n,
+f72v2.23,j,7,j,A,cw,n,n,n,langes Haar
+f72v2.24,?,?,j,H,f,n,n,n,kein eigener Stern erkennbar
+f72v2.25,j,8,?,H,cw,n,n,n,
+f72v2.26,j,8,j,?,cw,n,n,?,dunkler gewellter Haarumriss (Haube?)
+f72v2.27,j,7,j,?,cw,n,n,n,
+f72v2.28,j,8,j,?,cw,n,n,n,langes Haar
+f72v2.29,j,8,j,A,cw,n,n,n,
+f72v2.30,j,8,j,?,f,n,n,n,dunkles lockiges Haar
+f72v2.31,j,8,?,?,cw,n,n,n,
+f72v2.32,j,8,j,H,cw,n,n,n,
+f72v1.2,?,?,j,?,cw,n,n,n,blass
+f72v1.3,j,8,j,H,cw,n,n,n,
+f72v1.4,j,8,j,A,cw,n,n,n,freier Arm nach hinten unten gestreckt
+f72v1.5,j,8,j,H,cw,n,n,n,
+f72v1.6,j,7,j,H,cw,n,n,n,
+f72v1.7,?,8,j,H,cw,n,n,n,
+f72v1.8,j,8,j,?,cw,n,n,j,Krone mit Kreuz
+f72v1.9,j,8,j,H,cw,n,n,?,dunkler Haarumriss/Haube?
+f72v1.10,j,8,j,?,cw,n,n,n,
+f72v1.11,j,8,j,H,cw,n,n,n,
+f72v1.12,j,8,j,H,cw,n,n,n,
+f72v1.13,j,8,j,H,cw,n,n,j,Hut mit Krempe
+f72v1.14,j,8,j,H,cw,n,n,n,Arm in Hueft gestemmt
+f72v1.15,?,8,?,?,cw,n,n,n,Tintenfleck
+f72v1.16,j,8,j,?,cw,n,n,n,langes Haar
+f72v1.17,j,9,j,?,cw,n,n,n,
+f72v1.18,j,8,j,?,cw,n,n,n,
+f72v1.19,j,8,j,H,cw,n,n,n,
+f72v1.20,j,8,j,H,cw,n,n,?,perlenbesetztes Haarband (Diadem?)
+f72v1.21,?,8,j,?,cw,n,n,n,dunkles lockiges Haar
+f72v1.23,j,8,j,A,cw,n,n,n,freier Arm nach hinten ausgestreckt
+f72v1.24,j,7,j,H,cw,n,n,n,Stern blau-gruen
+f72v1.25,?,7,j,A,cw,n,n,n,freie Hand am Kopf; Stern blau-gruen
+f72v1.26,?,8,j,H,cw,n,n,n,Stern blau-gruen
+f72v1.27,j,8,j,H,cw,n,n,n,
+f72v1.28,n,8,j,A,cw,n,n,n,offene Hand unter Stern; freier Arm nach unten gestreckt; Loch im Pergament bei ca. 02:30 davor
+f72v1.29,?,8,j,H,cw,n,n,?,dunkler gewellter Haarumriss
+f72v1.30,j,8,j,H,cw,n,n,n,
+f72v1.31,j,7,j,H,cw,n,n,?,perlenartiger Haarumriss
+f72v1.32,j,7,j,H,cw,n,n,n,
+f73r.1,n,8,j,H,cw,n,n,?,perlenartiger Haarkranz (Diadem?); offene Hand unter Stern
+f73r.2,n,8,j,?,cw,n,n,n,offene Hand unter Stern; anderer Arm haengt
+f73r.3,n,8,j,H,f,n,n,?,perlenartiger Haarkranz (Diadem?); offene Hand unter Stern
+f73r.4,n,8,j,A,cw,n,n,n,gebeugt; Arm nach hinten ausgestreckt
+f73r.6,j,8,j,?,cw,n,n,n,
+f73r.7,n,8,j,H,f,n,n,n,offene Hand unter Stern; dunkles Haar
+f73r.8,?,8,j,?,cw,n,n,n,
+f73r.9,n,7,j,?,f,n,n,n,offene Hand unter Stern; dunkler Haarumriss
+f73r.10,j,7,j,H,f,n,n,n,
+f73r.11,?,8,j,H,cw,n,n,n,
+f73r.12,?,9,j,H,cw,n,n,n,
+f73r.13,j,8,j,?,cw,n,n,n,
+f73r.14,?,8,j,A,cw,n,n,n,freier Arm nach hinten ausgestreckt
+f73r.15,?,8,j,H,f,n,n,?,perlenartiger Haarkranz (Diadem?)
+f73r.16,j,8,j,?,cw,n,n,n,
+f73r.17,j,7,j,?,cw,n,n,n,
+f73r.18,j,8,j,?,cw,n,n,n,langer Arm
+f73r.19,j,8,j,A,cw,n,n,n,freier Arm nach hinten ausgestreckt
+f73r.20,j,8,j,H,cw,n,n,n,
+f73r.21,j,8,j,H,cw,n,n,n,
+f73r.23,?,8,j,A,cw,n,n,n,freier Arm nach unten/hinten
+f73r.24,?,8,j,H,f,n,n,n,dunkler Haarumriss
+f73r.25,j,8,j,?,cw,n,n,n,
+f73r.26,j,8,j,?,cw,n,n,n,
+f73r.27,j,7,j,?,cw,n,n,n,kleiner Stern
+f73r.28,?,?,j,?,cw,n,n,n,blass
+f73r.29,?,8,j,?,cw,n,n,n,blass
+f73r.30,?,7,j,?,cw,n,n,n,
+f73r.31,?,7,j,?,cw,n,n,n,dunkles Haar
+f73r.32,j,7,j,?,cw,n,n,n,
+f73v.1,j,8,j,?,cw,n,n,n,sehr blass
+f73v.2,j,8,j,H,cw,n,n,n,Hand in Hueft
+f73v.3,j,8,j,?,f,n,n,n,langes Haar; Zuordnung des Sterns unsicher
+f73v.4,j,6,j,H,cw,n,n,n,langer Stiel zum ausgestreckten Arm
+f73v.6,j,8,j,A,cw,n,n,n,Arm weit zum Stern ausgestreckt (langer Stiel)
+f73v.7,?,8,j,?,cw,n,n,n,Hand am Stern
+f73v.8,?,8,j,A,f,n,n,j,Haube/Kopftuch; Arm ueber Kopf erhoben
+f73v.9,?,8,j,?,cw,n,n,n,blass
+f73v.10,?,8,j,?,cw,n,n,?,schwarzer perlenartiger Haarkranz (Diadem?); langes Haar
+f73v.11,j,8,j,?,cw,n,n,n,Arm zum Stern ausgestreckt
+f73v.12,j,8,j,?,cw,n,n,n,Arm zum Stern ausgestreckt
+f73v.13,?,7,j,H,f,n,n,?,dunkler geflochtener Haarumriss (Haube?)
+f73v.14,j,8,j,?,cw,n,n,n,
+f73v.15,?,8,j,H,cw,n,n,n,blass
+f73v.16,?,8,j,?,cw,n,n,n,blass
+f73v.17,?,7,j,?,cw,n,n,n,blass
+f73v.18,?,?,j,?,f,n,n,n,Stern von gruenem Fleck verdeckt
+f73v.19,?,?,j,H,cw,n,n,n,Arm in Hueft; Stern nicht sicher zuordenbar
+f73v.20,j,7,j,?,cw,n,n,n,
+f73v.21,j,8,j,?,f,n,n,?,dunkles lockiges Haar/Haarkranz
+f73v.23,j,8,j,?,cw,n,n,n,
+f73v.24,?,8,j,?,cw,n,n,n,langes Haar
+f73v.25,?,8,j,?,cw,n,n,n,
+f73v.26,j,8,j,?,cw,n,n,n,
+f73v.27,?,?,j,?,cw,n,n,n,Stern undeutlich
+f73v.28,?,8,j,?,cw,n,n,n,liegend/geneigt
+f73v.29,j,8,j,A,cw,n,n,n,Arm zum Stern ausgestreckt
+f73v.30,?,8,j,?,cw,n,n,n,Fleck
+f73v.31,?,8,j,?,?,n,n,n,gruener Fleck
+f73v.32,?,8,j,A,cw,n,n,n,freier Arm nach hinten

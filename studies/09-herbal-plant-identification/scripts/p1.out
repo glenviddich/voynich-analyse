@@ -1,0 +1,33 @@
+
+== alle: n=122 Seiten
+  Verteilung teile: {2: 7, 3: 94, 4: 18, 5: 3}
+  Verteilung komp: {0: 61, 1: 53, 2: 6, 3: 2}
+  Verteilung komp_ow: {0: 99, 1: 20, 2: 3}
+  H1 teile~Absätze: rho=-0.021 p(einseitig, Perm. in A/B)=0.6114
+  H1 teile~Wörter: rho=+0.163 p(einseitig, Perm. in A/B)=0.0137
+  H1 teile~Zeilen: rho=+0.144 p(einseitig, Perm. in A/B)=0.0249
+  H2 Wörter komp>=1 (n=61, Median 91) vs komp=0 (n=61, Median 85): p=0.0613
+  partiell teile~Absätze | Zeilen: -0.072
+  Absätze je Seite: Median 2, teile Median 3; Gleichstand par==teile: 26/122
+
+== ohne unsicher: n=119 Seiten
+  Verteilung teile: {2: 7, 3: 92, 4: 17, 5: 3}
+  Verteilung komp: {0: 61, 1: 50, 2: 6, 3: 2}
+  Verteilung komp_ow: {0: 97, 1: 19, 2: 3}
+  H1 teile~Absätze: rho=-0.021 p(einseitig, Perm. in A/B)=0.5982
+  H1 teile~Wörter: rho=+0.154 p(einseitig, Perm. in A/B)=0.0136
+  H1 teile~Zeilen: rho=+0.150 p(einseitig, Perm. in A/B)=0.0258
+  H2 Wörter komp>=1 (n=58, Median 90) vs komp=0 (n=61, Median 85): p=0.0707
+  partiell teile~Absätze | Zeilen: -0.075
+  Absätze je Seite: Median 2, teile Median 3; Gleichstand par==teile: 25/119
+
+== nur 1 Pflanze, sicher: n=114 Seiten
+  Verteilung teile: {2: 7, 3: 90, 4: 15, 5: 2}
+  Verteilung komp: {0: 61, 1: 47, 2: 5, 3: 1}
+  Verteilung komp_ow: {0: 95, 1: 17, 2: 2}
+  H1 teile~Absätze: rho=-0.057 p(einseitig, Perm. in A/B)=0.7453
+  H1 teile~Wörter: rho=+0.124 p(einseitig, Perm. in A/B)=0.0349
+  H1 teile~Zeilen: rho=+0.114 p(einseitig, Perm. in A/B)=0.0580
+  H2 Wörter komp>=1 (n=53, Median 89) vs komp=0 (n=61, Median 85): p=0.1015
+  partiell teile~Absätze | Zeilen: -0.099
+  Absätze je Seite: Median 2, teile Median 3; Gleichstand par==teile: 25/114

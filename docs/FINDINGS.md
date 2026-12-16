@@ -1,0 +1,81 @@
+# Findings
+
+Summary of all results in this repository, grouped by strength of evidence. Numbers are copied from
+the study reports; follow the links for methods, controls and caveats. Status labels are explained in
+[`PUBLICATION-STATUS.md`](PUBLICATION-STATUS.md).
+
+**Nothing has been deciphered, and no study here claims a reading.**
+
+Legend: **established** = pre-registered or replicated, controls passed, p < 0.005 where a test
+applies · **provisional** = depends on an open check (usually human image coding) · **negative** = a
+hypothesis tested with adequate power and rejected · **undecidable** = test ran but lacked power or
+controls failed.
+
+## A. Text structure
+
+| # | Finding | Key numbers | Status | Study |
+|---|---|---|---|---|
+| A1 | Line-initial first glyph avoids the first glyph of the line above | O/E 0.52, p 0.002; only the first glyph; absent in Latin/German on the same layout | established (partly prior work: tavie/Stafford 2024) | [04](../studies/04-line-initial-glyphs/) |
+| A2 | About one line start in five is "extra glyph + ordinary word" | Δπ 0.199 [0.171; 0.228], null max 0.026; carriers y/o/d/t/s, never q | established (pre-registered; extends Timm 2014) | [04](../studies/04-line-initial-glyphs/) |
+| A3 | First-glyph sequence down the page is directed and closes a cycle d/o → q → y/ch/sh → d/o | C = 47 vs null −5.8, p < 0.0001 on untouched pairs; power 82 %, false alarm 0.4 % | established (pre-registered replication; direction partly prior work: tavie 2024, Anton 2021) | [04](../studies/04-line-initial-glyphs/) |
+| A4 | Rigidity of word building (h2/h1) is lower than any generator or language; it is concentrated in frequent words and nearly fixed word endings | Voynich 0.556 (A 0.558, B 0.515); generators 0.61–0.65; languages ≥ 0.73 | established (descriptive) | [02](../studies/02-zodiac-ciphers-and-word-formation/) |
+| A5 | Spaces do not behave like word boundaries of syllable languages | within/across coherence 0.91 vs 1.5–2.7 in 16 languages | established (descriptive; consistent with Rozanova & Temerev 2026) | [02](../studies/02-zodiac-ciphers-and-word-formation/) |
+| A6 | Local similarity lives in the frequent core vocabulary | near copies: Voynich median frequency rank 39 vs model D 171 | established (descriptive) | [03](../studies/03-channel-search-and-generators/) |
+| A7 | Chunaev's "edited copies" measure vocabulary density, not local copying; Voynich repeats locally less than 13 languages; the line-edge effect is a word-form property (rare words + extra glyph) | edit mass 0.381 → 0.417 after shuffling; Δgain 0.49 vs ≥ 1.06; line start −0.106 → −0.011 within frequency classes | preliminary | [12](../studies/12-chunaev-copy-metrics/) |
+| A8 | Quire beats illustration chapter in text similarity | nearest neighbour 84 % → 55 % without same quire; 163 of 179 same-quire pairs more similar | established (descriptive; consistent with Sterneck et al. 2021) | [02](../studies/02-zodiac-ciphers-and-word-formation/) |
+| A9 | At most weak vertical copying from the line above (~2 % of copies), only in B hands | V_phys 1.072 [1.003; 1.143] | undecidable formally (controls biased) | [05](../studies/05-vertical-copying-and-page-seams/) |
+| A10 | Remaining S2 excess against model G occurs almost only in Currier B | 25/25 channels in B vs 2/25 in A | **internal, not for publication** (relaxed null, controls < 90 %) | [03](../studies/03-channel-search-and-generators/) |
+
+## B. Labels and images
+
+| # | Finding | Key numbers | Status | Study |
+|---|---|---|---|---|
+| B1 | Labels are their own word class: o-heavy, single-occurrence forms; no draw model from running text matches them | hapax 79.6 % vs 65.6 %; o-initial 77 % vs ≤ 38 % | established (largely prior work: Zandbergen, Schwartz 2026) | [06](../studies/06-labels-versus-images/) |
+| B2 | "o/ot/ok + word without o/q initial" reproduces all six label metrics in zodiac and pharma | 6/6 in both sections (prefix distribution fitted) | exploratory | [06](../studies/06-labels-versus-images/) |
+| B3 | The o-prefix of labels is label-specific, not predicted by running text | pharma real 52.6 % vs predicted 28.3 % (bound 33.3) | established (pre-registered) | [07](../studies/07-label-o-prefix/) |
+| B4 | In running text o- is a joining phenomenon (depends on the previous word's ending) | joint 4.5 % deviance, p 0.0005, survives removal of line starts | established | [07](../studies/07-label-o-prefix/) |
+| B5 | chol-family words are rarer on herbal pages with an alien root | 5.87 vs 8.63 per 100 words, p 0.0028 | **provisional** — passed its final pre-registered test, but same pages as Oct. 2026 and AI coders only | [10](../studies/10-chol-doubling-and-root-feature/) |
+| B6 | Zodiac labels: 30 per sign; label drift across signs that the ring text does not share | ot- 50–80 % → 7–27 %; p 0.002 | established (descriptive) | [02](../studies/02-zodiac-ciphers-and-word-formation/) |
+
+## C. Negative results (hypotheses rejected with adequate power)
+
+| # | Rejected | Key numbers | Study |
+|---|---|---|---|
+| C1 | Pharma labels name what they are drawn next to | jar vs plant part AUC 0.642 (p 0.029, detection 97 %); plant-part type max z 1.46, p 0.61 | [06](../studies/06-labels-versus-images/) |
+| C2 | Pharma label recurs in its own paragraph | 4 own vs 9.8 foreign, detection 93 % | [06](../studies/06-labels-versus-images/) |
+| C3 | Zodiac label stems recur in the ring text of their page | 38 vs 37.6, detection 100 % | [07](../studies/07-label-o-prefix/) |
+| C4 | Zodiac nymph features (head, gaze) couple with label form | p 0.74; label twins p 0.54 | [08](../studies/08-zodiac-figure-coding/) (**provisional**) |
+| C5 | Herbal drawing = recipe (one paragraph per drawn part) | rho −0.02, p 0.61 | [09](../studies/09-herbal-plant-identification/) |
+| C6 | chol doubling linked to alien root | omnibus p 0.60, detection 87 % at ratio 3 | [10](../studies/10-chol-doubling-and-root-feature/) |
+| C7 | Readable text in ~150 feature channels; dense feature ciphers of type P1a/P1b in Currier A | dictionary coverage = shuffle level; detection 90–100 % | [03](../studies/03-channel-search-and-generators/) |
+| C8 | Simple, homophonic, Polybius, transposition, sorting, gematria, notae ciphers and their combinations; vowel-less writing + 1:1 cipher | each fails on length, near copies, density or rigidity | [02](../studies/02-zodiac-ciphers-and-word-formation/) |
+| C9 | Separate key or code book per scribe/quire | > 80 % shared vocabulary; no unit-specific alphabet | [02](../studies/02-zodiac-ciphers-and-word-formation/) |
+| C10 | Two-key nomenclator (Arabic/Hebrew/Latin) | local copying ≤ 1.20 vs 1.64; edge MI ≤ 0.04 vs 0.15 | [02](../studies/02-zodiac-ciphers-and-word-formation/) |
+| C11 | Degree numbers 1–30 in zodiac labels | identical labels repeat within a sign (z 2.1–3.8) | [02](../studies/02-zodiac-ciphers-and-word-formation/) |
+| C12 | Brindley's ring pattern (-ey inner, -al outer) | if anything reversed | [08](../studies/08-zodiac-figure-coding/) |
+| C13 | 17 further hypotheses from the October survey (substitution, shorthand, grille, syllabary, Llull, …) | see legacy report | [legacy](../legacy/2026-10-initial-survey/) |
+| C14 | Simple and homophonic word codes (k = 1–16 homophones) | no k matches exact, edit and locality together | [12](../studies/12-chunaev-copy-metrics/) |
+
+## D. Models
+
+| # | Finding | Study |
+|---|---|---|
+| D1 | Model D (word copying + boundary rule) matches edge coupling, single forms and local copying at once (distance 7.8) — but describes rather than explains | [02](../studies/02-zodiac-ciphers-and-word-formation/), [03](../studies/03-channel-search-and-generators/) |
+| D2 | No model of the family D/D2/E/F/G reproduces surface statistics, long-range structure and rigidity together | [03](../studies/03-channel-search-and-generators/) |
+| D3 | All our generators fail Ou's word-length and character-entropy metrics (0–2/8) and Chunaev's copy metrics (half-life 42–60 vs 236 tokens) | [11](../studies/11-ou-statistical-turing-test/), [12](../studies/12-chunaev-copy-metrics/) |
+| D4 | Model H (global variation + short variant echoes, no exact local copying) matches Voynich's locality and line start; Chunaev distance 10.7 vs ~27–33 for D/G; still misses line end, long-range drift and rigidity | [12](../studies/12-chunaev-copy-metrics/) |
+
+## E. Critique of published work
+
+| # | Finding | Status | Study |
+|---|---|---|---|
+| E1 | Ou's Statistical Turing Test replicates exactly, but its "Zipf anomaly" is an estimation artefact, M8 is inert, L7 is not GPT-2, L2 is not a Cardan grille; corrected, L8b passes 8/8 | **publication candidate, not peer-reviewed** | [11](../studies/11-ou-statistical-turing-test/) |
+| E2 | Chunaev's edit mass is not local; line-edge effect is a word-form property | preliminary | [12](../studies/12-chunaev-copy-metrics/) |
+| E3 | Layfield & Davis's reorderings of quires 13 and 20 are not supported by page-seam similarity | undecidable (seam signal thin) | [05](../studies/05-vertical-copying-and-page-seams/) |
+| E4 | The preprint's o[tk]…al label pattern (12.7 % vs 0 %) does not reproduce on ZL 3b (5.0 % vs 1.3 %) | exploratory | [07](../studies/07-label-o-prefix/) |
+
+## Caveat common to all image-based results
+
+Every image coding in this repository was done by AI models (Claude instances; Kimi and Gemini in
+the October survey). Agreement between two instances of the same model may overstate reliability.
+No human coding has been completed yet.

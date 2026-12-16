@@ -1,0 +1,26 @@
+{
+ "n_paare": [
+  1199,
+  656,
+  108
+ ],
+ "OE_uu": 0.506710863968351,
+ "OE_gemischt": 0.3953078491847959,
+ "OE_mm": 1.2889929456581526,
+ "D": -0.7822820816898016,
+ "p": 0.9885057471264368,
+ "D_null_mittel": -0.4721268891940197,
+ "D_null_995": -0.16170976917884494,
+ "OE_Null_in_Markklasse": {
+  "uu": 0.47519252579344173,
+  "gemischt": 0.5140787533938334,
+  "mm": 0.8297738758365435
+ },
+ "bestaetigt": false,
+ "n_markiert": 951,
+ "n_pool": 4146,
+ "positiv2_trefferquote": 0.17,
+ "positiv2_D_median": 0.8373722375902246,
+ "positiv2_p_median": 0.03798100949525238,
+ "urteil": "nicht entscheidbar (Positiv 2 < 90 %)"
+}

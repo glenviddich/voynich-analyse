@@ -1,0 +1,4 @@
+D-Kontrollen V_phys: Mittel 0.986 sd 0.028 min 0.935 max 1.035; Voynich 1.072 -> v ≈ 0.024
+z-Wert Voynich gegen D-Verteilung: 3.0
+D-2D v=0.024: Abstand 7.70 | r=0.643 L=5.184 T=0.355 D=0.194 loc=1.724 hap=0.645 edge=0.146 nxt=0.019 wmi=0.162
+D-2D v=0.000: Abstand 9.52 | r=0.654 L=5.440 T=0.373 D=0.193 loc=1.747 hap=0.648 edge=0.146 nxt=0.023 wmi=0.178

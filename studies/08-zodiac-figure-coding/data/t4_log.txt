@@ -1,0 +1,60 @@
+B1 p_gesamt 0.73865 max_z 1.25
+PK kopf an 0.6 1.0
+PK kopf an 0.7 1.0
+PK kopf an 0.8 1.0
+PK kopf aus 0.6 1.0
+PK kopf aus 0.7 1.0
+PK kopf aus 0.8 1.0
+PK blick an 0.6 1.0
+PK blick an 0.7 1.0
+PK blick an 0.8 1.0
+PK blick aus 0.6 1.0
+PK blick aus 0.7 1.0
+PK blick aus 0.8 1.0
+NEG 2 / 200
+B2 {'zwillingspaare': 99, 'vergleichspaare': 1744, 'beobachtet': 0.0092, 'null_mittel': 0.0137, 'p': 0.54289, 'status': 'bestaetigend'}
+{
+ "zugelassen": [
+  "kopf",
+  "blick"
+ ],
+ "n": 298,
+ "seed": 20261127,
+ "schnell": false,
+ "positivkontrolle": {
+  "kopf": {
+   "an_0.6": 1.0,
+   "an_0.7": 1.0,
+   "an_0.8": 1.0,
+   "aus_0.6": 1.0,
+   "aus_0.7": 1.0,
+   "aus_0.8": 1.0,
+   "kleinste_treue_90": 0.6
+  },
+  "blick": {
+   "an_0.6": 1.0,
+   "an_0.7": 1.0,
+   "an_0.8": 1.0,
+   "aus_0.6": 1.0,
+   "aus_0.7": 1.0,
+   "aus_0.8": 1.0,
+   "kleinste_treue_90": 0.6
+  }
+ },
+ "negativkontrolle": {
+  "laeufe": 200,
+  "anschlaege": 2,
+  "quote": 0.01,
+  "ok": true
+ },
+ "B2": {
+  "zwillingspaare": 99,
+  "vergleichspaare": 1744,
+  "beobachtet": 0.0092,
+  "null_mittel": 0.0137,
+  "p": 0.54289,
+  "status": "bestaetigend"
+ },
+ "urteil_B1": "nein",
+ "urteil_B2": "nein"
+}

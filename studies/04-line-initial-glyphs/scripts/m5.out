@@ -1,0 +1,39 @@
+{
+ "T4": {
+  "n": 1963,
+  "S": 148.4693294482835,
+  "S_null_mittel": 70.33144104648855,
+  "S_null_995": 97.0066292154539,
+  "p": 0.0004997501249375312,
+  "bestaetigt": true,
+  "staerkste_asymmetrien": [
+   "d->q: 104 / 56",
+   "o->q: 104 / 59",
+   "q->y: 57 / 29",
+   "ch->q: 24 / 48",
+   "d->t: 45 / 22",
+   "d->y: 49 / 81",
+   "o->s: 27 / 11",
+   "q->sh: 44 / 25",
+   "d->sh: 31 / 17",
+   "sh->y: 14 / 23"
+  ],
+  "positiv3_trefferquote": 1.0,
+  "urteil": "gerichtete Folge bestätigt"
+ },
+ "MI_Zeilennummer": {
+  "n": 2650,
+  "MI_bit": 0.0788,
+  "null_mittel": 0.0419,
+  "p": 0.0004997501249375312
+ },
+ "Dreier_I(a;c|b)": {
+  "n_dreier": 1458,
+  "n_ketten": 505,
+  "bit": 0.4717,
+  "markov1_mittel": 0.3784,
+  "markov1_sd": 0.0208,
+  "p_groesser": 0.000999000999000999,
+  "p_kleiner": 1.0
+ }
+}

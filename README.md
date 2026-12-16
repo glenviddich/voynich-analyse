@@ -1,72 +1,93 @@
-# Voynich-Analyse
+# Voynich Manuscript – statistical studies
 
-Statistische Untersuchung des Voynich-Manuskripts (Beinecke MS 408), Oktober 2026. Denis Reiss mit Claude (Anthropic) als Analysewerkzeug.
+Quantitative, mostly pre-registered studies of the text of the Voynich Manuscript (Beinecke MS 408):
+word formation, copying, line structure, labels versus images, and replications of recent published
+work. Author: Denis Reiss, with Claude (Anthropic) as analysis tool. Started October 2026.
 
-**Entschlüsselt ist nichts.** Dieses Repository enthält die Skripte, Bewertungsdaten und Transkriptionen, mit denen sich die Befunde in `docs/` nachrechnen lassen.
+> **Nothing has been deciphered.** This repository does not propose a reading. It reports which
+> generating mechanisms and cipher families are compatible with measured statistics and which are
+> not, with methods, controls and code. **None of it is peer-reviewed;** every finding carries a
+> status (see [`docs/PUBLICATION-STATUS.md`](docs/PUBLICATION-STATUS.md)).
 
-## Stand (4. Oktober 2026)
+## Key results
 
-Vier Befunde mit Kontrollen, Details und Zahlen in `docs/Gesamtbericht.md` (Abschnitt „Stand und nächste Schritte") und `docs/Preprint-Entwurf.md`:
+- **Line starts follow their own rules.** The first glyph of a line avoids the first glyph of the
+  line above (O/E 0.52); about one line start in five is an extra glyph (y, o, d, t, s – never q)
+  plus an ordinary word; the first-glyph sequence down a page rotates in a direction
+  d/o → q → y/ch/sh → d/o, confirmed on untouched line pairs (p < 0.0001). Partly anticipated by
+  Timm 2014, Anton 2021 and Stafford 2024. → [study 04](studies/04-line-initial-glyphs/)
+- **Labels are a separate word class without detectable reference to the drawn object.** Pharma
+  labels do not distinguish jars from plant parts, do not recur in their paragraph and carry no trace
+  of the plant-part type (detection power > 90 %). The o-prefix is label-specific. →
+  [studies 06–08](studies/06-labels-versus-images/)
+- **Ou's "Statistical Turing Test" (2026) replicates exactly but rests on construction errors**: its
+  Zipf anomaly is an estimation artefact and the Currier metric is inert; corrected, an existing
+  model passes all 8 metrics. → [study 11](studies/11-ou-statistical-turing-test/)
+- **Copying is not what makes Voynich special.** Chunaev's "edited copies" measure how densely the
+  vocabulary is packed with one-glyph variants, not local copying; Voynich repeats locally *less*
+  than 13 languages; the line-edge effect comes from rare word forms. Simple and homophonic word codes
+  are ruled out by these metrics. → [study 12](studies/12-chunaev-copy-metrics/)
+- **No readable channel and no tested cipher family fits.** ~150 feature channels, historical
+  ciphers alone and combined, vowel-less writing, per-scribe keys and a two-key nomenclator are
+  excluded; no copy or sub-vocabulary generator reproduces the word-building rigidity (h2/h1 0.556).
+  → [studies 02–03](studies/02-zodiac-ciphers-and-word-formation/)
 
-1. **Text kennt Bild, schwach.** Die Wortfamilie chol/chor/shol/shor ist auf Kräuterseiten mit betonter Wurzel seltener. Sprachstratifiziert (Currier A/B getrennt permutiert): −1,6 je 100 Wörter, p ≈ 0,01, über 81 Familien korrigiert 0,02. Eine vorregistrierte Replikation auf 17 weiteren Seiten war ohne Aussagekraft (zu wenige A-Seiten). Noch nicht unabhängig bestätigt.
-2. **Kopie mit Variation, drei Hände, eine Rate.** Fast-Zwillinge +6,1 bis +7,1 Punkte je Schreiberhand; sie sitzen in der Zeilenmitte, nicht am Rand.
-3. **Absatz-Erstwörter sind seitenspezifisch, in allen Abschnitten.** Hapax-Anteil 41–59 % gegen 11–21 % an normalen Zeilenanfängen; bleibt nach Abzug des Gallows-Anlauts.
-4. **Funktionswörter fehlen, auch gegen ein Kräuterbuch derselben Gattung** (UVM MS 2: Top-10-Wörter 26 % der Tokens gegen 17 %).
+The full list with numbers and status is in [`docs/FINDINGS.md`](docs/FINDINGS.md).
 
-Dazu: 10 % der Tokens sind Ordnungsvarianten desselben Glypheninventars, handabhängig (Hand 1 dchey/ckhey, Hände 2–3 chedy/cheky); Tierkreis = exakt 30 Beschriftungen je Zeichen, keine Gradzahlen; 17 Hypothesen messbar ausgeschlossen (Substitution, Löffelsprache, Kompression, Steno, Verbose-Chiffre, Homophone, Codebuch, Rugg-Gitter, Selbstzitat, Silbenschrift, Agglutination, Zahlen, Llull, Leet, Spiegelschrift, f57v-Schlüssel, Zauberformeln, fortlaufende Verschiebung pro Wort).
+## Repository layout
 
-## Nachrechnen
-
-```sh
-pip install pillow          # nur für Bild-Hilfsskripte nötig
-./fetch_data.sh             # ZL3b-n, IT2a-n, GC2a-n von voynich.nu
-python3 qtest.py            # Lader + q-Präfix-Analyse (wird von vielen Skripten per exec eingebunden)
-python3 imgcorr.py          # Bildmerkmale vs. Wortfamilien, 110 Seiten (feats.txt)
-python3 rep_test.py         # vorregistrierte Replikation (prereg_rep.txt, feats_rep.txt)
-python3 para.py && python3 slot.py && python3 shift.py
+```
+studies/NN-topic/       one folder per study
+  README.md             question, method, results, interpretation, how to reproduce (English)
+  scripts/              analysis code (Python 3; inline comments in German)
+  data/                 own codings and result files
+  original-de/          original German plans and reports (authoritative record of each run)
+docs/                   METHODS, FINDINGS, LITERATURE, DATA, PUBLICATION-STATUS
+legacy/2026-10-initial-survey/   the original repository state (October 2026), unchanged
+tools/                  fetch_data.sh (third-party data), env.sh (paths)
+.env.example            path configuration
 ```
 
-Die Skripte sind Arbeitsskripte einer Analyse-Session: flach im Verzeichnis, laden `ZL.txt` und einander per `exec(open(...).read())`. Sie sind nicht aufgeräumt, aber vollständig. Die Vergleichskorpora (`la.txt` Augustinus, `it.txt` Dante, `de.txt` Faust, `cs.txt`, `fi.txt` Kalevala, `hu.txt`, `zh.txt` Pinyin, `vi_raw.txt`) sind nicht enthalten; jeder Klartext der Sprache mit ≥ 30.000 Wörtern liefert die gleichen Größenordnungen.
+| Study | Topic | Type |
+|---|---|---|
+| [02](studies/02-zodiac-ciphers-and-word-formation/) | Zodiac labels, historical ciphers, abjads, slot grammar, copy generators, rigidity | exploratory series |
+| [03](studies/03-channel-search-and-generators/) | Search for hidden channels; generator models D–G as null models | pre-registered series |
+| [04](studies/04-line-initial-glyphs/) | Line-initial glyphs: avoidance, extra glyph, directed cycle | pre-registered |
+| [05](studies/05-vertical-copying-and-page-seams/) | Vertical copying, page seams, writing order | pre-registered |
+| [06](studies/06-labels-versus-images/) | Labels versus images (pharma, zodiac, bio, rosettes) | pre-registered |
+| [07](studies/07-label-o-prefix/) | The o-prefix of labels | pre-registered |
+| [08](studies/08-zodiac-figure-coding/) | Zodiac nymph features versus labels | pre-registered, **provisional** |
+| [09](studies/09-herbal-plant-identification/) | Herbal plant identifications; drawing = recipe? | review + pre-registered test |
+| [10](studies/10-chol-doubling-and-root-feature/) | "chol chol" doubling; chol ↔ root | pre-registered |
+| [11](studies/11-ou-statistical-turing-test/) | Replication and critique of Ou (2026) | replication |
+| [12](studies/12-chunaev-copy-metrics/) | Generators versus Chunaev's copy metrics; model H | re-implementation |
 
-### Wichtige Skripte
+Study numbering starts at 02; the October 2026 survey (in `legacy/`) counts as 01.
 
-| Skript | Zweck |
-|---|---|
-| `tests.py`, `qtest.py`, `para.py` | Lader für ZL-Transliteration mit Seitenmetadaten (Abschnitt, Sprache, Hand, Absatzmarken) |
-| `common.py`, `opt.py`, `stream.py`, `hybrid2.py`, `residual.py` | Kennzahlen (h2, Positionstreue, Zwillinge, Kopplung, Zipf) und generative Modelle; Hybrid Bausteinstrom + 15 % Kopie |
-| `imgcorr*.py`, `rep_test.py` | Bildmerkmale ↔ Wortfamilien, Permutationstests, Zweitbewertung Kimi, Negativkontrolle Gemini, Replikation |
-| `scribe.py`, `twins.py`, `variants.py` | Schreiberhände, Fast-Zwillinge, Kopiervarianten |
-| `slot.py` | Ordnungsvarianten desselben Glypheninventars (Slot-Grammatik-Test) |
-| `shift.py` | Test „fortlaufende Verschiebung pro Wort" (Abstandsprofil, Periodensuche) |
-| `dialekt.py` | Mittelhochdeutsch (Nibelungenlied B), Frühneuhochdeutsch (Wittenwiler 1410, Ackermann 1401) gegen Voynich; Texte per `fetch_data.sh` |
-| `combo.py`, `combo2.py`, `combo3.py`, `combo4.py` | Kombinierte Epochen-Chiffren: Abkürzung + Homophone + Nullen + Funktionswort-Verschmelzung; Nomenklator mit Voynich-Codewörtern + Abschrift + Autokey-Regel |
-| `zod.py` | Tierkreis-Beschriftungen |
-| `sterne_cmp.py` | Sternenteil (285 Absätze) gegen Antidotarium Nicolai 1471 und Tesoro de' poveri 1494 (OCR per `fetch_data.sh`) |
-| `alch98.py`, `uvmstat.py` | Alchemistische Kräuterbücher (98 Kapitelnamen), UVM MS 2 Formelstatistik |
-| `rohonc_cmp.py`, `rohonc2.py` | Vergleich Rohonc-Codex (braucht `kt/`, nicht enthalten; `ktfetch.sh` lädt über die API von rechnitzer-kodex.hu) |
-| `loeffel.py`, `steno.py`, `leet.py`, `zahlen.py`, `llull.py`, `grille.py`, `lazy.py`, `codebook.py`, `selfcite*.py`, `agglut.py`, `viet.py`, `pinyin_test.py`, `sukhotin.py` | Einzelne Hypothesentests |
+## Reproducing
 
-### Datendateien
+```sh
+pip install -r requirements.txt
+sh tools/fetch_data.sh                 # transliterations + Bible corpus into data/external/ (not redistributed)
+cp .env.example .env                   # adjust paths if needed
+. tools/env.sh                         # exports absolute paths
+cd studies/02-zodiac-ciphers-and-word-formation/scripts && python3 s1.py && python3 s2.py   # word-building pickles used by later studies
+```
 
-| Datei | Inhalt |
-|---|---|
-| `feats.txt` | Bildmerkmale 110 Kräuterseiten f1v–f57r (Wurzel_betont, Blaetter_gross, Bluete_auffaellig), Blindbewertung Claude |
-| `feats_kimi.txt`, `kimi.csv` | unabhängige Zweitbewertung (Kimi), `feats_cons.txt` Konsensseiten |
-| `feats_gemini.txt`, `gemini.csv` | Gemini-Bewertung, als Negativkontrolle (Kappa ≈ 0) |
-| `prereg_rep.txt`, `feats_rep.txt` | Vorregistrierung und Blindbewertung der 17 Replikationsseiten |
-| `voynich_bildmerkmale_blind.md/.csv`, `anweisung_gemini.md`, `voynich_bildmerkmale_pdf.csv` | Bewertungsanleitung und Seitenlisten für weitere Bewerter |
-| `herbidx.json`, `uvm_idx.json`, `bod_idx.json` | Zuordnung Folio → Scan (archive.org, UVM IIIF, Bodleian IIIF) |
-| `alch98.txt` | die 98 Pflanzennamen der alchemistischen Kräuterbücher (nach Philip Neal / Segre Rutz) |
-| `uvm_entries.txt` | eigene Transkription von 13 Einträgen aus UVM MS 2 (Italian Herbal, 15. Jh.) |
-| `ap_aries.txt`, `ap_pisces.txt` | Gradtexte Widder und Fische aus dem Astrolabium Planum (Augsburg 1488, BSB bsb00026866) |
+Then follow the *Reproduce* section of each study. Spot checks on 16 December 2026 reproduced the
+reported numbers exactly (study 04 first-glyph O/E 0.518; study 03 model D distances 7.7/8.0/7.5).
+Some inputs must be obtained manually; see [`docs/DATA.md`](docs/DATA.md). Methods common to all
+studies are described in [`docs/METHODS.md`](docs/METHODS.md).
 
-## Quellen
+## Important caveats
 
-- Transliterationen: R. Zandbergen, ZL3b-n; T. Takahashi, IT2a; G. Claston, GC2a – alle über voynich.nu (dort nachlesen, unter welchen Bedingungen die Dateien genutzt werden dürfen; hier nicht weiterverbreitet).
-- Bilder: Beinecke MS 408 über archive.org (IIIF); Oxford Bodleian MS. Canon. Misc. 408 (Digital Bodleian); UVM MS 2 (digitalcollections.uvm.edu); Astrolabium Planum 1488 (Münchener Digitalisierungszentrum).
-- Rohonc-Codex: Transkription Király & Tokai, rechnitzer-kodex.hu – nicht enthalten.
-- Literatur: siehe `docs/Preprint-Entwurf.md`, Abschnitt 10.
+- **Image codings are by AI models** (independent Claude instances; Kimi and Gemini in October).
+  Agreement between instances of one model can overstate reliability. No human coding is complete.
+- Results depend on the ZL 3b transliteration; cross-checks with IT2a/RF1b are reported where run.
+- Pre-registered plans were run once; every deviation is listed in the study reports.
 
-## Lizenz
+## License and data
 
-Code und eigene Daten (Bewertungen, Transkriptionen) unter MIT-Lizenz. Fremde Daten (Transliterationen, Rohonc-Transkription, Bilder) sind nicht Teil dieser Lizenz und nicht enthalten.
+Code and own data: MIT (see [`LICENSE`](LICENSE)). Third-party transliterations, corpora, images,
+tables and papers are **not** included and not covered by this license; see
+[`docs/DATA.md`](docs/DATA.md). How to cite: [`CITATION.cff`](CITATION.cff).

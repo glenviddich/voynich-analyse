@@ -1,0 +1,235 @@
+page,reihe,pos,art,code,sicher,notiz
+f88r,1,1,Gefaess,G2,1,mehrteilig gestuft mit Fuss; Label rechts daneben
+f88r,1,2,Teil,P,0,helle Wurzel mit Stielen und blassgruener Faerbung
+f88r,1,3,Teil,W,0,rote Wurzel mit kahlen Stielen
+f88r,1,4,Teil,P,0,Wurzel mit Stielen und blassgruener Faerbung
+f88r,1,5,Teil,W,0,rotbraune Wurzel
+f88r,1,6,Teil,P,0,blasse Wurzel mit Blatt an Stiel; 7 Woerter fuer 6 Labels gefunden (kleines Wort auf Wurzelkopf ausgelassen)
+f88r,2,1,Gefaess,G2,1,mehrstufig mit Fuss
+f88r,2,2,Teil,P,0,grosse Wurzel; Eichenblatt evtl. zugehoerig
+f88r,2,3,Teil,W,0,dunkle Wurzel
+f88r,2,4,Teil,F,0,gruenes gepunktetes gurkenfoermiges Gebilde (Frucht?)
+f88r,2,5,Teil,P,0,Wurzel mit Blatt
+f88r,2,6,Teil,P,0,gepunktete Wurzel mit Blattzweig rechts
+f88r,3,1,Gefaess,G2,1,mehrstufig mit Fuss; Label links unten neben Gefaess
+f88r,3,2,Teil,P,1,Wurzel mit drei Blaettern
+f88r,3,3,Teil,P,1,grosse Wurzel mit gezaehnten Blaettern
+f88v,1,1,Gefaess,G2,1,mehrstufiges Gefaess mit Fuessen; Label rechts daneben
+f88v,1,2,Teil,P,1,helle Wurzel mit Blatt
+f88v,1,3,Teil,P,1,helle Wurzel mit Fiederblatt
+f88v,1,4,Teil,P,1,rote Wurzel mit Sternblatt
+f88v,1,5,Teil,P,1,lange rote Wurzel mit Sternblatt
+f88v,2,1,Gefaess,G2,1,gestuftes Gefaess mit Fuessen
+f88v,2,2,Teil,P,0,helle Wurzel mit Stielen und gruenem Blattstueck
+f88v,2,3,Teil,P,1,rote Wurzel mit Sternblatt
+f88v,2,4,Teil,P,1,blasse Wurzel mit Blaettern
+f88v,3,1,Gefaess,G2,1,mehrstufiges Gefaess; Label unter Gefaess
+f88v,3,2,Teil,P,1,helle Wurzel mit zwei Blaettern
+f88v,3,3,Teil,P,1,perlschnurartige Wurzel mit Blaettern
+f88v,3,4,Teil,P,1,grosse Wurzel mit langem Blatt
+f89r1,1,1,Gefaess,G2,1,gestuftes Gefaess mit Fuss; Label rechts daneben
+f89r1,1,2,Teil,P,0,Karottenwurzel mit Stielen (Blatt evtl. zugehoerig)
+f89r1,1,3,Teil,P,1,Wurzel mit gruenen Blaettern
+f89r1,1,4,Teil,P,1,Wurzel mit Sternblatt
+f89r1,1,5,Teil,P,1,lange Wurzel mit Blatt an Stiel
+f89r1,2,1,Gefaess,G2,1,eifoermiges Gefaess mit Deckel und Fuss
+f89r1,2,2,Teil,P,1,gestreifte Knolle mit Blatt
+f89r1,2,3,Teil,W,1,helle Wurzel mit kahlen Stielen
+f89r1,2,4,Teil,P,0,lange Wurzel; Fiederblatt am Ende evtl. zugehoerig
+f89r1,3,1,Gefaess,G2,1,mehrteiliges Gefaess mit Fuss
+f89r1,3,2,Teil,P,1,rote Wurzel mit gezaehntem Blatt
+f89r1,3,3,Teil,W,0,Wurzel mit Gesichtern; Label evtl. zum gruenen Blatt
+f89r1,3,4,Teil,P,0,grosse helle Wurzel mit Beerenstand und Blatt
+f89r2,1,1,Gefaess,G2,1,verziertes Deckelgefaess mit Streifen; Label rechts neben Gefaess
+f89r2,1,2,Teil,P,1,rote Wurzel mit Eichenblaettern
+f89r2,1,3,Teil,P,1,rote Wurzel mit Stielen zu gezaehnten Blaettern
+f89r2,1,4,Teil,P,1,Knolle mit Baumkrone aus Blaettern
+f89r2,1,5,Teil,P,1,lange helle Wurzel mit Blaettern an Stielen
+f89r2,2,1,Gefaess,G2,1,gestreiftes Deckelgefaess mit Fuss
+f89r2,2,2,Teil,P,1,grosse Wurzel mit gruenem Blatt; Label unter Textblock
+f89r2,2,3,Teil,P,1,blasse Wurzel mit gruenen Blaettern
+f89r2,3,1,Gefaess,G2,1,mehrteiliges Gefaess mit Fuessen
+f89r2,3,2,Teil,P,1,helle Wurzel mit Blaettern
+f89r2,3,3,Teil,P,1,rote Wurzel mit Blaettern
+f89r2,3,4,Teil,P,1,helle Wurzel mit Blatt
+f89r2,3,5,Teil,P,1,rote Wurzel mit Stielen und Sternblatt
+f89r2,3,6,Teil,P,0,helle Wurzel oder rotkoepfige Wurzel mit Blatt rechts
+f89r2,4,1,Gefaess,G2,1,Deckelpokal mit Fuss; 2 Labelzeilen
+f89r2,4,2,Gefaess,G2,1,zweite Labelzeile am selben Gefaess
+f89r2,4,3,Teil,P,1,rote Wurzel mit runden Blaettern
+f89r2,4,4,Teil,P,0,blasse ungefaerbte Pflanze
+f89r2,4,5,Teil,P,0,Label beim runden Blatt rechts
+f89r2,4,6,Teil,P,1,helle Wurzel mit rundem Blatt
+f89v2,1,1,Gefaess,G2,1,Deckelgefaess mit Fuss; Label rechts neben Gefaess
+f89v2,1,2,Teil,P,0,helle Wurzel mit Stielen zu blassem Blatt
+f89v2,1,3,Teil,P,0,Wurzel unter gruenem Farbfleck
+f89v2,1,4,Teil,P,1,rote Wurzel mit Stielen und Blaettern
+f89v2,1,5,Teil,P,1,blasse Wurzel mit Blaettern
+f89v2,1,6,Teil,P,0,Label zwischen blasser Wurzel und grosser Pflanze rechts
+f89v2,2,1,Gefaess,G2,1,mehrstufiges Gefaess mit Spitze; Label rechts neben Gefaess
+f89v2,2,2,Teil,W,0,rote verschlungene Wurzel; Label direkt unter gruenem Blatt (evtl. Blatt B)
+f89v2,2,3,Teil,P,0,rosa Wurzel mit Stielen
+f89v2,2,4,Teil,P,1,rote tierfoermige Wurzel mit Blaettern
+f89v2,3,1,Gefaess,G2,1,bauchiges Deckelgefaess mit Fuss
+f89v2,3,2,Teil,U,0,ungefaerbte Skizze (stachelige Kugel/Zweig)
+f89v2,3,3,Teil,B,0,grosses gruenes Blatt
+f89v2,3,4,Teil,P,0,blasses Label bei roter Wurzel mit Blatt
+f89v2,3,5,Teil,P,0,blasse Pflanze mit drei runden Blaettern
+f89v1,1,1,Gefaess,G2,1,Pokal mit Deckel und Fuss; Label rechts neben Deckel
+f89v1,1,2,Teil,W,1,helle Wurzel mit kleinem Trieb
+f89v1,1,3,Teil,P,1,Wurzel mit Blaettern
+f89v1,1,4,Teil,P,1,rote Wurzel mit Blaettern
+f89v1,2,1,Gefaess,G2,1,mehrteilig mit Fuessen; Label unter Gefaess
+f89v1,2,2,Teil,P,1,blasse Wurzel mit zwei Blaettern
+f89v1,2,3,Teil,P,1,helle Wurzel mit Blatt
+f89v1,2,4,Teil,P,1,grosse Wurzel mit Blaettern
+f99r,1,1,Gefaess,G2,0,zweiteiliger Zylinder (Deckelstufe); Label oben auf Gefaess
+f99r,1,2,Teil,W,1,obere Zeile; helle verdrehte Wurzel
+f99r,1,3,Teil,W,1,dunkelrote Wurzel
+f99r,1,4,Teil,W,1,helle Wurzel mit Stiel
+f99r,1,5,Teil,W,1,gestreifte Wurzel
+f99r,1,6,Teil,W,0,"blasse Wurzel; Label zweizeilig, als 2 Labels gezaehlt"
+f99r,1,7,Teil,W,0,blasse Wurzel; zweite Zeile des zweizeiligen Labels
+f99r,1,8,Teil,W,0,roehrenfoermiges Buendel
+f99r,1,9,Teil,W,1,Wurzel mit Haengefasern
+f99r,1,10,Teil,W,1,rote Wurzel
+f99r,1,11,Teil,W,1,blassrote Wurzel rechts
+f99r,1,12,Teil,W,1,untere Zeile; haarige Wurzel
+f99r,1,13,Teil,W,0,langes Rhizom (Raupenform)
+f99r,1,14,Teil,W,0,blassgruene flache Wurzel mit Fasern
+f99r,2,1,Gefaess,G2,0,gestufter Zylinder
+f99r,2,2,Teil,W,1,verdrehte Wurzel
+f99r,2,3,Teil,W,1,bogenfoermige Wurzel
+f99r,2,4,Teil,W,1,V-foermige Wurzel
+f99r,2,5,Teil,W,1,gestreifte Wurzel
+f99r,2,6,Teil,W,0,Wurzel mit langen Fasern
+f99r,2,7,Teil,W,0,8 Labels fuer 7 Objekte; vermutl. rote Wurzel
+f99r,2,8,Teil,W,1,rote Wurzel
+f99r,2,9,Teil,W,1,grosse Faserwurzel
+f99r,3,1,Gefaess,G2,1,gestuft mit Fuessen
+f99r,3,2,Teil,W,0,gefleckte verdrehte Wurzel (Label links)
+f99r,3,3,Teil,W,1,gefleckte verdrehte Wurzel
+f99r,3,4,Teil,W,1,dunkelrote Knolle
+f99r,3,5,Teil,W,1,helle Wurzel
+f99r,3,6,Teil,W,1,gestreifte Wurzel
+f99r,3,7,Teil,W,1,wurmfoermige Wurzel
+f99r,3,8,Teil,W,1,rotgestreifte Wurzel
+f99r,3,9,Teil,P,1,Wurzel mit gruenem Blatt
+f99r,4,1,Gefaess,G2,0,gestufter Zylinder
+f99r,4,2,Teil,P,1,Rhizom mit beblaetterter Ranke
+f99v,1,1,Gefaess,G2,1,vielfach gegliedert mit Mustern
+f99v,1,2,Teil,W,1,haarige Wurzel
+f99v,1,3,Teil,W,1,rote Wurzel mit Stiel
+f99v,1,4,Teil,W,1,Wurzel mit Stiel
+f99v,1,5,Teil,W,0,rote Knolle; gruenes Blatt darueber evtl. zugehoerig
+f99v,1,6,Teil,W,0,helle Wurzel mit Stiel (evtl. mit Blatt verbunden)
+f99v,1,7,Teil,W,1,rote Wurzel
+f99v,1,8,Teil,W,1,gegabelte Wurzel
+f99v,1,9,Teil,W,1,kegelfoermige Wurzel rechts
+f99v,2,1,Gefaess,G2,1,Gefaess mit Fuessen
+f99v,2,2,Teil,W,1,federartige Wurzel
+f99v,2,3,Teil,W,1,rote Wurzel
+f99v,2,4,Teil,W,1,dunkle sternfoermige Wurzel
+f99v,2,5,Teil,W,1,rote gebogene Wurzel
+f99v,2,6,Teil,W,0,rote Knolle; Label zwischen Knolle und Faecherwurzel
+f99v,2,7,Teil,W,1,Faecherwurzel
+f99v,3,1,Gefaess,G2,1,mehrfach gestuft
+f99v,3,2,Teil,W,0,8 Woerter fuer 6 Labels gefunden; Zuordnung positional unsicher; Wurzel mit Scheibe
+f99v,3,3,Teil,W,0,Wurzel mit Scheibe oder rosa Wurzel
+f99v,3,4,Teil,W,0,rosa Wurzel
+f99v,3,5,Teil,W,1,helle Doppelwurzel
+f99v,3,6,Teil,W,1,grosse rote Wurzel
+f99v,3,7,Teil,U,0,verschlungenes blau-braunes Gebilde
+f99v,4,1,Gefaess,G2,0,gestufter Zylinder mit Fussring
+f99v,5,1,Teil,P,1,grosses Blatt mit blauen Wurzeln
+f100r,1,1,Teil,P,1,obere Zeile; gelappte Pflanze mit Wurzel
+f100r,1,2,Teil,P,1,Spiralpflanze mit Pfeilblaettern
+f100r,1,3,Teil,P,1,farnartige Pflanze mit Wurzel
+f100r,1,4,Teil,P,1,gelapptes Blatt mit Wurzel
+f100r,1,5,Teil,P,0,"Pflanze mit blauen Spitzen; zwei Woerter ueber ihr, als ein Label gezaehlt (12 statt 11 Woerter gefunden)"
+f100r,1,6,Teil,P,0,grosse Blaetter rechts; Label mittlere Hoehe
+f100r,1,7,Teil,P,1,kleine Pflanze links; Label am linken Rand
+f100r,1,8,Teil,P,0,halbkreisfoermiger Blattkranz mit Stiel
+f100r,1,9,Teil,P,0,stacheliges Blatt mit Wurzel
+f100r,1,10,Teil,P,1,dunkle Pflanze mit roter Wurzel; Label rechts davon
+f100r,1,11,Teil,P,1,palmartige Pflanze mit Wurzel
+f100r,2,1,Teil,P,0,baumartige Pflanze mit langer Wurzel; Label darueber
+f100r,2,2,Teil,P,1,grosse Blattpflanze rechts mit roten Wurzeln
+f100r,2,3,Teil,P,1,Pflanze links mit Wurzelknolle
+f100r,2,4,Teil,P,0,Label zwischen Pflanze 1 und 2; vermutl. Pflanze 2
+f100r,2,5,Teil,P,0,haengendes Blatt an Stiel mit Wurzel
+f100r,2,6,Teil,P,1,runde Pflanze mit Wurzel
+f100v,1,1,Teil,P,1,Zeile 1; distelartige Pflanze mit Wurzel
+f100v,1,2,Teil,P,1,Halbmondblaetter mit roter Wurzel
+f100v,1,3,Teil,P,1,Rundblaetter mit Wurzel
+f100v,1,4,Teil,P,0,blasse Pflanze mit Wurzelfaeden
+f100v,1,5,Teil,P,1,Zeile 2; Halbmondblaetter mit Wurzel
+f100v,1,6,Teil,P,1,Busch mit Wurzel
+f100v,1,7,Teil,P,1,Pflanze mit Karottenwurzel
+f100v,1,8,Teil,P,1,baumartige Pflanze mit Wurzel
+f100v,1,9,Teil,P,0,Label am rechten Bildrand angeschnitten; Pflanze rechts
+f100v,1,10,Teil,P,1,Zeile 3; Blattpflanze mit roter Wurzel
+f100v,1,11,Teil,P,1,Blattbusch mit Wurzel
+f100v,1,12,Teil,P,0,Zweig mit kleiner Wurzel
+f100v,1,13,Teil,P,0,Label am Rand angeschnitten; Pflanze mit Wurzel rechts
+f101v,1,1,Teil,P,1,"obere Zeile Hauptbild; linke Pflanze mit Wurzelballen; Reihenfolge: Hauptbild als linkes Feld angenommen, teil2 rechts"
+f101v,1,2,Teil,P,1,rote Pflanze mit Knolle
+f101v,1,3,Teil,P,0,hohe Pflanze mit zwei grossen Blaettern; Label rechts oben
+f101v,1,4,Teil,P,0,M-foermige Pflanze mit Rhizom
+f101v,1,5,Teil,P,1,Pflanze mit 7 Blaettern und Rhizom
+f101v,1,6,Teil,P,0,teil2 obere Zeile; Baeumchen mit Rhizom
+f101v,1,7,Teil,P,1,teil2; Pflanze mit roter Wurzel
+f101v,1,8,Teil,P,1,teil2; Sternpflanze mit Wurzelpaar
+f101v,1,9,Teil,P,0,teil2; Label am rechten Rand angeschnitten; Efeu-Pflanze
+f101v,1,10,Teil,P,0,untere Zeile Hauptbild; Pflanze mit runden Blaettern
+f101v,1,11,Teil,P,0,Pflanze mit gelappten Blaettern
+f101v,1,12,Teil,P,0,Zwillingsblatt mit kleiner Basis
+f101v,1,13,Teil,P,0,gezaehntes Einzelblatt mit langem Stiel und Wurzelstueck
+f101v,1,14,Teil,P,1,Blattpflanze mit Wurzel
+f101v,1,15,Teil,B,0,teil2 untere Zeile; spiralfoermiges Blatt
+f101v,1,16,Teil,P,1,teil2; gelappte Pflanze mit Wurzeln
+f101v,1,17,Teil,P,1,teil2; grosses Blatt mit Rhizom
+f101v,1,18,Teil,F,0,teil2; Label am Rand angeschnitten; Pflanze mit Sternbluetenstaenden
+f102r1,1,1,Gefaess,G2,0,Zylinder mit abgesetztem Hals und Fussring
+f102r1,1,2,Teil,P,1,Wurzelscheibe mit Blaettern
+f102r1,2,1,Gefaess,G2,0,Zylinder mit abgesetztem Hals und Fussring
+f102r1,3,1,Gefaess,G2,0,Zylinder mit abgesetztem Hals und Fussring
+f102r2,1,1,Gefaess,G2,0,Zylinder mit abgesetztem Oberteil und Fussring; Label auf Koerper
+f102r2,2,1,Gefaess,G2,1,Gefaess mit Fuessen
+f102r2,3,1,Gefaess,G2,1,3 Labelzeilen auf demselben Gefaess
+f102r2,3,2,Gefaess,G2,1,3 Labelzeilen auf demselben Gefaess
+f102r2,3,3,Gefaess,G2,1,3 Labelzeilen auf demselben Gefaess
+f102r2,4,1,Teil,W,1,Rhizom mit Knolle links
+f102r2,4,2,Teil,W,0,Reihe kleiner Wurzelknollen rechts
+f102v1,1,1,Gefaess,G2,0,Bild f102v2.jpg; kein Gefaesslabel sichtbar (evtl. Label neben Gefaess = 1. Pflanzenlabel)
+f102v1,1,2,Teil,P,1,Wurzel mit Blattwerk oben
+f102v1,1,3,Teil,P,0,Wurzelbuendel mit Blattbuschel
+f102v1,1,4,Teil,P,1,Knolle mit Wurzeln und Blattschopf
+f102v1,1,5,Teil,P,0,zylindrische Wurzel mit Stielen; evtl. Raupenblatt
+f102v1,1,6,Teil,P,0,helles Wurzelbuendel mit Kamm und Blaettern
+f102v1,2,1,Gefaess,G2,0,kein Gefaesslabel sichtbar
+f102v1,2,2,Teil,P,0,Wurzel mit zwei gruenen Blaettern
+f102v1,2,3,Teil,W,0,helle Wurzel; Label evtl. zum losen Blatt
+f102v1,2,4,Teil,P,1,rote Wurzel mit Stielen
+f102v2,1,1,Gefaess,G2,1,Label auf Gefaesskoerper; Bild f102v1.jpg zeigt diese Reihenstruktur (Dateien vermutl. vertauscht)
+f102v2,1,2,Gefaess,G2,1,zweites Label im Gefaessfuss
+f102v2,1,3,Teil,B,1,obere Zeile; dunkles Blatt
+f102v2,1,4,Teil,B,1,gruenes Blatt
+f102v2,1,5,Teil,P,0,Blatt mit braunem Wurzelteil
+f102v2,1,6,Teil,U,0,blaues Kaestchen
+f102v2,1,7,Teil,B,1,Blatt mit Stiel
+f102v2,1,8,Teil,B,1,grosses Blatt
+f102v2,1,9,Teil,B,0,Blattzweig rechts; Label am Rand angeschnitten
+f102v2,1,10,Teil,W,0,untere Zeile; braunes haariges Gebilde
+f102v2,1,11,Teil,B,1,kammfoermiges Blatt
+f102v2,1,12,Teil,U,0,dunkelblaues zackiges Gebilde
+f102v2,1,13,Teil,B,0,kleiner Zweig mit duennen Linien unten
+f102v2,1,14,Teil,B,1,kleeartiges Blatt
+f102v2,1,15,Teil,B,1,rundes gelapptes Blatt
+f102v2,1,16,Teil,P,0,kleine Pflanze mit Wurzelballen am rechten Rand (Fleck)
+f102v2,2,1,Gefaess,G2,1,
+f102v2,2,2,Teil,P,0,linke Pflanze; Label zwischen Pflanze und roter Wurzel
+f102v2,2,3,Teil,W,0,rote Wurzel
+f102v2,2,4,Teil,P,1,grosses Blatt mit Karottenwurzel
+f102v2,2,5,Teil,P,1,helle Wurzel mit dunklem Blatt
+f102v2,2,6,Teil,P,0,5. Label nicht gefunden; Zwiebelpflanze rechts angenommen

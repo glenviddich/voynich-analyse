@@ -1,0 +1,13 @@
+VOYNICH   r=0.556 L=4.797 T=0.290 D=0.154 loc=1.637 hap=0.684 edge=0.147 nxt=0.013 wmi=0.114
+Arabic N1 r=0.566 L=5.130 T=0.324 D=0.113 loc=1.035 hap=0.613 edge=0.007 nxt=0.032 wmi=0.477 | Abstand 20.6
+Arabic N2 r=0.538 L=5.026 T=0.264 D=0.160 loc=1.200 hap=0.702 edge=0.002 nxt=0.013 wmi=0.135 | Abstand 11.3
+Arabic N3 r=0.589 L=5.056 T=0.336 D=0.141 loc=1.106 hap=0.717 edge=-0.003 nxt=0.006 wmi=0.037 | Abstand 14.9
+Arabic N4 r=0.591 L=5.086 T=0.351 D=0.127 loc=1.112 hap=0.705 edge=0.024 nxt=0.011 wmi=0.121 | Abstand 13.4
+Hebrew N1 r=0.556 L=5.016 T=0.292 D=0.139 loc=0.908 hap=0.600 edge=0.005 nxt=0.033 wmi=0.487 | Abstand 20.5
+Hebrew N2 r=0.524 L=4.912 T=0.230 D=0.190 loc=1.129 hap=0.671 edge=0.004 nxt=0.015 wmi=0.117 | Abstand 13.6
+Hebrew N3 r=0.579 L=4.951 T=0.297 D=0.160 loc=1.131 hap=0.693 edge=0.002 nxt=0.009 wmi=0.042 | Abstand 12.3
+Hebrew N4 r=0.582 L=4.951 T=0.318 D=0.150 loc=1.112 hap=0.688 edge=0.035 nxt=0.011 wmi=0.135 | Abstand 10.9
+Latin N1 r=0.539 L=5.012 T=0.267 D=0.147 loc=1.011 hap=0.605 edge=0.007 nxt=0.054 wmi=0.373 | Abstand 20.7
+Latin N2 r=0.508 L=4.884 T=0.202 D=0.206 loc=1.075 hap=0.671 edge=0.001 nxt=0.022 wmi=0.015 | Abstand 17.2
+Latin N3 r=0.567 L=4.890 T=0.264 D=0.181 loc=1.025 hap=0.692 edge=0.002 nxt=0.011 wmi=-0.006 | Abstand 14.3
+Latin N4 r=0.567 L=4.927 T=0.285 D=0.166 loc=1.021 hap=0.675 edge=0.040 nxt=0.024 wmi=0.057 | Abstand 12.6

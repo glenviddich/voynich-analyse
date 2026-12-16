@@ -1,0 +1,142 @@
+{
+ "n_figuren": 36,
+ "merkmale": {
+  "halteschnur": {
+   "kappa_k1k2": 0.416,
+   "n_beide": 23,
+   "verteilung_k1": {
+    "n": 18,
+    "?": 11,
+    "j": 7
+   },
+   "verteilung_k2": {
+    "?": 7,
+    "j": 5,
+    "n": 24
+   }
+  },
+  "freier_schweif": {
+   "kappa_k1k2": 0.444,
+   "n_beide": 20,
+   "verteilung_k1": {
+    "j": 3,
+    "?": 9,
+    "n": 24
+   },
+   "verteilung_k2": {
+    "?": 13,
+    "n": 20,
+    "j": 3
+   }
+  },
+  "stern_lage": {
+   "kappa_k1k2": null,
+   "n_beide": 31,
+   "verteilung_k1": {
+    "schulter": 31,
+    "darunter": 1,
+    "?": 4
+   },
+   "verteilung_k2": {
+    "schulter": 33,
+    "?": 3
+   }
+  },
+  "strahlen": {
+   "kappa_k1k2": null,
+   "n_beide": 2,
+   "verteilung_k1": {
+    "?": 31,
+    "<=7": 5
+   },
+   "verteilung_k2": {
+    "?": 27,
+    "<=7": 8,
+    ">=8": 1
+   }
+  },
+  "gefaess": {
+   "kappa_k1k2": 1.0,
+   "n_beide": 36,
+   "verteilung_k1": {
+    "j": 14,
+    "n": 22
+   },
+   "verteilung_k2": {
+    "j": 14,
+    "n": 22
+   }
+  },
+  "kleid": {
+   "kappa_k1k2": 1.0,
+   "n_beide": 32,
+   "verteilung_k1": {
+    "n": 25,
+    "?": 4,
+    "j": 7
+   },
+   "verteilung_k2": {
+    "n": 28,
+    "?": 1,
+    "j": 7
+   }
+  },
+  "kopf": {
+   "kappa_k1k2": 1.0,
+   "n_beide": 21,
+   "verteilung_k1": {
+    "?": 10,
+    "bedeckt": 9,
+    "bloss": 17
+   },
+   "verteilung_k2": {
+    "bloss": 21,
+    "bedeckt": 6,
+    "?": 9
+   }
+  },
+  "blick": {
+   "kappa_k1k2": 0.549,
+   "n_beide": 29,
+   "verteilung_k1": {
+    "frontal": 8,
+    "?": 7,
+    "rechts": 20,
+    "links": 1
+   },
+   "verteilung_k2": {
+    "frontal": 14,
+    "?": 2,
+    "rechts": 16,
+    "links": 4
+   }
+  },
+  "brueste": {
+   "kappa_k1k2": null,
+   "n_beide": 24,
+   "verteilung_k1": {
+    "j": 24,
+    "?": 12
+   },
+   "verteilung_k2": {
+    "j": 24,
+    "?": 12
+   }
+  },
+  "arm_frei": {
+   "kappa_k1k2": 0.0,
+   "n_beide": 18,
+   "verteilung_k1": {
+    "?": 18,
+    "huefte": 16,
+    "ausgestreckt": 1,
+    "hinten": 1
+   },
+   "verteilung_k2": {
+    "?": 13,
+    "huefte": 22,
+    "ausgestreckt": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "verrauscht_frei": {
+  "richtig": 1.0,
+  "sieger": {
+   "nichts": 50
+  }
+ },
+ "negativ_D": {
+  "laeufe": 100,
+  "thema_signifikant": 1.0
+ }
+}

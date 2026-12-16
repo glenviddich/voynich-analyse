@@ -1,0 +1,59 @@
+{
+ "jeder_bogen_ein_typ": false,
+ "typen_je_bogen": {
+  "1": [
+   "B",
+   "B",
+   "B",
+   "M"
+  ],
+  "2": [
+   "0",
+   "R",
+   "R",
+   "R"
+  ],
+  "3": [
+   "M",
+   "M",
+   "R",
+   "R"
+  ],
+  "4": [
+   "B",
+   "B",
+   "B",
+   "B"
+  ],
+  "5": [
+   "M",
+   "M",
+   "M",
+   "M"
+  ]
+ },
+ "wort": {
+  "diff": 0.0781,
+  "paare_innen": 32,
+  "paare_zwischen": 112,
+  "p": 0.025,
+  "n_perm": 120
+ },
+ "trigramm": {
+  "diff": 0.0379,
+  "paare_innen": 32,
+  "paare_zwischen": 112,
+  "p": 0.017,
+  "n_perm": 120
+ },
+ "top20_anteil_je_typ": {
+  "B": 34.5,
+  "R": 34.3,
+  "M": 32.0
+ },
+ "woerter_je_typ": {
+  "B": 2059,
+  "R": 1634,
+  "M": 2547
+ }
+}

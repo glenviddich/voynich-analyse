@@ -1,0 +1,235 @@
+page,reihe,pos,art,code,sicher,notiz
+f88r,1,1,Gefaess,G2,0,7 Woerter sichtbar fuer 6 Positionen; Gefaesslabel vermutlich linkestes Wort neben Gefaess
+f88r,1,2,Teil,W,1,
+f88r,1,3,Teil,W,1,
+f88r,1,4,Teil,W,1,
+f88r,1,5,Teil,W,0,Knolle
+f88r,1,6,Teil,B,0,Blatt rechts; ein Wort ueberzaehlig an Wurzel 5
+f88r,2,1,Gefaess,G2,0,linkestes Label neben Gefaess angenommen
+f88r,2,2,Teil,B,0,"Label unter Blattzweig, evtl. Wurzel"
+f88r,2,3,Teil,W,0,
+f88r,2,4,Teil,F,0,gruene schotenartige Frucht
+f88r,2,5,Teil,B,0,"Label unter grossem Blatt, evtl. Wurzelstumpf"
+f88r,2,6,Teil,B,1,
+f88r,3,1,Gefaess,G2,0,Label links neben Gefaess
+f88r,3,2,Teil,P,1,
+f88r,3,3,Teil,P,0,Wurzel mit runden gruenen Koepfen
+f88v,1,1,Gefaess,G2,1,
+f88v,1,2,Teil,P,1,
+f88v,1,3,Teil,P,1,
+f88v,1,4,Teil,P,0,"Wurzel dominiert, sternfoermiges Blatt"
+f88v,1,5,Teil,P,0,lange Wurzel mit Blattstern
+f88v,2,1,Gefaess,G2,0,Label zwischen Gefaess und Pflanze 1
+f88v,2,2,Teil,P,0,Zuordnung unsicher
+f88v,2,3,Teil,B,0,grosses Blatt oder Pflanze 3
+f88v,2,4,Teil,P,0,
+f88v,3,1,Gefaess,G2,1,
+f88v,3,2,Teil,P,1,
+f88v,3,3,Teil,P,1,
+f88v,3,4,Teil,P,1,
+f89r1,1,1,Gefaess,G2,1,
+f89r1,1,2,Teil,P,0,"Wurzel dominiert, Blaetter klein"
+f89r1,1,3,Teil,P,1,
+f89r1,1,4,Teil,P,0,
+f89r1,1,5,Teil,P,1,
+f89r1,2,1,Gefaess,G2,1,
+f89r1,2,2,Teil,P,1,
+f89r1,2,3,Teil,W,1,
+f89r1,2,4,Teil,P,1,
+f89r1,3,1,Gefaess,G2,1,
+f89r1,3,2,Teil,P,1,
+f89r1,3,3,Teil,P,0,"Label unter Blatt, das am Wurzelknollen haengt"
+f89r1,3,4,Teil,W,0,"grosse Wurzel, Beerentraube evtl. verbunden"
+f89r2,1,1,Gefaess,G2,0,kein Label klar am Gefaess; linkes Wort angenommen
+f89r2,1,2,Teil,P,1,
+f89r2,1,3,Teil,P,0,Wurzel mit gruenen Koepfen
+f89r2,1,4,Teil,P,1,
+f89r2,1,5,Teil,P,1,
+f89r2,2,1,Gefaess,G2,0,
+f89r2,2,2,Teil,P,1,
+f89r2,2,3,Teil,P,1,
+f89r2,3,1,Gefaess,G2,0,Label evtl. fuer Pflanze 1 (Labels stehen links der Pflanzen)
+f89r2,3,2,Teil,P,1,
+f89r2,3,3,Teil,P,1,
+f89r2,3,4,Teil,P,0,
+f89r2,3,5,Teil,P,0,
+f89r2,3,6,Teil,P,0,
+f89r2,4,1,Gefaess,G2,0,zwei Labels uebereinander am Gefaess
+f89r2,4,2,Gefaess,G2,0,zwei Labels uebereinander am Gefaess
+f89r2,4,3,Teil,B,0,Label unter gezacktem Blatt; evtl. Pflanze mit roter Wurzel
+f89r2,4,4,Teil,P,1,
+f89r2,4,5,Teil,P,0,
+f89r2,4,6,Teil,P,1,
+f89v2,1,1,Gefaess,G2,1,
+f89v2,1,2,Teil,P,1,
+f89v2,1,3,Teil,P,0,verblasste Blattfarbe
+f89v2,1,4,Teil,P,0,
+f89v2,1,5,Teil,P,0,
+f89v2,1,6,Teil,P,1,
+f89v2,2,1,Gefaess,G2,0,Label zwischen Gefaess und Pflanze 1
+f89v2,2,2,Teil,P,1,
+f89v2,2,3,Teil,W,1,
+f89v2,2,4,Teil,P,1,
+f89v2,3,1,Gefaess,G2,1,
+f89v2,3,2,Teil,P,0,"Labels sehr blass, 5 statt 4 gefunden"
+f89v2,3,3,Teil,B,0,
+f89v2,3,4,Teil,P,0,
+f89v2,3,5,Teil,P,0,
+f89v1,1,1,Gefaess,G2,1,
+f89v1,1,2,Teil,P,0,Eichenblatt evtl. separat
+f89v1,1,3,Teil,P,1,
+f89v1,1,4,Teil,P,1,
+f89v1,2,1,Gefaess,G2,1,
+f89v1,2,2,Teil,P,1,
+f89v1,2,3,Teil,P,1,
+f89v1,2,4,Teil,P,1,
+f99r,1,1,Gefaess,G1,1,
+f99r,1,2,Teil,W,1,
+f99r,1,3,Teil,W,1,
+f99r,1,4,Teil,W,1,
+f99r,1,5,Teil,W,1,
+f99r,1,6,Teil,W,1,
+f99r,1,7,Teil,U,0,Roehrenbuendel
+f99r,1,8,Teil,W,1,
+f99r,1,9,Teil,W,1,
+f99r,1,10,Teil,W,1,
+f99r,1,11,Teil,W,1,
+f99r,1,12,Teil,W,1,
+f99r,1,13,Teil,W,1,
+f99r,1,14,Teil,W,0,nur 12 Labels gefunden
+f99r,2,1,Gefaess,G1,1,
+f99r,2,2,Teil,W,1,
+f99r,2,3,Teil,W,1,
+f99r,2,4,Teil,W,1,
+f99r,2,5,Teil,W,1,
+f99r,2,6,Teil,W,0,Wurzel mit Faecher aus Stielen
+f99r,2,7,Teil,W,0,
+f99r,2,8,Teil,W,1,
+f99r,2,9,Teil,W,1,
+f99r,3,1,Gefaess,G2,1,
+f99r,3,2,Teil,W,1,
+f99r,3,3,Teil,W,1,
+f99r,3,4,Teil,W,1,
+f99r,3,5,Teil,W,1,
+f99r,3,6,Teil,W,1,
+f99r,3,7,Teil,W,1,
+f99r,3,8,Teil,W,1,
+f99r,3,9,Teil,P,0,Wurzel mit gruenen Blaettern oben
+f99r,4,1,Gefaess,G1,1,
+f99r,4,2,Teil,P,1,
+f99v,1,1,Gefaess,G2,0,gestufter Turm
+f99v,1,2,Teil,W,1,
+f99v,1,3,Teil,W,1,
+f99v,1,4,Teil,W,1,
+f99v,1,5,Teil,W,0,sar+ary als ein Label gewertet; rote Knolle
+f99v,1,6,Teil,W,0,Label evtl. fuer grosses Blatt (B)
+f99v,1,7,Teil,W,1,
+f99v,1,8,Teil,W,1,
+f99v,1,9,Teil,W,1,
+f99v,2,1,Gefaess,G2,1,
+f99v,2,2,Teil,B,0,gefiedertes blaeuliches Gebilde
+f99v,2,3,Teil,W,1,
+f99v,2,4,Teil,W,1,
+f99v,2,5,Teil,W,1,
+f99v,2,6,Teil,W,1,
+f99v,2,7,Teil,W,1,
+f99v,3,1,Gefaess,G1,1,
+f99v,3,2,Teil,W,1,
+f99v,3,3,Teil,W,1,
+f99v,3,4,Teil,W,0,7-8 Woerter fuer 6 Positionen
+f99v,3,5,Teil,W,1,
+f99v,3,6,Teil,W,1,
+f99v,3,7,Teil,W,0,"blau-braunes Gebilde, evtl. U"
+f99v,4,1,Gefaess,G1,1,
+f99v,5,1,Teil,P,1,
+f100r,1,1,Teil,P,1,
+f100r,1,2,Teil,P,1,
+f100r,1,3,Teil,P,1,
+f100r,1,4,Teil,P,1,
+f100r,1,5,Teil,P,0,"zwei Woerter an Pflanze mit blauen Blueten, 12 statt 11"
+f100r,1,6,Teil,P,0,Blatt mit kleinem rotem Wurzelansatz
+f100r,1,7,Teil,P,1,
+f100r,1,8,Teil,P,1,
+f100r,1,9,Teil,P,1,
+f100r,1,10,Teil,P,1,
+f100r,1,11,Teil,P,0,
+f100r,2,1,Teil,P,1,
+f100r,2,2,Teil,P,1,
+f100r,2,3,Teil,P,1,
+f100r,2,4,Teil,P,1,
+f100r,2,5,Teil,P,0,Blatt an Stiel mit Wurzel
+f100r,2,6,Teil,P,1,
+f100v,1,1,Teil,P,1,
+f100v,1,2,Teil,P,1,
+f100v,1,3,Teil,P,1,
+f100v,1,4,Teil,P,1,
+f100v,1,5,Teil,P,0,Blattpaar mit duennem Wurzelstiel
+f100v,1,6,Teil,P,1,
+f100v,1,7,Teil,P,1,
+f100v,1,8,Teil,P,1,
+f100v,1,9,Teil,P,1,
+f100v,1,10,Teil,P,1,
+f100v,1,11,Teil,P,1,
+f100v,1,12,Teil,P,1,
+f100v,1,13,Teil,P,0,"Bild rechts abgeschnitten, nur 12 Labels sichtbar"
+f101v,1,1,Teil,P,0,Teil1 (links) und Teil2 (rechts) als eine Reihe zeilenweise geordnet; Panel-Reihenfolge angenommen
+f101v,1,2,Teil,P,1,
+f101v,1,3,Teil,P,1,
+f101v,1,4,Teil,P,1,
+f101v,1,5,Teil,P,1,
+f101v,1,6,Teil,P,0,Teil2 obere Zeile
+f101v,1,7,Teil,P,1,
+f101v,1,8,Teil,P,1,
+f101v,1,9,Teil,P,0,
+f101v,1,10,Teil,P,1,
+f101v,1,11,Teil,P,1,
+f101v,1,12,Teil,P,0,Blattpaar mit winziger Wurzel
+f101v,1,13,Teil,B,0,ovales Blatt
+f101v,1,14,Teil,P,1,
+f101v,1,15,Teil,B,0,"eingerolltes Rundblatt, Teil2"
+f101v,1,16,Teil,P,1,
+f101v,1,17,Teil,P,1,
+f101v,1,18,Teil,F,0,Sternblueten mit Wurzel
+f102r1,1,1,Gefaess,G1,1,
+f102r1,1,2,Teil,P,1,
+f102r1,2,1,Gefaess,G1,1,
+f102r1,3,1,Gefaess,G2,0,gepunktetes Muster am Hals
+f102r2,1,1,Gefaess,G1,1,
+f102r2,2,1,Gefaess,G2,1,
+f102r2,3,1,Gefaess,G1,0,drei Labels auf einem Gefaess; Kreisband
+f102r2,3,2,Gefaess,G1,0,
+f102r2,3,3,Gefaess,G1,0,
+f102r2,4,1,Teil,W,1,
+f102r2,4,2,Teil,W,1,
+f102v2,1,1,Gefaess,G2,1,Bilddatei f102v1.jpg (Inhalt passt zu dieser Reihenstruktur; Dateien vertauscht)
+f102v2,1,2,Gefaess,G2,1,zwei Labels am selben Gefaess
+f102v2,1,3,Teil,B,0,
+f102v2,1,4,Teil,B,1,
+f102v2,1,5,Teil,B,1,
+f102v2,1,6,Teil,B,0,Label evtl. fuer blaues Kaestchen (U)
+f102v2,1,7,Teil,B,1,
+f102v2,1,8,Teil,B,1,
+f102v2,1,9,Teil,B,0,rechts angeschnitten
+f102v2,1,10,Teil,W,0,braunes fingerfoermiges Gebilde
+f102v2,1,11,Teil,B,1,
+f102v2,1,12,Teil,B,1,
+f102v2,1,13,Teil,P,0,Zweiglein mit Wurzel
+f102v2,1,14,Teil,B,1,
+f102v2,1,15,Teil,B,1,
+f102v2,1,16,Teil,U,0,"rechts angeschnitten, Label kaum lesbar"
+f102v2,2,1,Gefaess,G2,1,Bilddatei f102v1.jpg
+f102v2,2,2,Teil,P,0,Blatt mit kleiner Knolle
+f102v2,2,3,Teil,W,0,
+f102v2,2,4,Teil,P,1,
+f102v2,2,5,Teil,P,1,
+f102v2,2,6,Teil,P,0,fuenftes Label nicht gefunden
+f102v1,1,1,Gefaess,G2,0,"Bilddatei f102v2.jpg; kein Label am Gefaess gefunden, nur 5 Woerter"
+f102v1,1,2,Teil,P,0,
+f102v1,1,3,Teil,P,0,
+f102v1,1,4,Teil,P,1,
+f102v1,1,5,Teil,P,1,
+f102v1,1,6,Teil,P,1,
+f102v1,2,1,Gefaess,G2,0,Bilddatei f102v2.jpg; Gefaesslabel nicht gefunden
+f102v1,2,2,Teil,P,1,
+f102v1,2,3,Teil,P,1,
+f102v1,2,4,Teil,P,1,

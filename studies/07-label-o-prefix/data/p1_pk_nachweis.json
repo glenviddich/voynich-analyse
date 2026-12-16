@@ -1,0 +1,18 @@
+{
+ "reihen_je_seite": {
+  "f100r": 2,
+  "f102r1": 3,
+  "f102r2": 3,
+  "f102v1": 2,
+  "f102v2": 2,
+  "f88r": 3,
+  "f88v": 2,
+  "f89r1": 2,
+  "f89r2": 3,
+  "f89v2": 2,
+  "f99r": 4,
+  "f99v": 4
+ },
+ "verschiedene_permutationen": 47775744,
+ "nachweis_20pct_labelwoerter_alle_reihen": 1.0
+}

@@ -1,0 +1,29 @@
+Top-20: daiin(503) chol(241) dy(187) ol(178) s(176) chedy(167) or(161) shedy(160) chor(158) dar(152) aiin(143) ar(131) y(131) qokedy(131) shol(127) chey(123) chy(121) dain(120) dal(120) shey(100)
+ohne Top-  0: r=0.556  Tokenanteil weg 0%
+ohne Top- 10: r=0.576  Tokenanteil weg 14%
+ohne Top- 30: r=0.597  Tokenanteil weg 27%
+ohne Top-100: r=0.618  Tokenanteil weg 46%
+ohne Top-300: r=0.640  Tokenanteil weg 64%
+Typen mit 1-1 Vork.: n= 2646 Länge 6.39 r(Typen)=0.670
+Typen mit 2-4 Vork.: n=  767 Länge 5.50 r(Typen)=0.605
+Typen mit 5-19 Vork.: n=  329 Länge 5.00 r(Typen)=0.558
+Typen mit 20-99 Vork.: n=  104 Länge 4.38 r(Typen)=0.462
+Typen mit 100-1000000 Vork.: n=   20 Länge 3.40 r(Typen)=0.315
+D2 q,mut,g=(0.8, 0.5, 0.0) Abstand 14.6  r=0.630 T=0.285 hap=0.548 loc=1.45 edge=0.187
+D2 q,mut,g=(0.8, 0.5, 0.3) Abstand 15.0  r=0.630 T=0.255 hap=0.545 loc=1.14 edge=0.108
+D2 q,mut,g=(0.8, 0.5, 0.6) Abstand 18.5  r=0.631 T=0.231 hap=0.549 loc=1.04 edge=0.079
+D2 q,mut,g=(0.8, 0.8, 0.0) Abstand 7.7  r=0.640 T=0.332 hap=0.651 loc=1.58 edge=0.152
+D2 q,mut,g=(0.8, 0.8, 0.3) Abstand 10.2  r=0.653 T=0.369 hap=0.649 loc=1.44 edge=0.098
+D2 q,mut,g=(0.8, 0.8, 0.6) Abstand 14.3  r=0.646 T=0.352 hap=0.648 loc=1.17 edge=0.065
+D2 q,mut,g=(0.9, 0.5, 0.0) Abstand 18.3  r=0.645 T=0.254 hap=0.526 loc=1.57 edge=0.143
+D2 q,mut,g=(0.9, 0.5, 0.3) Abstand 11.7  r=0.641 T=0.281 hap=0.517 loc=1.66 edge=0.077
+D2 q,mut,g=(0.9, 0.5, 0.6) Abstand 26.6  r=0.613 T=0.174 hap=0.481 loc=1.04 edge=0.037
+D2 q,mut,g=(0.9, 0.8, 0.0) Abstand 13.5  r=0.655 T=0.361 hap=0.630 loc=1.99 edge=0.116
+D2 q,mut,g=(0.9, 0.8, 0.3) Abstand 10.5  r=0.653 T=0.350 hap=0.619 loc=1.48 edge=0.075
+D2 q,mut,g=(0.9, 0.8, 0.6) Abstand 15.7  r=0.633 T=0.305 hap=0.618 loc=1.13 edge=0.036
+BEST (0.8, 0.8, 0.0) 7.7
+  Werte  : r=0.640 L=4.958 T=0.332 D=0.219 loc=1.582 hap=0.651 edge=0.152 nxt=0.024 wmi=0.180 
+  Abstand: r=1.7 L=0.3 T=0.9 D=2.0 loc=0.2 hap=0.7 edge=0.2 nxt=1.2 wmi=0.5
+BEST (0.8, 0.8, 0.3) 10.2
+  Werte  : r=0.653 L=5.338 T=0.369 D=0.179 loc=1.443 hap=0.649 edge=0.098 nxt=0.011 wmi=0.066 
+  Abstand: r=1.9 L=1.1 T=1.6 D=0.7 loc=1.6 hap=0.7 edge=1.6 nxt=0.2 wmi=0.7

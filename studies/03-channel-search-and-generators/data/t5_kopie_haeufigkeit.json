@@ -1,0 +1,20 @@
+{
+ "Voynich": {
+  "anteil": 0.31065852002715544,
+  "median_rang": 39.0,
+  "anteil_top50": 0.5498251748251748,
+  "anteil_selten": 0.09667832167832167
+ },
+ "D": {
+  "anteil": 0.5975016972165649,
+  "median_rang": 171.0,
+  "anteil_top50": 0.3778575648775167,
+  "anteil_selten": 0.38208426123710404
+ },
+ "D2_Kompromiss": {
+  "anteil": 0.4737270875763748,
+  "median_rang": 127.0,
+  "anteil_top50": 0.41134995700773863,
+  "anteil_selten": 0.36818572656921755
+ }
+}

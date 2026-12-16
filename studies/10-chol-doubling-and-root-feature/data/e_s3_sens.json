@@ -1,0 +1,30 @@
+{
+ "A allein": {
+  "n": 91,
+  "wurzel": 32,
+  "je100_wurzel": 5.69,
+  "je100_rest": 8.44,
+  "p": 0.0016
+ },
+ "B allein": {
+  "n": 91,
+  "wurzel": 37,
+  "je100_wurzel": 6.09,
+  "je100_rest": 8.42,
+  "p": 0.0066
+ },
+ "Claude Okt (feats.txt, Wurzel betont)": {
+  "n": 85,
+  "wurzel": 42,
+  "je100_wurzel": 6.56,
+  "je100_rest": 8.69,
+  "p": 0.028
+ },
+ "Kimi (feats_kimi.txt)": {
+  "n": 85,
+  "wurzel": 54,
+  "je100_wurzel": 6.83,
+  "je100_rest": 9.04,
+  "p": 0.0364
+ }
+}

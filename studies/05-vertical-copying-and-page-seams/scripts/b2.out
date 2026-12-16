@@ -1,0 +1,25 @@
+Einheiten (Blattseiten mit Fließtext): 191
+
+## Hand 1: 106 Seiten, Kette Gesamt-S=6.205
+  Kettenglieder = heutige Lesefolge 1.0% (Zufall 0.8%), gleiches Blatt 3.8% (Zufall 0.9%), gleicher Bogen 7.6% (Zufall 2.9%)
+  Bootstrap-Stabilität der Glieder: Mittel 10%, Glieder >=50%: 0 von 105
+  stabile Glieder (>=50%): 
+  Bogenpaar [1, 8]<->[42, 47]: Kettenglieder dazwischen 0
+  Bogenpaar [3, 6]<->[17, 24]: Kettenglieder dazwischen 0
+  Bogenpaar [18, 23]<->[44, 45]: Kettenglieder dazwischen 1
+  Bogenpaar [27, 30]<->[49, 56]: Kettenglieder dazwischen 0
+  Kette: f99r f24r f4r f10v f29v f47r f25v f23r f1v f3r f44v f9v f14v f19r f14r f27r f30r f38v f32v f37v f42v f11v f28v f22r f7v f5v f8v f2v f52v f6v f49r f53r f13v f13r f15r f11r f35r f56v f3v f35v f30v f47v f27v f8r f36r f19v f36v f29r f37r f21r f9r f22v f49v f100v f6r f2r f18r f15v f101v f101r f32r f53v f16r f16v f25r f89v f17v f45r f38r f4v f51r f88r f89r f99v f45v f17r f42r f28r f23v f20v f56r f44r f18v f21v f20r f10r f90r f54v f1r f5r f51v f88v f100r f102r f7r f54r f93r f90v f102v f96r f87v f87r f96v f93v f52r f24v
+
+## Hand 2: 42 Seiten, Kette Gesamt-S=1.883
+  Kettenglieder = heutige Lesefolge 2.4% (Zufall 1.9%), gleiches Blatt 12.2% (Zufall 2.4%), gleicher Bogen 19.5% (Zufall 7.2%)
+  Bootstrap-Stabilität der Glieder: Mittel 16%, Glieder >=50%: 0 von 41
+  stabile Glieder (>=50%): 
+  Layfield/Davis Lage 13: 10 Glieder zwischen Bögen, davon in LD-Folge benachbart 40% (Zufall 40%)
+  Kette: f55v f55r f33v f86v f50v f40v f40r f39v f46v f84v f43v f84r f78v f81v f78r f83r f81r f75r f76r f77r f43r f82v f82r f79r f31v f31r f46r f50r f85r f26v f34r f34v f76v f83v f80r f75v f39r f79v f33r f26r f77v f80v
+
+## Hand 3: 29 Seiten, Kette Gesamt-S=0.923
+  Kettenglieder = heutige Lesefolge 7.1% (Zufall 3.0%), gleiches Blatt 3.6% (Zufall 3.5%), gleicher Bogen 21.4% (Zufall 9.4%)
+  Bootstrap-Stabilität der Glieder: Mittel 18%, Glieder >=50%: 2 von 28
+  stabile Glieder (>=50%): f103v->f116r (53%), f65v->f108r (53%)
+  Layfield/Davis Lage 20: 13 Glieder zwischen Bögen, davon in LD-Folge benachbart 23% (Zufall 33%)
+  Kette: f94v f95r f94r f103v f116r f107v f105r f106v f111r f103r f112v f113v f108v f107r f112r f104r f104v f111v f95v f114v f113r f106r f58v f105v f65v f108r f115v f58r f114r

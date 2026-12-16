@@ -1,0 +1,22 @@
+# Q13 Seitentyp, kodiert 24.11.2026 ~15:10 UTC (Claude, ein Kodierer, Beinecke-Scans 500 px), VOR Textrechnung. B=Becken dominiert, R=Röhren/Organe ohne großes Becken, M=beides deutlich, 0=keine Zeichnung
+seite,bogen,typ,notiz
+f75r,1,M,grüne Röhre mit Figuren + Becken unten
+f75v,1,B,großes blaues Becken mit Frauenreihe
+f76r,2,0,nur Text
+f76v,2,R,Figuren+Röhren/Fischgebilde am Rand
+f77r,3,R,Röhren oben/seitlich, Organgebilde
+f77v,3,R,Röhrenband mit Figuren, kleine Schalen
+f78r,4,B,zwei grüne Becken mit Röhre verbunden
+f78v,4,B,grünes Becken mit Frauen
+f79r,5,M,Randfiguren in Röhren + Becken unten
+f79v,5,M,Randfiguren + Becken unten
+f80r,5,M,Figurenreihe + blaues Becken
+f80v,5,M,Randfiguren + blaues Becken unten
+f81r,4,B,zwei grüne Becken
+f81v,4,B,großes grünes Becken
+f82r,3,M,Figuren/Röhren + grünes Becken unten
+f82v,3,M,Figuren/Röhren + grünes Becken unten
+f83r,2,R,Randfiguren, Röhrenbogen
+f83v,2,R,grüne Organkugeln mit Röhren
+f84r,1,B,zwei grüne Becken
+f84v,1,B,zwei blaue Rundbecken mit Figuren

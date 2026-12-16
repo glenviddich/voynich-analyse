@@ -1,0 +1,21 @@
+{
+ "n_staemme": 41,
+ "n_vorkommen": 3549,
+ "o_quote": 0.2432,
+ "fuge": {
+  "stufen": 22,
+  "cmi_bit": 0.12554,
+  "null_mittel_bit": 0.09078,
+  "p": 0.0004997501249375312,
+  "anteil_abweichung": 0.04558,
+  "anteil_df_korr": 0.03879
+ },
+ "position": {
+  "stufen": 3,
+  "cmi_bit": 0.02301,
+  "null_mittel_bit": 0.02001,
+  "p": 0.035982008995502246,
+  "anteil_abweichung": 0.00021,
+  "anteil_df_korr": -0.00043
+ }
+}

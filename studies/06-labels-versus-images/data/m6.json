@@ -1,0 +1,42 @@
+{
+ "woerter_je_rosette": {
+  "1": 14,
+  "2": 13,
+  "3": 29,
+  "4": 13,
+  "5": 28,
+  "6": 13,
+  "7": 14,
+  "8": 6,
+  "9": 4
+ },
+ "nachbar_mittel": 0.415,
+ "n_nachbar": 12,
+ "rest_mittel": 0.402,
+ "n_rest": 24,
+ "TO_f68v3": [
+  [
+   "L0",
+   "otodol"
+  ],
+  [
+   "L0",
+   "opcholdg"
+  ],
+  [
+   "Pb",
+   "roar.ykeol.darol.daly"
+  ],
+  [
+   "Pb",
+   "solaiin.ckhhy.olekeey.dy"
+  ],
+  [
+   "Pb",
+   "ykeol.ctheepoey.dar"
+  ]
+ ],
+ "TO_fRos_ueber_uhr": [
+  "sar.odaiin.or"
+ ]
+}

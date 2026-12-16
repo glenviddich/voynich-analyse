@@ -40,6 +40,68 @@ signal (SD of P(B) 0.07–0.09 vs 0.27). Positive: with the 1–500 slope most o
 models in turn never reproduce our targets (edge coupling, local copying): no known model satisfies
 both benches.
 
+### 4. Follow-up, 16 December 2026: open items closed
+
+German report: [`original-de/ERGEBNIS2_OFFENE_PUNKTE.md`](original-de/ERGEBNIS2_OFFENE_PUNKTE.md).
+
+**a) The paper's KS rule for M2/M3 cannot be applied literally** (`ks_varianten.py`,
+`c2_ks_ou_modelle.py`). A one-sample KS test of 30 run values against a single Voynich value always
+has D ≥ 0.5 (p < 10⁻⁶), so every model fails, L8b included; Ou cannot have computed it. Three readings:
+
+| Reading | Rule | Outcome |
+|---|---|---|
+| V0 literal | KS of 30 run values vs point mass at the Voynich value | all 16 models fail M2 and M3 — not a test |
+| V1 run range | Voynich value inside the run spread (two-sided empirical p > 0.05) | M3: no model passes (run SD ≈ 0.005 bit) |
+| **V2 block KS** | both texts cut into 10 equal blocks, two-sample KS of block values | M2: only the section models L8–L8d pass; M3: only L8b (both corpus settings) |
+
+Voynich's character entropy varies strongly between parts of the text (block SD 0.11–0.14 bit vs
+≈ 0.01 for stationary models), so under V2, M2 becomes a test for section heterogeneity. L8b stays at
+7/8 (IT) / 6/8 (ZL); the conclusion of section 2 (corrected, L8b passes 8/8) is unchanged.
+
+**b) Word-length fix for generators D and G** (`wortlaenge.py`, `c3_kalibrierung.py`). Cause of the
+length deficit found: D/G build a new word from k building blocks drawn independently of k and of
+their position, but real blocks are not exchangeable (one-block words average 4.3 glyphs, blocks inside
+longer words are shorter). Fix "blueprint" (`PL`): take the number of blocks and each block's length
+from a real Voynich word and fill every slot with a block of the same position class and length; a
+mutated block keeps position and length. After re-calibration word-length KS-D drops from 0.166 to
+0.018 (D) and from 0.204 to 0.039 (G), and **rigidity h2/h1 falls from 0.62–0.64 to 0.58–0.59**
+(Voynich 0.569, same function) although rigidity is not part of the fix.
+
+**c) Currier-specific building blocks + both benches at once** (`c4_beide_pruefstaende.py`,
+`c5_gemeinsam.py`). A pages are generated from an A inventory, B pages from a B inventory. 30 runs per
+model, clean ZL setting; "corrected" = M1 on ranks 1–500, M7 against the equal-block matrix, M8 =
+spread of the classifier's P(B); distance = study-03 9-metric distance on the raw stream.
+
+| Model | Ou code rules | Ou corrected | Ou D | 9-metric distance | h2/h1 | length KS-D | SD P(B) |
+|---|---|---|---|---|---|---|---|
+| Voynich | – | – | – | 0 | 0.569 | 0 | 0.272 |
+| D (original) | 1/8 | 1/8 | 3.66 | 9.2 | 0.644 | 0.166 | 0.087 |
+| G (original) | 1/8 | 3/8 | 2.72 | 12.2 | 0.619 | 0.204 | 0.074 |
+| D_PL (blueprint) | 1/8 | 3/8 | 2.27 | 5.3 | 0.586 | 0.018 | 0.083 |
+| G_cur (A/B blocks only) | 1/8 | 2/8 | 2.65 | 10.4 | 0.624 | 0.200 | 0.152 |
+| D_PL_cur | 2/8 | 4/8 | 1.89 | **4.3** | 0.589 | 0.023 | 0.230 |
+| **G_PL_cur** | 3/8 | **5/8** | 1.65 | 5.1 | 0.586 | 0.058 | 0.225 |
+| **D_PL_cur_gem** (calibrated on both benches) | 3/8 | **5/8** | 1.55 | 5.1 | 0.587 | **0.014** | **0.240** |
+| H5a (study 12, same runs) | 3/8 | 4/8 | 1.61 | 6.0 | 0.582 | 0.054 | 0.064 |
+| H5b (study 12, same runs) | 3/8 | 4/8 | **1.35** | 6.6 | **0.555** | 0.089 | 0.064 |
+
+- Separate block inventories alone produce a Currier signal (SD P(B) 0.07–0.09 → 0.15), with the
+  blueprint fix 0.23–0.24 (Voynich 0.27) — without any meaning in the text.
+- Best combined result so far: 5/8 on the corrected Ou bench together with a 9-metric distance of
+  4.3–5.1. **Still no model and no single run passes all 8.** Missing: STTR and nPMI (G_PL_cur 0.475 /
+  0.117 vs 0.515 / 0.147), M2/M3 for D_PL_cur_gem, and M5 everywhere.
+- **M5 is practically an equality test at this text length:** the critical KS-D for 2 × 34,560 tokens
+  is ≈ 0.0103; D_PL_cur_gem at 0.014 fails (p 0.02). Only L8b, which samples real Voynich words,
+  passes (0.004).
+- H5b reaches 3/8 here (study 12: 4/8 with 10 runs); its M3 (4.34) sits just outside ±0.10.
+- Joint calibration (`c5`) helped D (loss 15.0 → 12.3), not G.
+- Interpretation: the length deficit was a construction fault of our generators, not a property of
+  Voynich; part of the rigidity gap came from blocks combined too freely; Currier A/B can be produced by
+  two block stocks (two writing habits). Next useful step: combine H5's affix table with
+  Currier-specific inventories and blueprint lengths.
+
+**d) LSTM with the full 15 epochs**: running (CPU ≈ 18–27 min per epoch); result will be added.
+
 ## Reproduce
 
 ```bash
@@ -47,10 +109,15 @@ source tools/env.sh
 cd studies/11-ou-statistical-turing-test/scripts
 python3 korpus_it.py && python3 b0_basis.py && python3 b1_ou_modelle.py && python3 b2_unsere.py
 python3 p1_zipf_artefakt.py
+# follow-up 16 Dec 2026 (needs runs.pkl/slots.pkl from study 02, KS_SKRIPTE)
+python3 c2_ks_ou_modelle.py it_ou && python3 c2_ks_ou_modelle.py zl_sauber
+for g in D G; do for m in - P PL; do python3 c3_kalibrierung.py $g $m full; done; python3 c3_kalibrierung.py $g PL cur; done
+python3 c5_gemeinsam.py G && python3 c5_gemeinsam.py D
+python3 c4_beide_pruefstaende.py
 ```
 
-Needs IT2a (`OU_IT`), ZL (`OU_ZL`), Bible XML (`OU_BIB`); neural models (`gen_ou_neural.py`)
-optionally need torch/transformers. Ou's PDF is not redistributed. Inline comments are in German.
+Needs IT2a (`OU_IT`), ZL (`OU_ZL`), Bible XML (`OU_BIB`); L5 needs `hmmlearn`; the follow-up also needs `runs.pkl`/`slots.pkl` from study 02 and the study-03 and study-12 scripts; neural models (`gen_ou_neural.py`)
+optionally need torch/transformers. Ou's PDF is not redistributed. Inline comments are in German (follow-up scripts c2–c5, `wortlaenge.py`, `ks_varianten.py` in English).
 
 ## Status
 

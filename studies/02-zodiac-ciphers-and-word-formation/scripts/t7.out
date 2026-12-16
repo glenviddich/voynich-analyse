@@ -1,0 +1,11 @@
+Gruppe     H(Anfang) H(Ende2) Bausteine B/Wort  Top-Endungen (Token)
+Currier A       3.71     4.98       557   2.10  in:15% ol:14% or:10% hy:9% ey:9% dy:7%
+Currier B       3.66     4.66       599   2.10  dy:24% in:17% ey:11% ar:8% ol:7% al:6%
+Lage M          3.60     4.23       496   1.95  dy:30% in:14% ey:12% ol:11% al:6% ar:5%
+Lage T          3.57     4.59       594   2.02  dy:20% in:19% ey:13% ar:8% al:6% ol:6%
+
+Beitrag zu h2 je Übergangsklasse (Token, 2500):
+Currier A  anfang: 17% 3.01bit | innen: 55% 1.98bit | fuge: 10% 3.76bit | ende: 17% 0.69bit
+Currier B  anfang: 16% 3.19bit | innen: 59% 1.71bit | fuge: 8% 4.51bit | ende: 16% 0.61bit
+Lage M     anfang: 17% 3.03bit | innen: 60% 1.51bit | fuge: 7% 4.76bit | ende: 17% 0.47bit
+Lage T     anfang: 16% 3.20bit | innen: 60% 1.72bit | fuge: 8% 4.31bit | ende: 16% 0.62bit

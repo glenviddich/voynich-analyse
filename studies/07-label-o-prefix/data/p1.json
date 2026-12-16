@@ -1,0 +1,79 @@
+{
+ "A_pharma": {
+  "n_reihen": 35,
+  "n_reihen_mehrreihig": 32,
+  "n_labelstaemme": 162,
+  "eigen": 10.0,
+  "fremd_selbe_seite": 11.0,
+  "verhaeltnis": 0.91,
+  "T": -1.0,
+  "p_null1": 0.65217,
+  "andere_seiten_mittel": 9.27,
+  "p_null2": 0.46227,
+  "positivkontrolle_20pct_reihen": 0.335
+ },
+ "B_tierkreis": {
+  "seiten": [
+   "f70v1",
+   "f70v2",
+   "f71r",
+   "f71v",
+   "f72r1",
+   "f72r2",
+   "f72r3",
+   "f72v1",
+   "f72v2",
+   "f72v3",
+   "f73r",
+   "f73v"
+  ],
+  "labelstaemme_je_seite": [
+   20,
+   24,
+   17,
+   17,
+   21,
+   24,
+   36,
+   27,
+   31,
+   31,
+   26,
+   26
+  ],
+  "ringwoerter_je_seite": [
+   60,
+   93,
+   73,
+   77,
+   81,
+   81,
+   121,
+   72,
+   75,
+   81,
+   65,
+   68
+  ],
+  "eigen": 38.0,
+  "null_mittel": 37.57,
+  "verhaeltnis": 1.01,
+  "p": 0.50025,
+  "treffer_je_seite": [
+   0,
+   2,
+   2,
+   2,
+   4,
+   4,
+   4,
+   3,
+   4,
+   4,
+   3,
+   6
+  ],
+  "positivkontrolle_20pct_labels": 1.0
+ },
+ "urteil": "nicht entscheidbar"
+}

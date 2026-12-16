@@ -1,0 +1,1721 @@
+{
+ "summary": {
+  "laeufe": 100,
+  "anteil_verh_ge_1_5": 0.65,
+  "anteil_verh_ge_1_5_und_p_lt_0_005": 0.43,
+  "verh_median": 1.645,
+  "verh_q95": 2.1544999999999996,
+  "famraenge": [
+   1,
+   2,
+   5,
+   12,
+   42,
+   45,
+   74,
+   96
+  ]
+ },
+ "laeufe": [
+  {
+   "lauf": 0,
+   "beob": 31.0,
+   "erw": 21.94,
+   "verh": 1.41,
+   "p": 0.04319,
+   "fam": [
+    "chey",
+    "chll",
+    "cho",
+    "d",
+    "l",
+    "ochor",
+    "ol",
+    "oy"
+   ]
+  },
+  {
+   "lauf": 1,
+   "beob": 40.0,
+   "erw": 20.67,
+   "verh": 1.94,
+   "p": 0.00332,
+   "fam": [
+    "chedy",
+    "cthy",
+    "l",
+    "ody",
+    "og",
+    "okaiin",
+    "ol",
+    "oteedy"
+   ]
+  },
+  {
+   "lauf": 2,
+   "beob": 21.0,
+   "erw": 11.8,
+   "verh": 1.78,
+   "p": 0.01661,
+   "fam": [
+    "al",
+    "cha",
+    "diii",
+    "l",
+    "oke",
+    "ol",
+    "s",
+    "y"
+   ]
+  },
+  {
+   "lauf": 3,
+   "beob": 55.0,
+   "erw": 26.9,
+   "verh": 2.04,
+   "p": 0.00332,
+   "fam": [
+    "chcfhdy",
+    "dain",
+    "o",
+    "oh",
+    "okeey",
+    "or",
+    "otaiin",
+    "r"
+   ]
+  },
+  {
+   "lauf": 4,
+   "beob": 33.0,
+   "erw": 16.51,
+   "verh": 2.0,
+   "p": 0.00332,
+   "fam": [
+    "chol",
+    "kedy",
+    "l",
+    "oal",
+    "okaiino",
+    "ol",
+    "or",
+    "shol"
+   ]
+  },
+  {
+   "lauf": 5,
+   "beob": 48.0,
+   "erw": 25.63,
+   "verh": 1.87,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "odams",
+    "okar",
+    "okeey",
+    "ol",
+    "or",
+    "os",
+    "ot"
+   ]
+  },
+  {
+   "lauf": 6,
+   "beob": 49.0,
+   "erw": 27.42,
+   "verh": 1.79,
+   "p": 0.00332,
+   "fam": [
+    "d",
+    "o",
+    "ochedy",
+    "oly",
+    "or",
+    "oro",
+    "otal",
+    "r"
+   ]
+  },
+  {
+   "lauf": 7,
+   "beob": 18.0,
+   "erw": 9.41,
+   "verh": 1.91,
+   "p": 0.00997,
+   "fam": [
+    "chedy",
+    "ckhy",
+    "l",
+    "oche",
+    "ockh",
+    "ok",
+    "ol",
+    "qok"
+   ]
+  },
+  {
+   "lauf": 8,
+   "beob": 26.0,
+   "erw": 16.38,
+   "verh": 1.59,
+   "p": 0.01329,
+   "fam": [
+    "che",
+    "dain",
+    "o",
+    "olol",
+    "or",
+    "ot",
+    "sheey",
+    "shey"
+   ]
+  },
+  {
+   "lauf": 9,
+   "beob": 26.0,
+   "erw": 19.38,
+   "verh": 1.34,
+   "p": 0.05316,
+   "fam": [
+    "chdaiin",
+    "che",
+    "chedy",
+    "e",
+    "ey",
+    "l",
+    "o",
+    "shee"
+   ]
+  },
+  {
+   "lauf": 10,
+   "beob": 39.0,
+   "erw": 18.12,
+   "verh": 2.15,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "dy",
+    "iii",
+    "keey",
+    "okal",
+    "ol",
+    "olqo",
+    "or"
+   ]
+  },
+  {
+   "lauf": 11,
+   "beob": 22.0,
+   "erw": 16.83,
+   "verh": 1.31,
+   "p": 0.1196,
+   "fam": [
+    "am",
+    "edy",
+    "k",
+    "l",
+    "o",
+    "ody",
+    "otar",
+    "qokain"
+   ]
+  },
+  {
+   "lauf": 12,
+   "beob": 18.0,
+   "erw": 12.07,
+   "verh": 1.49,
+   "p": 0.0598,
+   "fam": [
+    "ain",
+    "chcthy",
+    "dy",
+    "keedy",
+    "l",
+    "ol",
+    "oor",
+    "y"
+   ]
+  },
+  {
+   "lauf": 13,
+   "beob": 36.0,
+   "erw": 22.17,
+   "verh": 1.62,
+   "p": 0.00664,
+   "fam": [
+    "chy",
+    "ckh",
+    "d",
+    "l",
+    "okar",
+    "ol",
+    "oly",
+    "om"
+   ]
+  },
+  {
+   "lauf": 14,
+   "beob": 53.0,
+   "erw": 25.79,
+   "verh": 2.06,
+   "p": 0.00332,
+   "fam": [
+    "chee",
+    "ckh",
+    "o",
+    "ockh",
+    "or",
+    "ot",
+    "qol",
+    "s"
+   ]
+  },
+  {
+   "lauf": 15,
+   "beob": 35.0,
+   "erw": 17.49,
+   "verh": 2.0,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "ckh",
+    "h",
+    "k",
+    "oar",
+    "okeedy",
+    "ol",
+    "or"
+   ]
+  },
+  {
+   "lauf": 16,
+   "beob": 30.0,
+   "erw": 25.7,
+   "verh": 1.17,
+   "p": 0.16611,
+   "fam": [
+    "chcfhdy",
+    "dy",
+    "l",
+    "o",
+    "oche",
+    "oraiinche",
+    "os",
+    "y"
+   ]
+  },
+  {
+   "lauf": 17,
+   "beob": 30.0,
+   "erw": 19.47,
+   "verh": 1.54,
+   "p": 0.02658,
+   "fam": [
+    "che",
+    "cheey",
+    "chos",
+    "chy",
+    "ol",
+    "old",
+    "or",
+    "shol"
+   ]
+  },
+  {
+   "lauf": 18,
+   "beob": 28.0,
+   "erw": 14.21,
+   "verh": 1.97,
+   "p": 0.00332,
+   "fam": [
+    "chey",
+    "cthy",
+    "ky",
+    "l",
+    "ockhy",
+    "ol",
+    "oty",
+    "r"
+   ]
+  },
+  {
+   "lauf": 19,
+   "beob": 24.0,
+   "erw": 19.68,
+   "verh": 1.22,
+   "p": 0.16611,
+   "fam": [
+    "char",
+    "chey",
+    "cthy",
+    "dy",
+    "ol",
+    "or",
+    "qokeey",
+    "shedy"
+   ]
+  },
+  {
+   "lauf": 20,
+   "beob": 33.0,
+   "erw": 23.52,
+   "verh": 1.4,
+   "p": 0.00997,
+   "fam": [
+    "chcfhy",
+    "che",
+    "ckh",
+    "o",
+    "or",
+    "otal",
+    "qot",
+    "s"
+   ]
+  },
+  {
+   "lauf": 21,
+   "beob": 30.0,
+   "erw": 21.44,
+   "verh": 1.4,
+   "p": 0.03322,
+   "fam": [
+    "chal",
+    "char",
+    "che",
+    "dar",
+    "dy",
+    "ol",
+    "or",
+    "shor"
+   ]
+  },
+  {
+   "lauf": 22,
+   "beob": 37.0,
+   "erw": 18.56,
+   "verh": 1.99,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "cho",
+    "ckhy",
+    "ody",
+    "ol",
+    "or",
+    "qok",
+    "qokeey"
+   ]
+  },
+  {
+   "lauf": 23,
+   "beob": 52.0,
+   "erw": 28.51,
+   "verh": 1.82,
+   "p": 0.00332,
+   "fam": [
+    "iii",
+    "l",
+    "o",
+    "ockhls",
+    "ody",
+    "os",
+    "qol",
+    "shey"
+   ]
+  },
+  {
+   "lauf": 24,
+   "beob": 45.0,
+   "erw": 27.35,
+   "verh": 1.65,
+   "p": 0.00332,
+   "fam": [
+    "chol",
+    "d",
+    "l",
+    "o",
+    "okey",
+    "ool",
+    "pol",
+    "qo"
+   ]
+  },
+  {
+   "lauf": 25,
+   "beob": 35.0,
+   "erw": 22.89,
+   "verh": 1.53,
+   "p": 0.01329,
+   "fam": [
+    "ain",
+    "chedy",
+    "dy",
+    "e",
+    "kaiin",
+    "ockhcfh",
+    "ol",
+    "or"
+   ]
+  },
+  {
+   "lauf": 26,
+   "beob": 19.0,
+   "erw": 15.83,
+   "verh": 1.2,
+   "p": 0.23588,
+   "fam": [
+    "air",
+    "am",
+    "che",
+    "cheo",
+    "l",
+    "oh",
+    "ol",
+    "qokaiin"
+   ]
+  },
+  {
+   "lauf": 27,
+   "beob": 41.0,
+   "erw": 20.46,
+   "verh": 2.0,
+   "p": 0.00332,
+   "fam": [
+    "char",
+    "chey",
+    "dy",
+    "keey",
+    "ol",
+    "or",
+    "otaird",
+    "qoke"
+   ]
+  },
+  {
+   "lauf": 28,
+   "beob": 25.0,
+   "erw": 14.01,
+   "verh": 1.78,
+   "p": 0.01661,
+   "fam": [
+    "d",
+    "k",
+    "l",
+    "oky",
+    "ol",
+    "osaiin",
+    "otal",
+    "qokedy"
+   ]
+  },
+  {
+   "lauf": 29,
+   "beob": 38.0,
+   "erw": 26.27,
+   "verh": 1.45,
+   "p": 0.00997,
+   "fam": [
+    "che",
+    "chol",
+    "keedy",
+    "l",
+    "o",
+    "oot",
+    "qokeey",
+    "shey"
+   ]
+  },
+  {
+   "lauf": 30,
+   "beob": 36.0,
+   "erw": 23.17,
+   "verh": 1.55,
+   "p": 0.00332,
+   "fam": [
+    "cheiii",
+    "cthy",
+    "d",
+    "dain",
+    "kaiin",
+    "o",
+    "ody",
+    "or"
+   ]
+  },
+  {
+   "lauf": 31,
+   "beob": 52.0,
+   "erw": 21.8,
+   "verh": 2.38,
+   "p": 0.00332,
+   "fam": [
+    "chiii",
+    "d",
+    "oh",
+    "ol",
+    "olche",
+    "or",
+    "otcfh",
+    "ote"
+   ]
+  },
+  {
+   "lauf": 32,
+   "beob": 25.0,
+   "erw": 17.9,
+   "verh": 1.4,
+   "p": 0.04651,
+   "fam": [
+    "iii",
+    "kaiin",
+    "l",
+    "o",
+    "olor",
+    "r",
+    "shey",
+    "y"
+   ]
+  },
+  {
+   "lauf": 33,
+   "beob": 24.0,
+   "erw": 14.29,
+   "verh": 1.68,
+   "p": 0.01329,
+   "fam": [
+    "e",
+    "ol",
+    "olchy",
+    "oos",
+    "or",
+    "ot",
+    "oy",
+    "y"
+   ]
+  },
+  {
+   "lauf": 34,
+   "beob": 33.0,
+   "erw": 19.31,
+   "verh": 1.71,
+   "p": 0.00664,
+   "fam": [
+    "cheey",
+    "chy",
+    "daiin",
+    "l",
+    "o",
+    "oaiin",
+    "otaiin",
+    "qot"
+   ]
+  },
+  {
+   "lauf": 35,
+   "beob": 31.0,
+   "erw": 19.56,
+   "verh": 1.58,
+   "p": 0.01993,
+   "fam": [
+    "ain",
+    "d",
+    "dar",
+    "kaiin",
+    "okey",
+    "ol",
+    "or",
+    "t"
+   ]
+  },
+  {
+   "lauf": 36,
+   "beob": 28.0,
+   "erw": 16.47,
+   "verh": 1.7,
+   "p": 0.00664,
+   "fam": [
+    "ar",
+    "che",
+    "l",
+    "okeey",
+    "ol",
+    "oockheeey",
+    "ool",
+    "qokaiin"
+   ]
+  },
+  {
+   "lauf": 37,
+   "beob": 47.0,
+   "erw": 23.33,
+   "verh": 2.01,
+   "p": 0.00332,
+   "fam": [
+    "cho",
+    "h",
+    "oh",
+    "ol",
+    "olche",
+    "or",
+    "ot",
+    "ote"
+   ]
+  },
+  {
+   "lauf": 38,
+   "beob": 27.0,
+   "erw": 20.9,
+   "verh": 1.29,
+   "p": 0.09635,
+   "fam": [
+    "chor",
+    "d",
+    "daiin",
+    "e",
+    "ke",
+    "o",
+    "odaiin",
+    "or"
+   ]
+  },
+  {
+   "lauf": 39,
+   "beob": 28.0,
+   "erw": 21.34,
+   "verh": 1.31,
+   "p": 0.05316,
+   "fam": [
+    "che",
+    "k",
+    "ly",
+    "okaiin",
+    "oke",
+    "ol",
+    "olo",
+    "or"
+   ]
+  },
+  {
+   "lauf": 40,
+   "beob": 27.0,
+   "erw": 19.2,
+   "verh": 1.41,
+   "p": 0.04983,
+   "fam": [
+    "d",
+    "ol",
+    "or",
+    "oy",
+    "qokedy",
+    "qol",
+    "s",
+    "sheey"
+   ]
+  },
+  {
+   "lauf": 41,
+   "beob": 38.0,
+   "erw": 20.14,
+   "verh": 1.89,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "h",
+    "ol",
+    "oly",
+    "or",
+    "os",
+    "qotal",
+    "s"
+   ]
+  },
+  {
+   "lauf": 42,
+   "beob": 41.0,
+   "erw": 17.14,
+   "verh": 2.39,
+   "p": 0.00332,
+   "fam": [
+    "daiin",
+    "dar",
+    "oaiin",
+    "ody",
+    "ol",
+    "or",
+    "qokain",
+    "qoky"
+   ]
+  },
+  {
+   "lauf": 43,
+   "beob": 13.0,
+   "erw": 16.1,
+   "verh": 0.81,
+   "p": 0.8206,
+   "fam": [
+    "che",
+    "d",
+    "e",
+    "l",
+    "ol",
+    "qokal",
+    "shedy",
+    "tar"
+   ]
+  },
+  {
+   "lauf": 44,
+   "beob": 29.0,
+   "erw": 16.77,
+   "verh": 1.73,
+   "p": 0.00664,
+   "fam": [
+    "dar",
+    "kain",
+    "ol",
+    "or",
+    "ory",
+    "ote",
+    "r",
+    "y"
+   ]
+  },
+  {
+   "lauf": 45,
+   "beob": 20.0,
+   "erw": 19.53,
+   "verh": 1.02,
+   "p": 0.47841,
+   "fam": [
+    "che",
+    "l",
+    "od",
+    "ody",
+    "odyqokal",
+    "ol",
+    "ooaii",
+    "shy"
+   ]
+  },
+  {
+   "lauf": 46,
+   "beob": 39.0,
+   "erw": 17.44,
+   "verh": 2.24,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "chey",
+    "chl",
+    "od",
+    "ol",
+    "olchey",
+    "or",
+    "qok"
+   ]
+  },
+  {
+   "lauf": 47,
+   "beob": 22.0,
+   "erw": 17.76,
+   "verh": 1.24,
+   "p": 0.12957,
+   "fam": [
+    "chedy",
+    "ky",
+    "odain",
+    "ol",
+    "or",
+    "ot",
+    "otar",
+    "qol"
+   ]
+  },
+  {
+   "lauf": 48,
+   "beob": 45.0,
+   "erw": 26.1,
+   "verh": 1.72,
+   "p": 0.00332,
+   "fam": [
+    "chdy",
+    "chs",
+    "h",
+    "o",
+    "ody",
+    "or",
+    "t",
+    "taiin"
+   ]
+  },
+  {
+   "lauf": 49,
+   "beob": 34.0,
+   "erw": 20.67,
+   "verh": 1.65,
+   "p": 0.00664,
+   "fam": [
+    "che",
+    "cheey",
+    "h",
+    "odycho",
+    "ol",
+    "om",
+    "or",
+    "s"
+   ]
+  },
+  {
+   "lauf": 50,
+   "beob": 35.0,
+   "erw": 20.93,
+   "verh": 1.67,
+   "p": 0.00332,
+   "fam": [
+    "char",
+    "che",
+    "ky",
+    "l",
+    "okeedy",
+    "ol",
+    "s",
+    "shol"
+   ]
+  },
+  {
+   "lauf": 51,
+   "beob": 38.0,
+   "erw": 22.15,
+   "verh": 1.72,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "kaiin",
+    "l",
+    "odiii",
+    "ol",
+    "otedy",
+    "oto",
+    "oy"
+   ]
+  },
+  {
+   "lauf": 52,
+   "beob": 31.0,
+   "erw": 17.23,
+   "verh": 1.8,
+   "p": 0.00997,
+   "fam": [
+    "chcfhs",
+    "chedy",
+    "dar",
+    "oh",
+    "ol",
+    "ool",
+    "or",
+    "otar"
+   ]
+  },
+  {
+   "lauf": 53,
+   "beob": 31.0,
+   "erw": 15.87,
+   "verh": 1.95,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "choody",
+    "l",
+    "ol",
+    "ols",
+    "ool",
+    "r",
+    "sho"
+   ]
+  },
+  {
+   "lauf": 54,
+   "beob": 30.0,
+   "erw": 20.1,
+   "verh": 1.49,
+   "p": 0.01329,
+   "fam": [
+    "cho",
+    "k",
+    "l",
+    "o",
+    "ody",
+    "olchy",
+    "qokaiin",
+    "qokain"
+   ]
+  },
+  {
+   "lauf": 55,
+   "beob": 21.0,
+   "erw": 15.19,
+   "verh": 1.38,
+   "p": 0.06645,
+   "fam": [
+    "chiii",
+    "d",
+    "dam",
+    "l",
+    "okeedy",
+    "ol",
+    "oty",
+    "r"
+   ]
+  },
+  {
+   "lauf": 56,
+   "beob": 21.0,
+   "erw": 16.85,
+   "verh": 1.25,
+   "p": 0.15947,
+   "fam": [
+    "chey",
+    "ey",
+    "ky",
+    "l",
+    "o",
+    "oh",
+    "okaiin",
+    "oky"
+   ]
+  },
+  {
+   "lauf": 57,
+   "beob": 44.0,
+   "erw": 19.36,
+   "verh": 2.27,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "cho",
+    "ckh",
+    "dy",
+    "keedy",
+    "l",
+    "o",
+    "oth"
+   ]
+  },
+  {
+   "lauf": 58,
+   "beob": 37.0,
+   "erw": 25.9,
+   "verh": 1.43,
+   "p": 0.02326,
+   "fam": [
+    "chcfh",
+    "chedy",
+    "chol",
+    "l",
+    "o",
+    "oky",
+    "oor",
+    "qol"
+   ]
+  },
+  {
+   "lauf": 59,
+   "beob": 40.0,
+   "erw": 27.72,
+   "verh": 1.44,
+   "p": 0.00332,
+   "fam": [
+    "iii",
+    "k",
+    "kar",
+    "l",
+    "o",
+    "oly",
+    "ot",
+    "qot"
+   ]
+  },
+  {
+   "lauf": 60,
+   "beob": 30.0,
+   "erw": 15.83,
+   "verh": 1.9,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "kain",
+    "kedy",
+    "keey",
+    "okain",
+    "ol",
+    "or",
+    "s"
+   ]
+  },
+  {
+   "lauf": 61,
+   "beob": 57.0,
+   "erw": 33.82,
+   "verh": 1.69,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "dy",
+    "iii",
+    "o",
+    "ockhh",
+    "okcfhy",
+    "oly",
+    "or"
+   ]
+  },
+  {
+   "lauf": 62,
+   "beob": 27.0,
+   "erw": 16.38,
+   "verh": 1.65,
+   "p": 0.00664,
+   "fam": [
+    "al",
+    "d",
+    "l",
+    "ol",
+    "osheeiii",
+    "ot",
+    "otaiin",
+    "shy"
+   ]
+  },
+  {
+   "lauf": 63,
+   "beob": 21.0,
+   "erw": 14.41,
+   "verh": 1.46,
+   "p": 0.06312,
+   "fam": [
+    "chl",
+    "chy",
+    "d",
+    "dal",
+    "l",
+    "o",
+    "oy",
+    "saiin"
+   ]
+  },
+  {
+   "lauf": 64,
+   "beob": 44.0,
+   "erw": 21.03,
+   "verh": 2.09,
+   "p": 0.00332,
+   "fam": [
+    "chedy",
+    "dair",
+    "e",
+    "k",
+    "o",
+    "odl",
+    "okain",
+    "or"
+   ]
+  },
+  {
+   "lauf": 65,
+   "beob": 34.0,
+   "erw": 16.14,
+   "verh": 2.11,
+   "p": 0.00332,
+   "fam": [
+    "dain",
+    "ody",
+    "ol",
+    "or",
+    "otain",
+    "oteey",
+    "s",
+    "sheey"
+   ]
+  },
+  {
+   "lauf": 66,
+   "beob": 38.0,
+   "erw": 25.96,
+   "verh": 1.46,
+   "p": 0.01329,
+   "fam": [
+    "chedy",
+    "daiin",
+    "l",
+    "okedy",
+    "okeedy",
+    "ol",
+    "qo",
+    "shy"
+   ]
+  },
+  {
+   "lauf": 67,
+   "beob": 27.0,
+   "erw": 16.39,
+   "verh": 1.65,
+   "p": 0.00332,
+   "fam": [
+    "ckh",
+    "d",
+    "l",
+    "okal",
+    "okee",
+    "ol",
+    "r",
+    "shol"
+   ]
+  },
+  {
+   "lauf": 68,
+   "beob": 22.0,
+   "erw": 13.72,
+   "verh": 1.6,
+   "p": 0.02326,
+   "fam": [
+    "che",
+    "dain",
+    "dy",
+    "iii",
+    "l",
+    "ol",
+    "shee",
+    "sheey"
+   ]
+  },
+  {
+   "lauf": 69,
+   "beob": 46.0,
+   "erw": 29.81,
+   "verh": 1.54,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "d",
+    "l",
+    "o",
+    "oke",
+    "okee",
+    "otaiin",
+    "shedy"
+   ]
+  },
+  {
+   "lauf": 70,
+   "beob": 36.0,
+   "erw": 24.73,
+   "verh": 1.46,
+   "p": 0.01661,
+   "fam": [
+    "che",
+    "k",
+    "odal",
+    "ol",
+    "olo",
+    "or",
+    "otar",
+    "oy"
+   ]
+  },
+  {
+   "lauf": 71,
+   "beob": 22.0,
+   "erw": 17.76,
+   "verh": 1.24,
+   "p": 0.18605,
+   "fam": [
+    "che",
+    "dar",
+    "iii",
+    "k",
+    "ol",
+    "oly",
+    "or",
+    "otr"
+   ]
+  },
+  {
+   "lauf": 72,
+   "beob": 31.0,
+   "erw": 20.16,
+   "verh": 1.54,
+   "p": 0.02658,
+   "fam": [
+    "daiin",
+    "dair",
+    "dy",
+    "o",
+    "oo",
+    "or",
+    "otal",
+    "qokeedy"
+   ]
+  },
+  {
+   "lauf": 73,
+   "beob": 40.0,
+   "erw": 21.76,
+   "verh": 1.84,
+   "p": 0.00332,
+   "fam": [
+    "chedy",
+    "chy",
+    "dain",
+    "od",
+    "okeey",
+    "ol",
+    "on",
+    "or"
+   ]
+  },
+  {
+   "lauf": 74,
+   "beob": 23.0,
+   "erw": 17.99,
+   "verh": 1.28,
+   "p": 0.12292,
+   "fam": [
+    "che",
+    "chiii",
+    "l",
+    "o",
+    "ok",
+    "okar",
+    "qokedy",
+    "qot"
+   ]
+  },
+  {
+   "lauf": 75,
+   "beob": 48.0,
+   "erw": 21.25,
+   "verh": 2.26,
+   "p": 0.00332,
+   "fam": [
+    "chaiin",
+    "che",
+    "ody",
+    "okee",
+    "ol",
+    "olol",
+    "om",
+    "or"
+   ]
+  },
+  {
+   "lauf": 76,
+   "beob": 22.0,
+   "erw": 14.1,
+   "verh": 1.56,
+   "p": 0.02326,
+   "fam": [
+    "che",
+    "chedy",
+    "dain",
+    "keey",
+    "l",
+    "odar",
+    "ol",
+    "qoke"
+   ]
+  },
+  {
+   "lauf": 77,
+   "beob": 25.0,
+   "erw": 19.42,
+   "verh": 1.29,
+   "p": 0.12292,
+   "fam": [
+    "d",
+    "daiin",
+    "l",
+    "okar",
+    "ol",
+    "otok",
+    "qok",
+    "sheey"
+   ]
+  },
+  {
+   "lauf": 78,
+   "beob": 26.0,
+   "erw": 16.1,
+   "verh": 1.62,
+   "p": 0.01329,
+   "fam": [
+    "daiin",
+    "diii",
+    "l",
+    "o",
+    "okal",
+    "olor",
+    "otee",
+    "r"
+   ]
+  },
+  {
+   "lauf": 79,
+   "beob": 34.0,
+   "erw": 16.95,
+   "verh": 2.01,
+   "p": 0.00332,
+   "fam": [
+    "ke",
+    "ol",
+    "olol",
+    "or",
+    "oshar",
+    "ot",
+    "oy",
+    "r"
+   ]
+  },
+  {
+   "lauf": 80,
+   "beob": 30.0,
+   "erw": 18.73,
+   "verh": 1.6,
+   "p": 0.00997,
+   "fam": [
+    "chd",
+    "chdy",
+    "che",
+    "cheedy",
+    "ey",
+    "l",
+    "ok",
+    "ol"
+   ]
+  },
+  {
+   "lauf": 81,
+   "beob": 23.0,
+   "erw": 14.27,
+   "verh": 1.61,
+   "p": 0.01661,
+   "fam": [
+    "ody",
+    "ol",
+    "or",
+    "ot",
+    "otal",
+    "otedy",
+    "qokain",
+    "sho"
+   ]
+  },
+  {
+   "lauf": 82,
+   "beob": 35.0,
+   "erw": 18.51,
+   "verh": 1.89,
+   "p": 0.00332,
+   "fam": [
+    "char",
+    "che",
+    "k",
+    "l",
+    "okedy",
+    "ol",
+    "otcfh",
+    "oteey"
+   ]
+  },
+  {
+   "lauf": 83,
+   "beob": 28.0,
+   "erw": 17.11,
+   "verh": 1.64,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "dar",
+    "k",
+    "l",
+    "ockh",
+    "odald",
+    "okaiin",
+    "ol"
+   ]
+  },
+  {
+   "lauf": 84,
+   "beob": 37.0,
+   "erw": 26.08,
+   "verh": 1.42,
+   "p": 0.00997,
+   "fam": [
+    "chol",
+    "d",
+    "o",
+    "okeedy",
+    "or",
+    "otar",
+    "oy",
+    "qokedy"
+   ]
+  },
+  {
+   "lauf": 85,
+   "beob": 40.0,
+   "erw": 21.25,
+   "verh": 1.88,
+   "p": 0.00332,
+   "fam": [
+    "chckhy",
+    "chey",
+    "chs",
+    "okeey",
+    "ol",
+    "or",
+    "ot",
+    "qokain"
+   ]
+  },
+  {
+   "lauf": 86,
+   "beob": 20.0,
+   "erw": 18.26,
+   "verh": 1.1,
+   "p": 0.34884,
+   "fam": [
+    "che",
+    "chey",
+    "kh",
+    "oiin",
+    "oke",
+    "ol",
+    "or",
+    "oty"
+   ]
+  },
+  {
+   "lauf": 87,
+   "beob": 33.0,
+   "erw": 24.47,
+   "verh": 1.35,
+   "p": 0.05648,
+   "fam": [
+    "chdy",
+    "cheedyd",
+    "l",
+    "o",
+    "od",
+    "olshe",
+    "oly",
+    "y"
+   ]
+  },
+  {
+   "lauf": 88,
+   "beob": 27.0,
+   "erw": 16.31,
+   "verh": 1.66,
+   "p": 0.00664,
+   "fam": [
+    "chol",
+    "d",
+    "kar",
+    "odar",
+    "ol",
+    "or",
+    "qokeedy",
+    "sheey"
+   ]
+  },
+  {
+   "lauf": 89,
+   "beob": 15.0,
+   "erw": 13.88,
+   "verh": 1.08,
+   "p": 0.40199,
+   "fam": [
+    "che",
+    "l",
+    "ol",
+    "oll",
+    "ote",
+    "oteey",
+    "qo",
+    "s"
+   ]
+  },
+  {
+   "lauf": 90,
+   "beob": 36.0,
+   "erw": 17.63,
+   "verh": 2.04,
+   "p": 0.00332,
+   "fam": [
+    "ain",
+    "d",
+    "kaiin",
+    "l",
+    "ody",
+    "ol",
+    "olol",
+    "oly"
+   ]
+  },
+  {
+   "lauf": 91,
+   "beob": 30.0,
+   "erw": 16.26,
+   "verh": 1.85,
+   "p": 0.00332,
+   "fam": [
+    "chedy",
+    "chody",
+    "d",
+    "l",
+    "oke",
+    "ol",
+    "old",
+    "on"
+   ]
+  },
+  {
+   "lauf": 92,
+   "beob": 34.0,
+   "erw": 19.89,
+   "verh": 1.71,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "l",
+    "o",
+    "od",
+    "otal",
+    "qokaiin",
+    "shar",
+    "t"
+   ]
+  },
+  {
+   "lauf": 93,
+   "beob": 29.0,
+   "erw": 21.44,
+   "verh": 1.35,
+   "p": 0.06312,
+   "fam": [
+    "cheey",
+    "cheyol",
+    "l",
+    "ody",
+    "okedy",
+    "okeotaiim",
+    "ol",
+    "r"
+   ]
+  },
+  {
+   "lauf": 94,
+   "beob": 36.0,
+   "erw": 19.32,
+   "verh": 1.86,
+   "p": 0.00332,
+   "fam": [
+    "che",
+    "cheiii",
+    "daiin",
+    "h",
+    "ke",
+    "l",
+    "ockhe",
+    "ol"
+   ]
+  },
+  {
+   "lauf": 95,
+   "beob": 39.0,
+   "erw": 26.59,
+   "verh": 1.47,
+   "p": 0.00664,
+   "fam": [
+    "che",
+    "kaiin",
+    "l",
+    "o",
+    "oky",
+    "s",
+    "shee",
+    "shey"
+   ]
+  },
+  {
+   "lauf": 96,
+   "beob": 40.0,
+   "erw": 25.06,
+   "verh": 1.6,
+   "p": 0.00332,
+   "fam": [
+    "chiii",
+    "dair",
+    "diii",
+    "dy",
+    "o",
+    "okedy",
+    "or",
+    "ot"
+   ]
+  },
+  {
+   "lauf": 97,
+   "beob": 22.0,
+   "erw": 15.75,
+   "verh": 1.4,
+   "p": 0.07309,
+   "fam": [
+    "chol",
+    "cthy",
+    "l",
+    "ol",
+    "otar",
+    "ote",
+    "r",
+    "shey"
+   ]
+  },
+  {
+   "lauf": 98,
+   "beob": 36.0,
+   "erw": 19.66,
+   "verh": 1.83,
+   "p": 0.00332,
+   "fam": [
+    "chol",
+    "chy",
+    "ckhy",
+    "h",
+    "l",
+    "okain",
+    "ol",
+    "qo"
+   ]
+  },
+  {
+   "lauf": 99,
+   "beob": 36.0,
+   "erw": 18.89,
+   "verh": 1.91,
+   "p": 0.00332,
+   "fam": [
+    "chey",
+    "chor",
+    "oh",
+    "okeey",
+    "ol",
+    "olshodaiim",
+    "or",
+    "qol"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "Lz": {
+  "n": 299,
+  "types": 264,
+  "hapax": 238,
+  "hapax_pct": 79.6,
+  "top": 5,
+  "top_w": 4.83,
+  "okot": 52.2
+ },
+ "Pharma": {
+  "n": 234,
+  "types": 220,
+  "hapax": 208,
+  "hapax_pct": 88.9,
+  "top": 3,
+  "top_w": 2.83,
+  "okot": 32.1
+ },
+ "shared_types": 14,
+ "shared_list": [
+  "okaiin",
+  "okary",
+  "okeeos",
+  "okeody",
+  "okeoly",
+  "okody",
+  "oky",
+  "osary",
+  "otal",
+  "otalam",
+  "otaldy",
+  "otaly",
+  "otary",
+  "otoly"
+ ],
+ "ref_zandbergen": {
+  "Lz": {
+   "hapax_pct": 80,
+   "top": 5,
+   "top_w": 4.8,
+   "okot": 52
+  },
+  "Pharma": {
+   "hapax_pct": 89,
+   "top": 3,
+   "top_w": 2.8,
+   "okot": 32
+  },
+  "shared": 13
+ },
+ "abbruch": false,
+ "je_typ": {
+  "Lz": {
+   "n": 299,
+   "einwort_regulaer": 263,
+   "im_fliesstext_pct": 50.6,
+   "rang_median": 625,
+   "top50_pct": 6.1,
+   "hapax_pct": 79.6,
+   "top_w": 4.83,
+   "okot": 52.2
+  },
+  "Lf": {
+   "n": 194,
+   "einwort_regulaer": 179,
+   "im_fliesstext_pct": 49.7,
+   "rang_median": 779,
+   "top50_pct": 3.9,
+   "hapax_pct": 88.7,
+   "top_w": 2.0,
+   "okot": 32.0
+  },
+  "Lc": {
+   "n": 40,
+   "einwort_regulaer": 36,
+   "im_fliesstext_pct": 11.1,
+   "rang_median": 1009,
+   "top50_pct": 2.8,
+   "hapax_pct": 100.0,
+   "top_w": 1.0,
+   "okot": 32.5
+  },
+  "Ls": {
+   "n": 76,
+   "einwort_regulaer": 74,
+   "im_fliesstext_pct": 45.9,
+   "rang_median": 1569,
+   "top50_pct": 0.0,
+   "hapax_pct": 100.0,
+   "top_w": 1.0,
+   "okot": 39.5
+  },
+  "Ln": {
+   "n": 63,
+   "einwort_regulaer": 62,
+   "im_fliesstext_pct": 74.2,
+   "rang_median": 563,
+   "top50_pct": 12.9,
+   "hapax_pct": 90.5,
+   "top_w": 2.0,
+   "okot": 36.5
+  },
+  "Lt": {
+   "n": 47,
+   "einwort_regulaer": 41,
+   "im_fliesstext_pct": 53.7,
+   "rang_median": 616,
+   "top50_pct": 9.8,
+   "hapax_pct": 91.5,
+   "top_w": 1.83,
+   "okot": 53.2
+  },
+  "L0": {
+   "n": 160,
+   "einwort_regulaer": 124,
+   "im_fliesstext_pct": 64.5,
+   "rang_median": 81,
+   "top50_pct": 24.2,
+   "hapax_pct": 51.9,
+   "top_w": 10.33,
+   "okot": 6.9
+  },
+  "fRos": {
+   "n": 137,
+   "einwort_regulaer": 120,
+   "im_fliesstext_pct": 55.0,
+   "rang_median": 779,
+   "top50_pct": 5.8,
+   "hapax_pct": 86.9,
+   "top_w": 2.0,
+   "okot": 31.4
+  }
+ }
+}

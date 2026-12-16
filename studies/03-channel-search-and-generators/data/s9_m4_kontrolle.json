@@ -1,0 +1,83 @@
+[
+ {
+  "scheme": "P1b",
+  "eps": 0.0,
+  "step": 1,
+  "S4a": 0.08010601504414483,
+  "S4b": 0.03136456211812627,
+  "S4b_sh": 0.026340801086218602,
+  "probe": "eetieealdatidasiemeiesletisaeiuseieesidseeeebeiueeebisarssri"
+ },
+ {
+  "scheme": "P1b",
+  "eps": 0.2,
+  "step": 1,
+  "S4a": 0.0258118374595111,
+  "S4b": 0.02723693143245078,
+  "S4b_sh": 0.027128309572301425,
+  "probe": "erssmsasuaateaetoeeaeteettmaceeeetaemeemencerraeeeamtlanatnt"
+ },
+ {
+  "scheme": "P1b",
+  "eps": 0.0,
+  "step": 2,
+  "S4a": -0.034219237425995086,
+  "S4b": 0.029735234215885947,
+  "S4b_sh": 0.02878479293957909,
+  "probe": "etsttstssuesusosisessssiesssesisueesssssssauesmssiuissussusi"
+ },
+ {
+  "scheme": "P3",
+  "eps": 0.0,
+  "step": 1,
+  "S4a": 0.18260430349081425,
+  "S4b": 0.07229778095919828,
+  "S4b_sh": 0.027678358387019805,
+  "probe": "itesaieuin"
+ },
+ {
+  "scheme": "P3",
+  "eps": 0.2,
+  "step": 1,
+  "S4a": -0.0037717293904608873,
+  "S4b": 0.023383440706275353,
+  "S4b_sh": 0.025053686471009307,
+  "probe": "tuesaeeite"
+ },
+ {
+  "scheme": "P3",
+  "eps": 0.0,
+  "step": 2,
+  "S4a": -0.019120937055745024,
+  "S4b": 0.01956573610116917,
+  "S4b_sh": 0.02052016225244572,
+  "probe": "imdenitdsp"
+ },
+ {
+  "scheme": "P1a",
+  "eps": 0.0,
+  "step": 1,
+  "S4a": 0.34131073799463385,
+  "S4b": 0.10338085539714868,
+  "S4b_sh": 0.021941615750169723,
+  "probe": "neuillmmnauigatiineeetieriteeaopriaetieterceesieseaniearteri"
+ },
+ {
+  "scheme": "P1a",
+  "eps": 0.2,
+  "step": 1,
+  "S4a": 0.147832552354636,
+  "S4b": 0.052382892057026474,
+  "S4b_sh": 0.02172437202987101,
+  "probe": "nevruiamnaviaaoioveaetmeritattepriaeteateecessioeeeeieartiii"
+ },
+ {
+  "scheme": "P1a",
+  "eps": 0.0,
+  "step": 2,
+  "S4a": -0.020748161313391744,
+  "S4b": 0.022023082145281737,
+  "S4b_sh": 0.022566191446028512,
+  "probe": "tteostiueodeaeteietmgeeetesetireaadiemniseietereveaeetsneert"
+ }
+]

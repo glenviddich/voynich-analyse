@@ -1,0 +1,12 @@
+E q=0.8 mut=0.6 Abstand 18.3
+  Werte  : r=0.635 L=5.046 T=0.285 D=0.225 loc=1.490 hap=0.575 edge=0.329 nxt=0.035 wmi=0.319
+  Abstand: r=1.6 L=0.5 T=0.1 D=2.3 loc=1.2 hap=2.2 edge=6.1 nxt=2.3 wmi=2.0
+E q=0.8 mut=0.8 Abstand 16.7
+  Werte  : r=0.648 L=5.044 T=0.363 D=0.224 loc=1.554 hap=0.627 edge=0.339 nxt=0.027 wmi=0.222
+  Abstand: r=1.8 L=0.5 T=1.5 D=2.2 loc=0.6 hap=1.1 edge=6.5 nxt=1.4 wmi=1.0
+E q=0.9 mut=0.6 Abstand 19.6
+  Werte  : r=0.645 L=5.092 T=0.276 D=0.206 loc=1.766 hap=0.541 edge=0.316 nxt=0.034 wmi=0.428
+  Abstand: r=1.8 L=0.6 T=0.3 D=1.6 loc=1.5 hap=2.9 edge=5.7 nxt=2.2 wmi=3.1
+E q=0.9 mut=0.8 Abstand 19.2
+  Werte  : r=0.650 L=5.101 T=0.344 D=0.202 loc=1.883 hap=0.612 edge=0.331 nxt=0.031 wmi=0.311
+  Abstand: r=1.9 L=0.6 T=1.1 D=1.5 loc=2.7 hap=1.5 edge=6.2 nxt=1.9 wmi=1.9

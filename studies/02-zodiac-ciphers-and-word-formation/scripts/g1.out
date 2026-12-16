@@ -1,0 +1,10 @@
+Text                                h2/h1  Länge   TTR  Dichte  Nahkop lokal x  PosB  Kollis.
+Voynich                              0.58   4.48  0.29   18.1%   27.5%    1.52  0.18         
+Beda Klartext                        0.85   6.08  0.47    3.6%    3.7%    1.01  0.04       0%
+Beda ohne Vokale                     0.88   3.27  0.33   29.7%   30.4%    1.02  0.04      37%
+Beda Anfangsvokal bleibt             0.81   3.62  0.36   16.2%   16.4%    1.02  0.10      30%
+Beda ohne Vokale + sortiert          0.71   3.27  0.24   33.9%   34.4%    1.01  0.12      60%
+Cato Klartext                        0.83   5.40  0.34    4.4%    6.2%    1.44  0.05       0%
+Cato ohne Vokale                     0.85   2.91  0.22   36.5%   38.8%    1.06  0.06      39%
+Cato Anfangsvokal bleibt             0.78   3.20  0.25   23.9%   25.5%    1.06  0.11      31%
+Cato ohne Vokale + sortiert          0.71   2.91  0.17   40.6%   42.1%    1.04  0.11      57%

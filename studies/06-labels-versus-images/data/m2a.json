@@ -1,0 +1,459 @@
+{
+ "n_reihen": 35,
+ "n_seiten_mehrreihig": 12,
+ "n_reihen_mehrreihig": 32,
+ "n_labelwoerter": 180,
+ "a": {
+  "eigen": 4.0,
+  "fremd_selbe_seite": 9.83,
+  "verhaeltnis": 0.41,
+  "T": -5.83,
+  "p": 0.95001,
+  "andere_seiten_mittel": 8.0,
+  "p_null2": 0.97301
+ },
+ "b": {
+  "eigen": 43.0,
+  "fremd_selbe_seite": 37.5,
+  "verhaeltnis": 1.15,
+  "T": 5.5,
+  "p": 0.14817,
+  "andere_seiten_mittel": 40.16,
+  "p_null2": 0.31334
+ },
+ "c": {
+  "eigen": 12.0,
+  "fremd_selbe_seite": 14.33,
+  "verhaeltnis": 0.84,
+  "T": -2.33,
+  "p": 0.70926,
+  "andere_seiten_mittel": 13.68,
+  "p_null2": 0.74613
+ },
+ "positivkontrolle": {
+  "0.1": 0.105,
+  "0.2": 0.93,
+  "0.4": 1.0
+ },
+ "urteil": "nein",
+ "reihen": [
+  {
+   "page": "f100r",
+   "labels": [
+    "chosaroshol",
+    "sochorcfhy",
+    "otear",
+    "chofary",
+    "sar.char.daiindy",
+    "oraro",
+    "chalsain",
+    "soity",
+    "sosam",
+    "dakocth",
+    "sofam"
+   ],
+   "absatz_woerter": 32
+  },
+  {
+   "page": "f100r",
+   "labels": [
+    "okeeos",
+    "shockhey",
+    "orol",
+    "olcheom",
+    "oteol",
+    "okols"
+   ],
+   "absatz_woerter": 56
+  },
+  {
+   "page": "f100v",
+   "labels": [
+    "tolchd",
+    "chols",
+    "opchor",
+    "solsy",
+    "soleesos",
+    "ykchochdy",
+    "ykchdy",
+    "dchdy",
+    "dalsy",
+    "okcheor",
+    "ytchol",
+    "dykchal",
+    "chos.ctharal"
+   ],
+   "absatz_woerter": 78
+  },
+  {
+   "page": "f101v",
+   "labels": [
+    "sairaly",
+    "otaldy",
+    "otol",
+    "ytal",
+    "dokor",
+    "orar",
+    "otarar",
+    "otoly",
+    "soraly",
+    "okol",
+    "arom",
+    "oraram",
+    "oraeep",
+    "dytolg",
+    "olkor",
+    "dolary",
+    "odor",
+    "olaran"
+   ],
+   "absatz_woerter": 182
+  },
+  {
+   "page": "f102r1",
+   "labels": [
+    "daarod",
+    "otodeeodor"
+   ],
+   "absatz_woerter": 27
+  },
+  {
+   "page": "f102r1",
+   "labels": [
+    "okolaly"
+   ],
+   "absatz_woerter": 32
+  },
+  {
+   "page": "f102r1",
+   "labels": [
+    "ddardsh"
+   ],
+   "absatz_woerter": 43
+  },
+  {
+   "page": "f102r2",
+   "labels": [
+    "kodaiig"
+   ],
+   "absatz_woerter": 38
+  },
+  {
+   "page": "f102r2",
+   "labels": [
+    "ok?rolda"
+   ],
+   "absatz_woerter": 49
+  },
+  {
+   "page": "f102r2",
+   "labels": [
+    "loeekadag",
+    "oshea??l",
+    "so???dch"
+   ],
+   "absatz_woerter": 48
+  },
+  {
+   "page": "f102v1",
+   "labels": [
+    "keoraiiin",
+    "okeody",
+    "okeody",
+    "daiisaly",
+    "ypary",
+    "opchytcy"
+   ],
+   "absatz_woerter": 72
+  },
+  {
+   "page": "f102v1",
+   "labels": [
+    "d?indy",
+    "ypcholdy",
+    "loralody",
+    "opchdard"
+   ],
+   "absatz_woerter": 45
+  },
+  {
+   "page": "f102v2",
+   "labels": [
+    "porshols",
+    "soaimy",
+    "oror",
+    "chor",
+    "sachy",
+    "okeos",
+    "okol",
+    "otory",
+    "ok?",
+    "okody",
+    "cheor",
+    "okoroeey",
+    "opchy",
+    "sarol",
+    "olrodar",
+    "tod?"
+   ],
+   "absatz_woerter": 73
+  },
+  {
+   "page": "f102v2",
+   "labels": [
+    "okolky",
+    "osain",
+    "aiky",
+    "okeeoraiin",
+    "okockhy",
+    "os"
+   ],
+   "absatz_woerter": 92
+  },
+  {
+   "page": "f88r",
+   "labels": [
+    "otorchety",
+    "osal",
+    "orald",
+    "oldar",
+    "otoky",
+    "otaly"
+   ],
+   "absatz_woerter": 47
+  },
+  {
+   "page": "f88r",
+   "labels": [
+    "otaldy",
+    "oram",
+    "dary",
+    "okol",
+    "sorory",
+    "otyda"
+   ],
+   "absatz_woerter": 39
+  },
+  {
+   "page": "f88r",
+   "labels": [
+    "ofyskydal",
+    "otor.am",
+    "ofaldo"
+   ],
+   "absatz_woerter": 48
+  },
+  {
+   "page": "f88v",
+   "labels": [
+    "okalyd",
+    "cheocthy",
+    "cpheor",
+    "otar.arody",
+    "otokol"
+   ],
+   "absatz_woerter": 39
+  },
+  {
+   "page": "f88v",
+   "labels": [
+    "otoram",
+    "otora",
+    "cheosdy",
+    "okaiin"
+   ],
+   "absatz_woerter": 92
+  },
+  {
+   "page": "f89r1",
+   "labels": [
+    "okchshy",
+    "qkol",
+    "oldam",
+    "otoldy",
+    "ararchodaiin"
+   ],
+   "absatz_woerter": 47
+  },
+  {
+   "page": "f89r1",
+   "labels": [
+    "ykyd",
+    "chol.ches",
+    "otorain",
+    "okaiin.dan"
+   ],
+   "absatz_woerter": 78
+  },
+  {
+   "page": "f89r2",
+   "labels": [
+    "odory",
+    "doly",
+    "opchosam",
+    "saloiinsheol",
+    "opcheor"
+   ],
+   "absatz_woerter": 44
+  },
+  {
+   "page": "f89r2",
+   "labels": [
+    "otold",
+    "okol.shol.dy",
+    "opchoroiin"
+   ],
+   "absatz_woerter": 62
+  },
+  {
+   "page": "f89r2",
+   "labels": [
+    "korainy",
+    "sodar",
+    "cheys",
+    "cheody",
+    "oporain",
+    "okshdchos"
+   ],
+   "absatz_woerter": 105
+  },
+  {
+   "page": "f89v1",
+   "labels": [
+    "okoraldy",
+    "otoikhy",
+    "otchar",
+    "darshody"
+   ],
+   "absatz_woerter": 145
+  },
+  {
+   "page": "f89v2",
+   "labels": [
+    "choeesy",
+    "okam",
+    "darcheor",
+    "chokaro",
+    "sheol",
+    "chokam"
+   ],
+   "absatz_woerter": 60
+  },
+  {
+   "page": "f89v2",
+   "labels": [
+    "otory",
+    "otair.chody",
+    "dykaran",
+    "opcheedey"
+   ],
+   "absatz_woerter": 104
+  },
+  {
+   "page": "f99r",
+   "labels": [
+    "okaradag",
+    "okar.y",
+    "darar",
+    "oky",
+    "salo",
+    "aro",
+    "ain",
+    "okor",
+    "ralol",
+    "skeeal",
+    "okary",
+    "okolo",
+    "otalam",
+    "otoldy"
+   ],
+   "absatz_woerter": 39
+  },
+  {
+   "page": "f99r",
+   "labels": [
+    "oparal",
+    "oaro",
+    "aloly",
+    "aora?",
+    "choky",
+    "oky",
+    "okeoly",
+    "yteold",
+    "cheotchy"
+   ],
+   "absatz_woerter": 35
+  },
+  {
+   "page": "f99r",
+   "labels": [
+    "tsholdy",
+    "okos",
+    "oekey",
+    "dar",
+    "chockhia",
+    "r.cheyet",
+    "saiiny",
+    "sory",
+    "dam"
+   ],
+   "absatz_woerter": 41
+  },
+  {
+   "page": "f99r",
+   "labels": [
+    "yteoldy",
+    "tolsasy"
+   ],
+   "absatz_woerter": 43
+  },
+  {
+   "page": "f99v",
+   "labels": [
+    "okaramy",
+    "otoldy",
+    "otor.chy",
+    "oldy",
+    "dar.ary",
+    "otaly",
+    "olsy",
+    "arol",
+    "otoky"
+   ],
+   "absatz_woerter": 33
+  },
+  {
+   "page": "f99v",
+   "labels": [
+    "okoldody",
+    "oeeesary",
+    "daiiinc",
+    "sary",
+    "saiino",
+    "otolsar",
+    "osary"
+   ],
+   "absatz_woerter": 37
+  },
+  {
+   "page": "f99v",
+   "labels": [
+    "darolaly",
+    "okechy",
+    "otal",
+    "chor.olekor",
+    "okeodor",
+    "olky",
+    "doldam"
+   ],
+   "absatz_woerter": 35
+  },
+  {
+   "page": "f99v",
+   "labels": [
+    "oralas"
+   ],
+   "absatz_woerter": 41
+  }
+ ]
+}

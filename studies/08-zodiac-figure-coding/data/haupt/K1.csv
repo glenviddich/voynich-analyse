@@ -1,0 +1,299 @@
+id,halteschnur,freier_schweif,stern_lage,strahlen,gefaess,kleid,kopf,blick,brueste,arm_frei,notiz
+f70v1.10,n,n,?,?,j,j,bedeckt,frontal,j,?,hand fasst untere zacke; andere hand im gefaess
+f70v1.11,n,n,schulter,?,j,n,bedeckt,frontal,j,?,Hand an verlaengerter Zacke unter 2x; Haube und Schleier
+f70v1.13,n,?,?,?,j,n,?,links,?,?,gestreifte Schnur vom Stern endet an Schulter/Ruecken nicht an Hand; Haende im Gefaess
+f70v1.14,?,?,?,6,j,n,?,?,?,?,schnur endet am gefaessrand; keine hand am stern
+f70v1.15,?,?,?,?,j,j,bedeckt,frontal,j,?,stern ausserhalb links; linie vom linken rand zur hand am gefaessrand
+f70v1.16,?,?,?,?,j,?,bedeckt,frontal,?,?,stern am linken rand angeschnitten; linie vom stern zum arm unklar; haende im gefaess
+f70v1.17,j,n,?,?,j,?,bedeckt,frontal,j,huefte,Haube Schnur zur Hand an Huefte
+f70v1.2,n,n,?,?,j,n,bloss,rechts,j,?,verlaengerte zacke zur hand unter 2x; freie hand am kopf erhoben
+f70v1.3,n,n,?,?,j,n,bloss,rechts,j,huefte,hand an unterer zacke; sternmitte nahe scheitel
+f70v1.4,j,n,?,7,j,?,bedeckt,rechts,j,?,Schnur aus verlaengerter Zacke zur Hand Mantel offen Schleier
+f70v1.5,n,n,schulter,?,j,j,bedeckt,rechts,j,?,hand an kurzer linie an unterer zacke; stern am bildrand angeschnitten
+f70v1.6,?,n,?,?,j,j,?,?,?,?,Schnur endet an Schulter Haende in Wanne
+f70v1.7,?,n,?,?,j,?,bedeckt,?,j,?,Schnur endet am Arm/Ellbogen unklar ob Hand; Stern bemalt
+f70v1.8,n,n,?,7,j,?,bedeckt,frontal,j,?,beide Haende an Huefte - keine Hand am Stern; verlaengerte Zacke unter 2x reicht zur Schulter
+f70v1.9,?,?,?,6,j,n,?,?,j,?,schnur endet am gefaessrand; gepunktetes band um kopf unklar
+f70v2.10,?,?,?,?,j,n,bedeckt,?,j,?,blaues kopftuch; schnur endet am gefaessrand
+f70v2.11,?,?,?,?,j,n,bedeckt,frontal,j,?,Schnur vom Stern endet ueber Schulter nahe Gefaessrand; Haende im Gefaess; blaues Kopftuch
+f70v2.12,?,?,?,?,j,n,bedeckt,?,j,?,Schnur endet am Wannenrand blaue Haube
+f70v2.13,?,?,?,?,j,n,?,rechts,j,?,Schnur endet am Wannenrand blaue Kopfform ohne Kante
+f70v2.14,?,?,?,?,j,n,bedeckt,frontal,?,?,Schnur endet am Wannenrand
+f70v2.15,?,?,?,?,j,n,bloss,rechts,j,?,schnur endet am gefaessrand; keine hand am stern
+f70v2.16,?,?,schulter,8,j,n,bloss,rechts,j,?,Schnur endet am Gefaessrand bei moeglicher Hand
+f70v2.17,?,?,?,?,j,n,bloss,rechts,j,?,Schnur endet am Wannenrand
+f70v2.18,?,?,schulter,6,j,?,bedeckt,?,?,?,Schnur vom Stern endet am Gefaessrand; Hand nicht sichtbar; Kapuze/Schleier
+f70v2.19,?,?,ueber,?,j,n,bloss,rechts,j,?,Schnur endet blass nahe Schulter keine Hand am Stern Wanne
+f70v2.2,j,n,?,?,j,n,bloss,?,?,?,geschwungene Schnur zur rechten Hand ueber Gefaessrand
+f70v2.20,?,?,?,?,j,n,bloss,frontal,j,?,Schnur endet am Wannenrand
+f70v2.22,?,n,darunter,?,n,n,?,?,?,?,stark verblasst; Falz quer; Hand unklar
+f70v2.23,n,n,?,?,n,n,bloss,?,?,?,blass Hand an Zacke gruenes Objekt daneben
+f70v2.24,n,n,?,?,n,?,?,?,?,?,verblasst; Hand knapp unter Stern; Roehre rechts neben Figur unklar
+f70v2.25,j,n,?,?,n,?,bedeckt,frontal,?,?,blasse lange linie von unterer zacke zur hand; gefaess unklar
+f70v2.26,j,n,?,?,n,n,bloss,?,j,?,Stern links angeschnitten; Schnur zur Hand; freie Hand fasst Objekt neben Koerper
+f70v2.27,?,?,?,?,n,n,?,?,?,?,Arm zum linken Bildrand Stern rechts ohne Verbindung Korb neben Figur
+f70v2.28,?,?,?,?,n,?,?,?,?,?,keine Zielfigur
+f70v2.29,?,?,?,?,n,n,bloss,frontal,j,?,Linie vom Stern endet am Ellbogen des erhobenen Arms; Hand offen ueber Abstand ca 1 Sterndurchmesser
+f70v2.3,?,?,?,?,j,n,bloss,rechts,j,?,Linie vom Stern endet an Schulter - Arm oder Schnur unklar; Haende an Brust
+f70v2.30,?,?,?,?,n,?,?,links,?,?,Falte ueber Figur Hand nicht erkennbar
+f70v2.31,?,?,darunter,?,j,?,bedeckt,frontal,?,?,figur in gepunkteter roehre; schnur vom stern endet am roehrenrand; hand unklar
+f70v2.4,?,?,?,?,j,n,bloss,rechts,?,?,verbindung stern-schulter unklar ob arm oder schnur; text ueber stern
+f70v2.5,?,?,?,?,j,n,?,frontal,?,?,Schnur endet am Wannenrand Haende im Gefaess
+f70v2.6,?,?,?,?,j,n,bedeckt,frontal,n,?,Linie vom Stern unten fuehrt zum Gefaessrand - Arm oder Schnur unklar
+f70v2.7,j,n,schulter,?,j,n,?,frontal,j,?,Schnur endet nahe Hand am Bauch; Strahlen unsicher
+f70v2.8,n,n,?,?,j,n,bedeckt,frontal,j,?,blaue kappe mit kante; hand an unterer zacke
+f70v2.9,?,?,?,?,j,n,bloss,frontal,j,?,schnur vom stern endet am zuberrand; haende verdeckt
+f71r.10,n,n,?,?,j,j,bedeckt,frontal,?,?,hand an unterer zacke; freie hand im zuber
+f71r.11,n,n,?,?,j,j,bedeckt,frontal,?,?,hand an unterer linker zacke; haube mit rand
+f71r.13,n,n,?,8,j,j,bedeckt,?,?,huefte,Hut mit Krempe Hand an Zacke Fass
+f71r.14,n,n,?,?,j,j,bedeckt,frontal,?,huefte,Stern am Bildrand angeschnitten Hand an Zacke Schleier
+f71r.15,n,n,?,?,j,j,bedeckt,?,?,huefte,Gesicht verwischt Stern angeschnitten
+f71r.16,n,n,ueber,?,j,j,?,frontal,?,?,Stern rechts angeschnitten; Hand am Sternunterteil; Kopfumriss ohne klare Kante
+f71r.17,n,n,schulter,?,j,n,bedeckt,frontal,j,?,Stern rechts angeschnitten; Kappe mit Knopf; freie Hand am Zuberrand
+f71r.2,n,n,?,6,j,j,bedeckt,rechts,?,?,Hand an Zacke; Kappe mit Kante; Stern nahe Scheitelhoehe
+f71r.3,n,n,schulter,?,j,j,bedeckt,?,?,?,stern am rechten rand angeschnitten; hand an unterer zacke; kapuze
+f71r.4,n,n,?,?,j,j,?,frontal,?,?,Hand fasst Zacke Fass Kopf Kante unklar
+f71r.5,n,n,?,7,j,j,?,frontal,?,?,Hand fasst Zacke; Stern nahe Schulterlinie
+f71r.6,n,n,?,?,j,j,bedeckt,?,j,?,Stern rechts angeschnitten; Kranz/Schleier mit Kante; freie Hand im Zuber
+f71r.7,n,n,?,6,j,j,bedeckt,rechts,?,?,Hand an Zacke; Haube/Schleier mit Kante; rotes Gewand
+f71r.8,n,n,?,?,j,j,bedeckt,rechts,?,?,Stern rechts angeschnitten; Hut
+f71r.9,n,n,?,7,j,j,bloss,?,?,?,Hand an verlaengerter Zacke (unter 2x); gruenes Oberteil
+f71v.10,n,n,?,?,j,?,bedeckt,rechts,j,?,Kappe mit Rand; Hand an Zackenspitze; Kleidung unklar
+f71v.11,j,n,?,?,j,j,?,frontal,?,huefte,lange schnur von hand zu stern; kopf haube oder haar unklar; zuber nur umriss
+f71v.13,n,n,?,?,j,j,?,frontal,?,?,Stern rechts angeschnitten; dunkler Strich am Scheitel unklar
+f71v.14,n,n,schulter,?,j,j,bedeckt,?,?,huefte,Hut mit Krempe Stern am Rand angeschnitten Fass
+f71v.15,?,n,?,?,j,j,?,frontal,?,?,Stern blass und angeschnitten; Linie zur Hand evtl Schnur
+f71v.16,n,n,?,?,j,n,bedeckt,frontal,j,?,Hand an Zacke unten links; gruener Kranz; Strahlen unsicher
+f71v.17,n,n,?,?,j,j,bedeckt,frontal,?,?,Stern rechts angeschnitten; Haube; freie Hand am Gefaessrand
+f71v.2,n,n,?,?,j,j,bedeckt,rechts,?,huefte,Stern rechts angeschnitten; heller Hut mit Rand
+f71v.3,n,n,?,7,j,j,bloss,frontal,?,?,Lockenkopf Hand an Zacke Fass
+f71v.4,n,n,schulter,?,j,j,bedeckt,rechts,?,huefte,Hand an Zackenspitze; gruener Hut
+f71v.5,n,n,?,7,j,j,bedeckt,rechts,?,?,gruene Kappe Hand an Zacke Fass
+f71v.6,n,n,?,?,j,j,bedeckt,?,?,?,Hand an Zacke; Haube; freie Hand im Zuber
+f71v.7,n,n,?,?,j,j,bedeckt,?,?,huefte,gruene kappe; hand an linker zacke; kurze linie oben zum text
+f71v.8,n,n,?,?,j,n,bloss,rechts,j,?,Hand an normaler Zacke; freie Hand im Zuber
+f71v.9,n,j,?,?,j,n,bloss,rechts,j,?,Hand an Zacke feine Linie ins Textband freie Hand in Wanne
+f72r1.10,n,n,?,?,n,n,?,?,j,huefte,hand an unterer zacke; kopfumriss ohne klare kante
+f72r1.11,n,n,?,?,n,n,bloss,?,j,huefte,hand an unterer zacke; sternmitte nahe scheitel
+f72r1.13,?,?,?,?,j,j,?,rechts,?,huefte,stern im loch des pergaments; kopf evtl haube
+f72r1.14,n,n,?,?,j,n,?,?,j,huefte,Hand an Zackenspitze; Kopf ockergefuellt ohne Kante
+f72r1.15,n,n,?,7,j,n,bedeckt,?,j,?,Hand an Zacke; Hut; Nase an Drittelgrenze
+f72r1.16,n,n,?,?,j,n,?,?,j,?,Hand am Sternkoerper verdeckt Zacke
+f72r1.17,n,n,?,7,j,n,bedeckt,?,n,?,Hand an Zackenspitze; Haube; Stern auf Scheitelhoehe
+f72r1.2,n,n,?,7,n,n,bloss,?,j,huefte,Hand an Zackenspitze; Stern nahe Grenzen
+f72r1.3,n,n,?,7,n,n,bloss,rechts,j,huefte,Hand an Zacke Sternlage knapp an Grenzen
+f72r1.4,n,n,?,8,n,n,bloss,?,j,huefte,hand an spitze der unteren linken zacke
+f72r1.5,n,n,?,7,n,n,bloss,rechts,j,huefte,Hand an unterer Zacke
+f72r1.6,n,n,?,?,n,n,bloss,frontal,j,huefte,Hand an unterer Zacke Stern blass
+f72r1.7,n,n,?,?,n,n,bloss,rechts,j,ausgestreckt,hand an unterer linker zacke; freier arm schraeg vom koerper weg
+f72r1.8,n,n,?,?,n,n,bloss,rechts,j,huefte,Hand an unterer Zacke
+f72r1.9,n,n,schulter,?,n,n,bloss,rechts,j,huefte,Hand am Sternkoerper; obere Zacke beruehrt Text; Stern rechts knapp am Rand
+f72r2.1,?,?,?,?,n,?,?,?,?,?,Figur durch Falz/Verfaerbung weitgehend unkenntlich
+f72r2.10,n,n,?,8,n,n,bloss,frontal,j,huefte,Hand an Zackenspitze; Stern zwischen Grenzen knapp
+f72r2.11,n,n,?,?,n,n,?,?,n,huefte,Hand fasst Zacke Kopfkante unklar
+f72r2.12,n,n,?,?,n,n,bloss,?,j,ausgestreckt,hand an zacke; stern auf schulterhoehe
+f72r2.13,n,n,?,?,n,n,bloss,?,j,huefte,Hand an Zacke unten links; Gesicht undeutlich
+f72r2.14,?,?,?,?,n,n,bloss,rechts,j,?,kein Stern im Ausschnitt; nur ein Arm an Huefte
+f72r2.15,n,n,?,?,n,n,bloss,rechts,j,huefte,Hand fasst Stern Sternmitte nahe Scheitelgrenze
+f72r2.16,n,n,?,?,n,n,bloss,rechts,j,huefte,Hand an Zacke; steht auf Kissen nicht im Gefaess
+f72r2.17,n,n,?,?,n,j,bedeckt,rechts,?,ausgestreckt,hand fasst sternkoerper; kappe mit krempe
+f72r2.18,n,n,schulter,?,n,j,?,frontal,?,?,Hand an Zacke; Tunika; steht auf Rolle nicht darin
+f72r2.19,n,n,?,?,n,j,bloss,frontal,?,huefte,Stern blass; Hand an unterer Zacke; langes Kleid
+f72r2.2,n,n,?,7,n,n,bedeckt,frontal,?,huefte,Hand an Zacke; Kappe mit Perlband; ein Bogen an Brust
+f72r2.20,?,?,?,?,n,n,bloss,frontal,n,huefte,blass Hand am Stern Linienlaengen unklar
+f72r2.21,?,?,?,?,n,n,bloss,?,n,huefte,stern rechts sehr blass; hand zum stern erhoben
+f72r2.23,n,n,schulter,6,n,n,bedeckt,frontal,j,huefte,Hand an unterer Zacke; Haube mit Punktband
+f72r2.24,n,n,?,?,n,n,bloss,frontal,j,huefte,hand an unterer zacke; stern nahe schulterlinie
+f72r2.25,n,n,?,?,n,n,bloss,frontal,j,huefte,Hand fasst Zacke Stern links gehoert Nachbarin
+f72r2.26,?,?,schulter,?,n,n,?,frontal,j,?,keine Hand am Stern sichtbar; blasse Bogenlinie Stern Richtung Figur; Stern als Farbklecks
+f72r2.27,n,n,?,?,n,n,bloss,frontal,?,huefte,hand am sternkoerper; sternmitte nahe scheitel
+f72r2.28,n,n,?,?,n,n,bloss,rechts,n,huefte,Hand an Zacke keine Brust gezeichnet
+f72r2.29,n,n,?,?,n,n,bloss,?,n,huefte,Hand an unteren Zacken; Nase grenzwertig
+f72r2.3,n,n,?,?,n,n,bloss,?,?,huefte,Hand an Zacke links unten; Stern nahe Schulterlinie
+f72r2.30,n,n,?,?,n,n,bloss,?,j,huefte,Hand am Sternkoerper; Gesicht undeutlich
+f72r2.31,n,n,schulter,7,n,n,bloss,rechts,?,ausgestreckt,hand an unterer linker zacke; stern_lage knapp
+f72r2.4,n,n,?,?,n,n,bedeckt,rechts,j,huefte,Kappe Hand an Zacke Tuchzipfel an Huefte
+f72r2.5,n,n,?,?,n,n,?,rechts,j,huefte,Hand an unterer Zacke; Sternmitte nahe Scheitelhoehe; Kopfputz unklar
+f72r2.7,n,n,?,?,n,n,bloss,?,j,ausgestreckt,hand am sternkoerper; sternmitte nahe scheitel
+f72r2.8,n,n,?,?,n,n,bloss,?,j,huefte,hand an unterer zacke; nase grenze mitteldrittel
+f72r2.9,n,n,?,7,n,n,?,frontal,j,huefte,hand an linker zacke; frisur oder haube unklar
+f72r3.10,n,j,?,?,n,n,bloss,rechts,j,huefte,hand an unterer zacke; schnur nach unten endet frei am boden
+f72r3.11,?,?,?,?,n,n,bloss,rechts,j,?,kein Stern sichtbar
+f72r3.12,n,j,?,?,n,n,bloss,?,j,huefte,hand an linker zacke; schnur nach unten endet frei
+f72r3.13,n,j,?,?,n,n,bloss,rechts,?,huefte,Hand fasst Stern geschwungener Schweif endet frei
+f72r3.15,n,j,?,?,n,n,bloss,frontal,j,huefte,Hand am Sternkoerper; lange Linie vom Stern nach unten endet frei an Kreislinie
+f72r3.16,n,n,?,?,n,n,bloss,frontal,n,huefte,Hand fasst Sternkoerper Stern nahe Scheitelgrenze
+f72r3.17,n,n,?,7,n,n,bloss,frontal,n,huefte,Hand fasst Zacke; Sternmitte nahe Scheitelhoehe
+f72r3.18,n,j,?,?,n,n,?,?,?,huefte,stark verblasst; lange Linie vom Stern endet frei unten
+f72r3.19,j,n,?,?,n,n,?,rechts,?,?,lange Schnur zur Hand; Falz quer ueber Rumpf; Sternmitte nahe Scheitelhoehe
+f72r3.2,n,j,?,?,n,n,?,rechts,n,huefte,Hand am Sternkoerper; lange Schweiflinie endet frei am Textband
+f72r3.20,?,?,?,?,n,n,bloss,rechts,j,?,kein Stern erkennbar; Arme undeutlich
+f72r3.21,n,n,?,?,n,n,bloss,rechts,?,ausgestreckt,Hand an Zacke Stern am Rand
+f72r3.22,n,j,?,?,n,n,bloss,rechts,j,ausgestreckt,hand an unterer zacke; schweif vom stern nach unten endet frei
+f72r3.23,n,j,?,?,n,n,bloss,rechts,j,huefte,hand an zacke; geschwungene linie vom stern nach unten endet frei
+f72r3.24,?,?,?,?,n,n,bloss,rechts,j,?,stern am bildrand angeschnitten; verbindung hand-stern unklar
+f72r3.25,n,n,schulter,?,n,n,bloss,?,?,huefte,Hand an Zacke Brust vom Arm verdeckt
+f72r3.27,n,n,?,?,n,n,bloss,rechts,j,huefte,stern am rand angeschnitten; hand an zacke
+f72r3.28,n,n,?,?,n,n,?,frontal,j,huefte,Hand an unterer Zacke; Kopf ockergefuellt ohne klare Kante
+f72r3.29,n,n,?,7,n,n,?,frontal,j,huefte,hand an spitze der unteren linken zacke; kopfform ohne klare kante
+f72r3.3,n,n,?,?,n,n,bedeckt,?,n,huefte,hut mit krempe; stern am rand angeschnitten; hand an zacke
+f72r3.30,n,j,?,?,n,n,bedeckt,rechts,j,huefte,krone; hand an zacke; schnur nach unten endet frei bei fuessen
+f72r3.31,n,j,?,?,n,n,bloss,rechts,?,huefte,hand an normaler zacke; schnur von unterer rechter zacke endet frei unten
+f72r3.32,n,?,?,?,n,n,bloss,?,j,huefte,hand an zacke; schnur nach unten laeuft zum bildrand
+f72r3.33,n,n,?,?,n,n,bedeckt,rechts,n,huefte,Haube mit Rand Hand fasst Zacke
+f72r3.4,n,n,?,8,n,n,bloss,?,n,?,hand unter stern ohne beruehrung; keine hand haelt stern
+f72r3.5,n,n,?,?,n,n,?,rechts,n,huefte,hand fasst untere linke zacke; kopfform unklar
+f72r3.6,?,j,?,?,n,?,?,?,?,?,figur durch falte/abrieb fast unsichtbar; lange schnur vom stern nach unten endet frei
+f72r3.7,n,j,?,?,n,n,bloss,frontal,j,huefte,Hand an Zacke; lange Linie vom Stern frei bis Bodenlinie
+f72r3.8,?,?,?,?,n,n,bloss,rechts,j,?,kein Stern im Ausschnitt beide Haende an Linien
+f72r3.9,n,j,?,?,n,n,bloss,rechts,j,ausgestreckt,hand an unterer zacke; schweif vom stern nach unten endet frei am textband
+f72v1.10,n,n,?,8,n,n,bloss,rechts,j,ausgestreckt,Hand an unteren Zacken Stern gross
+f72v1.11,n,n,?,?,n,n,?,rechts,j,huefte,hand fasst normale zacke; zackenspitze in hand
+f72v1.12,n,n,?,?,n,n,?,rechts,j,huefte,Hand fasst Stern von unten Kopfform unklar
+f72v1.13,n,n,?,?,n,n,bedeckt,rechts,j,huefte,Hut mit Krempe Hand an Zacke
+f72v1.14,n,n,?,?,n,n,bloss,?,j,huefte,hand an unterer zacke; stern am rand
+f72v1.15,j,n,?,?,n,n,bloss,rechts,j,huefte,Schnur vom Stern endet nahe Hand an Schulter; Stern blass
+f72v1.16,n,n,?,?,n,n,bloss,rechts,j,?,Hand an untere Zacke; Strahlen 7 oder 8
+f72v1.17,n,n,?,?,n,n,bloss,rechts,j,?,Hand an Zacke freie Hand nicht sichtbar
+f72v1.18,n,n,?,?,n,n,bloss,rechts,j,huefte,hand an unterer zacke; sternmitte nahe scheitel
+f72v1.19,?,?,?,?,n,?,?,?,?,?,keine Zielfigur
+f72v1.2,?,j,?,?,n,n,bloss,?,j,?,sehr blass; lange linie vom stern nach oben ins textband; hand am stern nicht erkennbar
+f72v1.20,n,n,?,?,n,n,bedeckt,frontal,j,huefte,Stern blass; Hand an unterer Zacke
+f72v1.21,n,n,?,?,n,n,bloss,?,j,?,keine hand am stern; stern blass
+f72v1.23,n,n,?,?,n,n,bloss,rechts,j,huefte,Hand fasst Stern
+f72v1.24,n,n,?,?,n,n,bloss,rechts,j,huefte,hand an unteren zacken; sternmitte auf scheitelhoehe
+f72v1.25,n,n,?,?,n,n,bloss,?,?,huefte,blass; gebeugter arm zur unteren linken zacke
+f72v1.26,n,n,?,?,n,n,bloss,?,j,huefte,Hand am Sternunterteil Gesichtsrichtung unklar
+f72v1.27,n,n,?,?,n,n,bloss,rechts,j,huefte,blass Hand an unterer Zacke
+f72v1.28,n,n,?,?,n,n,?,rechts,j,huefte,offene hand kurz vor stern ohne schnur; loch im pergament links
+f72v1.29,n,n,?,?,n,n,bedeckt,rechts,j,huefte,zackenkrone; hand an unterer zacke; sternmitte knapp an scheitelgrenze
+f72v1.3,n,n,?,?,n,n,bloss,rechts,j,huefte,hand an unterer linker zacke; blass
+f72v1.30,n,n,?,?,n,n,bloss,rechts,j,huefte,Hand an unteren Zacken
+f72v1.31,n,n,?,6,n,n,bloss,?,j,huefte,hand unter sternkoerper; locken; stern nahe scheitel
+f72v1.32,n,n,?,?,n,n,?,rechts,j,huefte,Hand fasst Zacke Stern beruehrt Haar
+f72v1.4,n,n,?,?,n,n,bloss,frontal,j,ausgestreckt,Hand an Zacke Stern am Rand
+f72v1.5,n,n,?,?,n,n,bloss,rechts,j,huefte,Hand am Sternkoerper unten
+f72v1.6,n,n,?,?,n,n,bloss,rechts,j,huefte,Hand an langer Zacke unter 2x
+f72v1.7,n,n,?,?,n,n,bloss,?,j,huefte,Hand an unteren Zacken Nase an Drittelgrenze
+f72v1.8,n,n,?,?,n,n,?,frontal,j,?,hand an unterer linker zacke; kopfumriss evtl kappe ohne kante
+f72v1.9,n,n,?,?,n,n,bedeckt,rechts,j,huefte,Hand fasst untere Zacke (Spitze verdeckt); Krone; Stern nahe Scheitel
+f72v2.10,?,?,?,?,n,n,?,?,j,?,stark verblasst; stern nicht erkennbar
+f72v2.11,n,n,?,?,n,n,bloss,?,j,?,keine Hand am Stern erkennbar; Stern blass
+f72v2.12,n,n,?,?,n,n,?,rechts,j,ausgestreckt,Hand an Zacke dunkles Band am Kopf unklar
+f72v2.13,n,n,?,7,n,n,bloss,rechts,j,huefte,Hand an unterer Zacke
+f72v2.14,n,n,?,?,n,n,bloss,rechts,j,?,Hand an Stern freier Arm nicht sichtbar
+f72v2.15,n,n,?,?,n,n,bloss,rechts,j,huefte,hand an unteren zacken; nase im rechten drittel
+f72v2.16,n,n,?,?,n,n,?,rechts,j,huefte,dunkle Bogenlinie am Kopf Kranz oder Locken Hand an Zacke
+f72v2.17,?,?,?,?,n,n,?,?,j,?,stark verblasst
+f72v2.18,n,n,?,?,n,n,?,?,j,?,blass; obere figur im nachbarring nicht als rumpf erkennbar daher untere figur; hand an unterer zacke
+f72v2.19,?,?,?,?,n,n,?,?,j,?,stark verblasst und von falte gestört
+f72v2.2,n,j,?,?,n,n,bloss,?,?,?,blass Hand an Zacke Schweif vom Stern endet frei
+f72v2.21,n,n,?,?,n,n,?,rechts,?,?,Arm quer vor Brust zur Zacke; Stern rechts angeschnitten
+f72v2.22,n,n,?,?,n,n,bloss,rechts,j,huefte,Hand an Zacke; wohl 8 Zacken aber eine in Hand; freie Hand an Brust
+f72v2.23,n,n,?,?,n,n,bloss,rechts,j,huefte,Hand fasst untere Zacke
+f72v2.24,?,?,?,?,n,n,bloss,rechts,j,?,keine Hand am Stern Schnur fuehrt nach links weg
+f72v2.25,n,n,?,?,n,n,bloss,rechts,n,huefte,hand an verlaengerter zacke unter 2x; stern nahe schulterlinie
+f72v2.26,n,n,?,?,n,n,?,rechts,j,?,Hand knapp vor Zacke ohne Kontakt dunkle Bogenlinie am Kopf
+f72v2.27,n,n,?,?,j,n,bloss,rechts,j,?,Hand fasst Zacke Beine in Becken freie Hand grenzwertig
+f72v2.28,n,n,?,?,n,n,bloss,?,j,huefte,hand an unterer zacke nahe sternkoerper
+f72v2.29,n,n,?,?,n,n,bloss,?,j,ausgestreckt,Hand an Stern Nase an Drittelgrenze
+f72v2.3,n,n,?,?,n,n,?,rechts,?,?,Hand(e) an unterer Zacke; Arm vor Brust; zweiter Arm unklar
+f72v2.30,?,?,?,?,n,n,bloss,?,j,?,Stern am rechten Rand angeschnitten und blass; Lockenkopf
+f72v2.31,?,?,?,?,n,n,bloss,rechts,j,?,blass Arm zum Stern Verbindung unklar
+f72v2.32,n,n,?,?,n,n,bloss,?,j,huefte,Hand an verlaengerter Zacke unter 2x
+f72v2.4,n,n,?,?,n,n,bedeckt,rechts,j,huefte,Hand an unteren Zacken; gezackte Kante auf Scheitel (Krone?)
+f72v2.5,?,?,?,?,n,n,bloss,?,j,?,lange Linie vom Stern zur Huefte Hand unklar
+f72v2.6,n,n,?,?,n,n,bloss,frontal,j,huefte,Stern blass; Hand an unterer linker Zacke
+f72v2.7,?,?,?,?,n,n,bloss,?,j,?,stern und rechter arm stark verblasst
+f72v2.8,?,?,?,?,n,?,?,?,?,?,fast vollstaendig verblasst Falte
+f72v2.9,?,?,?,?,n,n,?,?,?,?,sehr blass; kopf kaum sichtbar; stern rechts undeutlich
+f72v3.10,?,?,?,?,n,n,?,?,?,?,stark verblasst; Falz ueber Kopf
+f72v3.11,?,?,?,?,n,n,?,?,j,?,stark verblasst unter Falz; Kopf und Hand am Stern nicht erkennbar
+f72v3.12,?,n,?,?,n,n,?,?,?,?,stark verblasst; Hand nahe Zacke
+f72v3.13,n,n,?,?,n,n,bloss,rechts,n,huefte,Hand an unterer Zacke; Stern rechts angeschnitten
+f72v3.14,?,?,?,?,n,n,?,?,j,?,stark verblasst; Stern am rechten Bildrand angeschnitten
+f72v3.15,?,?,?,?,n,n,bloss,rechts,?,huefte,stern verblasst kaum sichtbar; hand erhoben
+f72v3.16,n,n,?,?,n,n,bloss,?,?,?,blass und von falte gestört; hand an unteren zacken
+f72v3.17,n,n,?,?,n,n,bloss,?,j,?,blass Hand an Stern Schlaufe links unklar
+f72v3.18,n,n,?,?,n,n,bloss,rechts,j,huefte,hand an unterer zacke
+f72v3.19,n,n,?,?,n,n,bloss,rechts,j,huefte,Hand fasst Zacke
+f72v3.2,?,?,?,?,n,?,?,?,?,?,keine Zielfigur
+f72v3.21,n,?,?,?,n,n,bloss,rechts,j,?,hand offen ohne stern; kein stern sicher sichtbar
+f72v3.22,j,n,?,?,n,n,?,rechts,j,?,lange schnur vom linken stern zur gesenkten hand; unsicher welcher stern; andere hand nicht sichtbar
+f72v3.23,n,?,?,?,n,n,bloss,rechts,?,huefte,Hand an unteren Zacken; lange Kurve unter Stern unklar ob Schweif oder Nachbarfigur
+f72v3.24,n,n,?,?,n,n,bloss,?,j,huefte,hand an unterer zacke; stern nahe schulterlinie
+f72v3.25,n,n,?,?,n,n,bloss,?,j,ausgestreckt,blass Hand an Zacke links andere Hand erhoben
+f72v3.26,n,n,?,?,n,n,bedeckt,rechts,j,huefte,rote Krone; Hand an unteren Zacken
+f72v3.27,n,j,?,?,n,n,bloss,rechts,j,?,blass Schlaufe vom Stern endet frei keine Hand am Stern
+f72v3.28,n,n,?,?,n,n,bloss,rechts,j,?,blass Hand an Zacke Stern am Rand
+f72v3.29,?,?,?,?,n,n,bloss,rechts,j,?,blass; rechte Hand unter Stern Verbindung unklar; linker Arm ausgestreckt
+f72v3.3,n,n,?,?,n,n,bloss,?,j,?,Hand an Zacke; Gesicht undeutlich; langes Haar
+f72v3.30,?,?,?,?,n,n,?,rechts,j,?,stark verblasst Stern und Schlaufe unklar
+f72v3.31,?,?,?,?,n,n,?,rechts,j,?,stark verblasst Stern und Schlaufe unklar
+f72v3.32,?,?,?,?,n,?,?,?,?,?,sehr stark verblasst nur Beine erkennbar
+f72v3.4,n,n,?,?,n,n,bloss,rechts,j,?,Hand an Zacken freie Hand unklar
+f72v3.5,n,n,?,?,n,n,bloss,?,j,huefte,Hand an Zacke Stern am Rand
+f72v3.6,n,n,?,?,n,n,bloss,?,j,huefte,hand an unterer linker zacke
+f72v3.7,n,n,?,?,n,n,bloss,rechts,j,huefte,hand an unterer zacke; stern mit text ueberlagert
+f72v3.8,n,n,?,?,n,n,bloss,rechts,j,?,Hand an Zacke freie Hand unklar
+f72v3.9,?,?,schulter,?,n,n,bloss,rechts,j,?,stark verblasst Stern-Linien unklar
+f73r.1,n,n,?,?,n,n,?,?,j,huefte,Stern und Kopf oben angeschnitten; Hand an Zacke
+f73r.10,n,n,?,?,n,n,bloss,frontal,j,?,Hand an verlaengerter Zacke ca 1.7x; Stern nahe Scheitelhoehe
+f73r.11,n,?,?,?,n,n,bloss,?,j,huefte,Hand an Zacke feine Zusatzlinien am Stern
+f73r.12,n,n,?,?,n,n,bloss,rechts,j,?,Hand fasst Stern freier Arm nicht sichtbar
+f73r.13,n,n,schulter,?,n,n,bloss,rechts,j,huefte,Stern am Bildrand angeschnitten
+f73r.14,?,n,?,7,n,n,bloss,rechts,j,?,hand unter stern blass; verbindung unklar
+f73r.15,n,?,?,?,n,n,bedeckt,frontal,j,?,Kranz keine Hand am Stern Stern am Rand angeschnitten
+f73r.16,n,n,?,?,n,n,bloss,rechts,j,?,keine Hand am Stern Arm nach unten links
+f73r.17,n,n,?,?,n,n,bloss,?,j,huefte,blass; hand an unterer linker zacke
+f73r.18,n,n,schulter,?,n,n,bloss,rechts,j,?,stern am rand angeschnitten; freier arm nicht von haar zu trennen
+f73r.19,n,n,?,?,n,n,bloss,rechts,j,?,Hand an unterer Zacke; Haarknoten; Stern nahe Scheitelhoehe
+f73r.2,n,n,?,?,n,n,bloss,rechts,j,ausgestreckt,Hand an Zacke
+f73r.20,n,n,?,?,n,n,bloss,rechts,j,huefte,Hand an Zacke
+f73r.21,n,n,?,?,n,n,bloss,rechts,j,huefte,hand an unterer zacke
+f73r.23,n,n,?,?,n,n,bloss,frontal,j,huefte,Hand fasst Stern unten links und verdeckt Zacke
+f73r.24,n,?,?,?,n,n,bloss,frontal,j,huefte,hand an unterer zacke; lange schnur nach unten bis bildrand
+f73r.25,n,?,?,?,n,n,bloss,frontal,j,huefte,hand an zacke; linie vom stern nach unten endet am bildrand oder bein
+f73r.26,?,?,?,?,n,n,bloss,frontal,j,?,stern und erhobene hand am rechten bildrand
+f73r.27,?,n,schulter,?,n,n,bloss,frontal,j,?,Schnur endet am Koerper ohne sichtbare Hand
+f73r.28,?,?,?,?,n,n,?,rechts,j,?,linke figur naeher an mitte; sehr blass; arme und sternbezug unklar
+f73r.29,n,n,?,?,n,n,bloss,rechts,j,?,blass Hand an Stern unten freie Hand unklar
+f73r.3,n,n,?,?,n,n,?,?,j,huefte,Hand an unterer Zacke Kopf am Rand
+f73r.30,?,?,?,?,n,?,bloss,rechts,?,?,sehr blass; arme und stern unklar
+f73r.31,?,?,?,?,n,?,?,?,?,?,keine Zielfigur
+f73r.32,n,n,?,?,n,n,bloss,?,j,?,rechte Hand greift Stern freie Hand unklar
+f73r.4,j,n,?,?,n,n,bloss,?,j,?,lange Linie zur Hand linker Arm evtl am zweiten Stern
+f73r.6,n,n,?,?,n,n,bloss,?,j,huefte,Hand an unteren Zacken; Tintenfleck am Stern
+f73r.7,n,n,?,?,n,n,bloss,frontal,j,huefte,blasser arm zur unteren zacke
+f73r.8,n,j,?,?,n,n,bloss,?,j,?,lange Linie vom Stern endet frei Richtung Text; Nase unklar
+f73r.9,?,n,?,?,n,n,bloss,links,j,?,Linie Stern-Hand ca 1.9x Zacke Grenzfall; Strahlen 6 oder 7
+f73v.1,?,?,?,?,n,n,?,?,j,?,sehr blass; kein stern im ausschnitt; rechte hand offen am rand
+f73v.10,?,?,?,?,n,n,?,links,j,?,zugehoeriger stern unklar (links oder rechts); arme blass
+f73v.11,?,?,?,?,n,n,?,?,?,?,stark verblasst; Linie Stern-Hand unklar; Nachbarfigur rechts ueberlappt
+f73v.12,n,j,?,?,n,n,bloss,?,j,ausgestreckt,hand an unterer zacke; schnur nach oben ins textband
+f73v.13,?,?,?,?,n,n,?,?,j,?,sehr blass; arm zum stern rechts kaum sichtbar; andere hand am kopf
+f73v.14,?,?,?,?,n,n,?,?,?,?,stark verblasst Sternzuordnung unklar
+f73v.15,?,?,?,?,n,n,?,?,j,?,stark verblasst
+f73v.16,?,n,?,?,n,n,bloss,?,j,?,blass Verbindung Hand-Stern unklar
+f73v.17,n,n,?,?,n,n,?,?,j,huefte,blass Hand an Zacke
+f73v.18,?,?,?,?,n,?,?,?,?,?,keine Zielfigur
+f73v.19,?,?,?,?,n,n,bloss,?,j,?,kein Stern bei Zielfigur sichtbar
+f73v.2,n,n,?,?,n,n,bloss,frontal,j,huefte,hand an unterer zacke
+f73v.20,n,n,?,?,n,n,bloss,frontal,j,huefte,hand am stern; sternmitte auf scheitelhoehe; rechts nur undeutlicher umriss
+f73v.21,?,?,?,?,n,?,?,?,?,?,keine Zielfigur
+f73v.23,n,n,?,?,n,n,bloss,rechts,j,?,stern am rand angeschnitten; freier arm unklar
+f73v.24,n,n,?,?,n,n,bloss,frontal,j,huefte,Hand am Sternkoerper; Stern rechts angeschnitten
+f73v.25,?,?,?,?,n,n,bloss,?,j,?,Sternzuordnung unklar Figur geneigt
+f73v.26,n,n,?,?,n,n,bloss,rechts,j,huefte,Hand an Zacken Stern am Rand angeschnitten
+f73v.27,n,n,?,?,n,n,bloss,rechts,j,ausgestreckt,hand an unteren zacken; stern mit anderen linien ueberlagert
+f73v.28,?,?,?,?,n,n,?,?,?,?,blass ueberlappende Figuren Hand nahe Zacke
+f73v.29,?,?,?,?,n,n,?,rechts,j,huefte,Stern rechts blass und angeschnitten; Hand-Stern-Verbindung unklar
+f73v.3,n,j,?,?,n,n,bloss,frontal,j,?,keine Hand am Stern Schweif vom Stern endet frei
+f73v.30,?,?,?,?,n,n,bloss,rechts,j,?,zugehoerigkeit stern unklar; linker arm mit braunem fleck erhoben
+f73v.31,?,?,?,?,n,n,?,?,j,?,Kopf gruen gefuellt Linien verflochten
+f73v.32,?,?,?,?,n,n,?,?,j,?,ueberlappende figuren; zielfigur links mit gruen gefuelltem kopf; stern-zugehoerigkeit unklar
+f73v.4,?,n,ueber,?,n,n,bloss,frontal,j,huefte,blasse Linie von Hand Richtung Stern - Anschluss am Sternkoerper unklar; Stern angeschnitten
+f73v.6,?,?,?,?,n,n,bloss,rechts,j,?,stern links oben nicht gehalten; duenne linie nach rechts zu hand unklar
+f73v.7,n,n,?,?,n,n,bloss,?,j,huefte,Stern blass am Rand; Hand an Zacke
+f73v.8,?,n,?,?,n,n,bedeckt,frontal,?,?,Stern blass; haltende Hand nicht erkennbar; Krone
+f73v.9,n,n,?,?,n,n,bloss,rechts,j,ausgestreckt,hand an linker zacke; freier arm weit nach links

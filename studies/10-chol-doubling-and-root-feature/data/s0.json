@@ -1,0 +1,28 @@
+{
+ "alle_kandidaten": 44,
+ "hauptmass": 43,
+ "nach_wort": {
+  "chol": 23,
+  "shol": 6,
+  "chor": 7,
+  "shor": 3,
+  "cheol": 2,
+  "sheol": 2
+ },
+ "exakt_chol_alle": 24,
+ "exakt_chol_sauber": 23,
+ "chol_kraeuter_A": 19,
+ "hauptmass_kraeuter": 32,
+ "hauptmass_kraeuter_A": 32,
+ "luecke": 1,
+ "komma": 0,
+ "it2a_bestaetigt": 37,
+ "seiten": 31,
+ "abschnitt": {
+  "TA": 1,
+  "HA": 32,
+  "C?": 1,
+  "PA": 4,
+  "SB": 5
+ }
+}

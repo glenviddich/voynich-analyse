@@ -1,0 +1,67 @@
+{
+ "merkmale": [
+  "blatt2",
+  "bluete1",
+  "teile",
+  "wurzel2"
+ ],
+ "seiten": 91,
+ "S2": {
+  "z": {
+   "blatt2": 0.907,
+   "bluete1": 0.469,
+   "teile": 1.208,
+   "wurzel2": 0.034
+  },
+  "p_gesamt": 0.59988,
+  "p_einzeln": {
+   "blatt2": 0.3899,
+   "bluete1": 0.6529,
+   "teile": 0.2458,
+   "wurzel2": 0.9708
+  },
+  "daiin_z": {
+   "blatt2": -0.022,
+   "bluete1": 0.279,
+   "teile": -0.07,
+   "wurzel2": 1.812
+  },
+  "daiin_p_einzeln": {
+   "blatt2": 0.98,
+   "bluete1": 0.7786,
+   "teile": 0.9398,
+   "wurzel2": 0.0632
+  },
+  "daiin_p_gesamt": 0.21656
+ },
+ "S2_positiv": {
+  "blatt2": {
+   "2": 0.025,
+   "3": 0.145,
+   "5": 0.585
+  },
+  "bluete1": {
+   "2": 0.0,
+   "3": 0.015,
+   "5": 0.715
+  },
+  "wurzel2": {
+   "2": 0.065,
+   "3": 0.865,
+   "5": 1.0
+  }
+ },
+ "S3": {
+  "n_seiten": 82,
+  "n_wurzel": 30,
+  "anteil_wurzel": 5.87,
+  "anteil_rest": 8.63,
+  "diff_pro100": -2.761,
+  "p_einseitig": 0.0028
+ },
+ "S3_positiv": {
+  "0.2": 1.0,
+  "0.3": 1.0,
+  "0.4": 1.0
+ }
+}

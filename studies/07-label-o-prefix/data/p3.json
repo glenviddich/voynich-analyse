@@ -1,0 +1,50 @@
+{
+ "Pharma": {
+  "hand": "1",
+  "n_labels": 234,
+  "echte_quote": 52.6,
+  "stamm_im_fliesstext": 40.2,
+  "a_zeilenanfang": {
+   "mittel": 28.3,
+   "bootstrap_0_5_50_99_5": [
+    22.9,
+    28.3,
+    33.3
+   ]
+  },
+  "b_textmitte": {
+   "mittel": 22.1,
+   "bootstrap_0_5_50_99_5": [
+    18.0,
+    22.0,
+    26.2
+   ]
+  },
+  "fliesstext_o_quote": 15.5,
+  "urteil": "bestätigt (label-eigen)"
+ },
+ "Tierkreis": {
+  "hand": "4",
+  "n_labels": 299,
+  "echte_quote": 76.6,
+  "stamm_im_fliesstext": 52.2,
+  "a_zeilenanfang": {
+   "mittel": 61.1,
+   "bootstrap_0_5_50_99_5": [
+    55.6,
+    61.1,
+    67.2
+   ]
+  },
+  "b_textmitte": {
+   "mittel": 45.6,
+   "bootstrap_0_5_50_99_5": [
+    39.2,
+    45.4,
+    51.9
+   ]
+  },
+  "fliesstext_o_quote": 35.9,
+  "urteil": "bestätigt (label-eigen) [nur beschreibend]"
+ }
+}

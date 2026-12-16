@@ -1,0 +1,451 @@
+{
+ "n": 298,
+ "merkmale": {
+  "schweif": {
+   "kappa": 0.126,
+   "n_beide": 189,
+   "seiten_mit_variation": 12,
+   "verteilung": {
+    "j": 117,
+    "n": 165,
+    "": 16
+   },
+   "zugelassen": false
+  },
+  "strahlen": {
+   "kappa": 0.316,
+   "n_beide": 186,
+   "seiten_mit_variation": 12,
+   "verteilung": {
+    ">=8": 156,
+    "<=7": 127,
+    "": 15
+   },
+   "zugelassen": false
+  },
+  "brueste": {
+   "kappa": 0.386,
+   "n_beide": 72,
+   "seiten_mit_variation": 6,
+   "verteilung": {
+    "j": 222,
+    "n": 42,
+    "": 34
+   },
+   "zugelassen": false
+  },
+  "hand": {
+   "kappa": 0.392,
+   "n_beide": 122,
+   "seiten_mit_variation": 10,
+   "verteilung": {
+    "H": 155,
+    "": 43,
+    "Z": 9,
+    "A": 40,
+    "G": 51
+   },
+   "zugelassen": false
+  },
+  "blick": {
+   "kappa": null,
+   "n_beide": 0,
+   "seiten_mit_variation": 11,
+   "verteilung": {
+    "f": 110,
+    "cw": 164,
+    "ccw": 7,
+    "": 17
+   },
+   "zugelassen": false
+  },
+  "kleid": {
+   "kappa": null,
+   "n_beide": 0,
+   "seiten_mit_variation": 4,
+   "verteilung": {
+    "n": 256,
+    "": 5,
+    "j": 37
+   },
+   "zugelassen": false
+  },
+  "zuber": {
+   "kappa": null,
+   "n_beide": 0,
+   "seiten_mit_variation": 1,
+   "verteilung": {
+    "j": 79,
+    "n": 219
+   },
+   "zugelassen": false
+  },
+  "krone": {
+   "kappa": null,
+   "n_beide": 0,
+   "seiten_mit_variation": 10,
+   "verteilung": {
+    "j": 41,
+    "n": 224,
+    "": 33
+   },
+   "zugelassen": false
+  }
+ },
+ "zugelassen": [],
+ "urteil": "nicht entscheidbar (kein Merkmal zugelassen)",
+ "erkundung_nicht_zugelassen": {
+  "tabelle": [
+   {
+    "bild": "blick",
+    "label": "aus",
+    "mi": 0.0625,
+    "null_mittel": 0.0297,
+    "p": 0.0195
+   },
+   {
+    "bild": "krone",
+    "label": "aus",
+    "mi": 0.0202,
+    "null_mittel": 0.0006,
+    "p": 0.0275
+   },
+   {
+    "bild": "schweif",
+    "label": "hase",
+    "mi": 0.0105,
+    "null_mittel": 0.0023,
+    "p": 0.061
+   },
+   {
+    "bild": "brueste",
+    "label": "an",
+    "mi": 0.0491,
+    "null_mittel": 0.032,
+    "p": 0.1259
+   },
+   {
+    "bild": "kleid",
+    "label": "stamm",
+    "mi": 0.4692,
+    "null_mittel": 0.4506,
+    "p": 0.1339
+   },
+   {
+    "bild": "strahlen",
+    "label": "nw",
+    "mi": 0.007,
+    "null_mittel": 0.0012,
+    "p": 0.1349
+   },
+   {
+    "bild": "brueste",
+    "label": "stamm",
+    "mi": 0.5166,
+    "null_mittel": 0.492,
+    "p": 0.1489
+   },
+   {
+    "bild": "hand",
+    "label": "nw",
+    "mi": 0.0171,
+    "null_mittel": 0.0087,
+    "p": 0.2009
+   },
+   {
+    "bild": "krone",
+    "label": "stamm",
+    "mi": 0.4984,
+    "null_mittel": 0.4758,
+    "p": 0.2204
+   },
+   {
+    "bild": "krone",
+    "label": "len",
+    "mi": 0.0163,
+    "null_mittel": 0.0099,
+    "p": 0.2249
+   },
+   {
+    "bild": "strahlen",
+    "label": "aus",
+    "mi": 0.0069,
+    "null_mittel": 0.0024,
+    "p": 0.2679
+   },
+   {
+    "bild": "blick",
+    "label": "hase",
+    "mi": 0.0271,
+    "null_mittel": 0.0219,
+    "p": 0.2959
+   },
+   {
+    "bild": "krone",
+    "label": "an",
+    "mi": 0.058,
+    "null_mittel": 0.0506,
+    "p": 0.3153
+   },
+   {
+    "bild": "strahlen",
+    "label": "hase",
+    "mi": -0.0015,
+    "null_mittel": -0.0012,
+    "p": 0.3818
+   },
+   {
+    "bild": "brueste",
+    "label": "hase",
+    "mi": 0.0063,
+    "null_mittel": 0.0061,
+    "p": 0.4293
+   },
+   {
+    "bild": "blick",
+    "label": "an",
+    "mi": 0.0568,
+    "null_mittel": 0.0554,
+    "p": 0.4458
+   },
+   {
+    "bild": "blick",
+    "label": "stamm",
+    "mi": 0.82,
+    "null_mittel": 0.8174,
+    "p": 0.4563
+   },
+   {
+    "bild": "blick",
+    "label": "nw",
+    "mi": 0.0179,
+    "null_mittel": 0.0187,
+    "p": 0.4603
+   },
+   {
+    "bild": "kleid",
+    "label": "an",
+    "mi": 0.0555,
+    "null_mittel": 0.0543,
+    "p": 0.4763
+   },
+   {
+    "bild": "schweif",
+    "label": "nw",
+    "mi": 0.0138,
+    "null_mittel": 0.0151,
+    "p": 0.5202
+   },
+   {
+    "bild": "schweif",
+    "label": "aus",
+    "mi": -0.0036,
+    "null_mittel": -0.0017,
+    "p": 0.5507
+   },
+   {
+    "bild": "strahlen",
+    "label": "an",
+    "mi": -0.0016,
+    "null_mittel": 0.0019,
+    "p": 0.5822
+   },
+   {
+    "bild": "kleid",
+    "label": "hase",
+    "mi": 0.0049,
+    "null_mittel": 0.0047,
+    "p": 0.6012
+   },
+   {
+    "bild": "krone",
+    "label": "nw",
+    "mi": -0.0013,
+    "null_mittel": 0.0029,
+    "p": 0.7021
+   },
+   {
+    "bild": "hand",
+    "label": "hase",
+    "mi": -0.0001,
+    "null_mittel": 0.009,
+    "p": 0.7946
+   },
+   {
+    "bild": "schweif",
+    "label": "stamm",
+    "mi": 0.6603,
+    "null_mittel": 0.6825,
+    "p": 0.7981
+   },
+   {
+    "bild": "hand",
+    "label": "aus",
+    "mi": -0.0013,
+    "null_mittel": 0.0136,
+    "p": 0.8451
+   },
+   {
+    "bild": "strahlen",
+    "label": "len",
+    "mi": -0.0045,
+    "null_mittel": 0.0045,
+    "p": 0.8701
+   },
+   {
+    "bild": "schweif",
+    "label": "len",
+    "mi": 0.0099,
+    "null_mittel": 0.0234,
+    "p": 0.8751
+   },
+   {
+    "bild": "kleid",
+    "label": "nw",
+    "mi": 0.0018,
+    "null_mittel": 0.0095,
+    "p": 0.8946
+   },
+   {
+    "bild": "brueste",
+    "label": "aus",
+    "mi": -0.0089,
+    "null_mittel": -0.0001,
+    "p": 0.9145
+   },
+   {
+    "bild": "hand",
+    "label": "an",
+    "mi": 0.0094,
+    "null_mittel": 0.0338,
+    "p": 0.9195
+   },
+   {
+    "bild": "kleid",
+    "label": "len",
+    "mi": 0.0161,
+    "null_mittel": 0.0275,
+    "p": 0.9295
+   },
+   {
+    "bild": "kleid",
+    "label": "aus",
+    "mi": -0.0102,
+    "null_mittel": -0.0045,
+    "p": 0.939
+   },
+   {
+    "bild": "brueste",
+    "label": "len",
+    "mi": 0.0079,
+    "null_mittel": 0.0269,
+    "p": 0.9405
+   },
+   {
+    "bild": "strahlen",
+    "label": "stamm",
+    "mi": 0.6258,
+    "null_mittel": 0.6716,
+    "p": 0.944
+   },
+   {
+    "bild": "blick",
+    "label": "len",
+    "mi": 0.0214,
+    "null_mittel": 0.048,
+    "p": 0.946
+   },
+   {
+    "bild": "schweif",
+    "label": "an",
+    "mi": 0.0078,
+    "null_mittel": 0.0271,
+    "p": 0.951
+   },
+   {
+    "bild": "hand",
+    "label": "stamm",
+    "mi": 1.0437,
+    "null_mittel": 1.1065,
+    "p": 0.963
+   },
+   {
+    "bild": "brueste",
+    "label": "nw",
+    "mi": -0.0035,
+    "null_mittel": 0.0095,
+    "p": 0.975
+   },
+   {
+    "bild": "hand",
+    "label": "len",
+    "mi": 0.004,
+    "null_mittel": 0.0375,
+    "p": 0.9895
+   },
+   {
+    "bild": "krone",
+    "label": "hase",
+    "mi": 0.0009,
+    "null_mittel": 0.0167,
+    "p": 0.9915
+   },
+   {
+    "bild": "zuber",
+    "label": "an",
+    "mi": 0.1271,
+    "null_mittel": 0.1271,
+    "p": 1.0
+   },
+   {
+    "bild": "zuber",
+    "label": "aus",
+    "mi": 0.0034,
+    "null_mittel": 0.0034,
+    "p": 1.0
+   },
+   {
+    "bild": "zuber",
+    "label": "len",
+    "mi": 0.024,
+    "null_mittel": 0.024,
+    "p": 1.0
+   },
+   {
+    "bild": "zuber",
+    "label": "hase",
+    "mi": 0.0477,
+    "null_mittel": 0.0477,
+    "p": 1.0
+   },
+   {
+    "bild": "zuber",
+    "label": "nw",
+    "mi": 0.0173,
+    "null_mittel": 0.0173,
+    "p": 1.0
+   },
+   {
+    "bild": "zuber",
+    "label": "stamm",
+    "mi": 0.6086,
+    "null_mittel": 0.6086,
+    "p": 1.0
+   }
+  ],
+  "p_gesamt": 0.64168,
+  "min_p": 0.01949,
+  "max_z": 2.24,
+  "bestes": {
+   "bild": "blick",
+   "label": "aus",
+   "mi": 0.0625,
+   "null_mittel": 0.0297,
+   "p": 0.0195
+  }
+ },
+ "erkundung_positivkontrolle_schweif_aus": {
+  "0.7": 1.0,
+  "0.9": 1.0
+ }
+}

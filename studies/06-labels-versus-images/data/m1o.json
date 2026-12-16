@@ -1,0 +1,1084 @@
+{
+ "Lz": {
+  "praefix_verteilung": {
+   "ot": 83,
+   "": 70,
+   "ok": 76,
+   "o": 70
+  },
+  "real": {
+   "hapax_pct": 79.6,
+   "top_w": 4.5,
+   "top50": 11.37,
+   "o_an": 76.59,
+   "belegt": 44.48,
+   "laenge": 6.31
+  },
+  "real_gestrippt": {
+   "hapax_pct": 69.23,
+   "top_w": 7.33,
+   "top50": 11.37,
+   "o_an": 4.35,
+   "belegt": 43.81,
+   "laenge": 5.02
+  },
+  "A_gestrippt": {
+   "1_token": {
+    "hapax_pct": {
+     "mittel": 66.52,
+     "band": [
+      60.87,
+      72.58
+     ],
+     "im_band": true
+    },
+    "top_w": {
+     "mittel": 6.44,
+     "band": [
+      4.5,
+      9.0
+     ],
+     "im_band": true
+    },
+    "top50": {
+     "mittel": 32.52,
+     "band": [
+      27.09,
+      38.13
+     ],
+     "im_band": false
+    },
+    "o_an": {
+     "mittel": 36.91,
+     "band": [
+      31.44,
+      42.15
+     ],
+     "im_band": false
+    },
+    "belegt": {
+     "mittel": 66.05,
+     "band": [
+      61.2,
+      70.57
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 5.34,
+     "band": [
+      5.12,
+      5.57
+     ],
+     "im_band": false
+    },
+    "treffer": 2
+   },
+   "2_typ": {
+    "hapax_pct": {
+     "mittel": 85.29,
+     "band": [
+      80.27,
+      90.3
+     ],
+     "im_band": false
+    },
+    "top_w": {
+     "mittel": 2.54,
+     "band": [
+      2.0,
+      3.33
+     ],
+     "im_band": false
+    },
+    "top50": {
+     "mittel": 3.68,
+     "band": [
+      1.67,
+      6.02
+     ],
+     "im_band": false
+    },
+    "o_an": {
+     "mittel": 34.67,
+     "band": [
+      29.43,
+      40.13
+     ],
+     "im_band": false
+    },
+    "belegt": {
+     "mittel": 45.79,
+     "band": [
+      40.8,
+      50.84
+     ],
+     "im_band": true
+    },
+    "laenge": {
+     "mittel": 6.34,
+     "band": [
+      6.14,
+      6.55
+     ],
+     "im_band": false
+    },
+    "treffer": 1
+   },
+   "6_ohne_q": {
+    "hapax_pct": {
+     "mittel": 65.53,
+     "band": [
+      59.87,
+      71.58
+     ],
+     "im_band": true
+    },
+    "top_w": {
+     "mittel": 6.66,
+     "band": [
+      4.5,
+      9.33
+     ],
+     "im_band": true
+    },
+    "top50": {
+     "mittel": 33.52,
+     "band": [
+      28.43,
+      38.8
+     ],
+     "im_band": false
+    },
+    "o_an": {
+     "mittel": 38.01,
+     "band": [
+      32.11,
+      43.48
+     ],
+     "im_band": false
+    },
+    "belegt": {
+     "mittel": 66.09,
+     "band": [
+      61.2,
+      70.24
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 5.28,
+     "band": [
+      5.06,
+      5.5
+     ],
+     "im_band": false
+    },
+    "treffer": 2
+   },
+   "3_misch": {
+    "hapax_pct": {
+     "mittel": 78.6,
+     "band": [
+      72.24,
+      84.28
+     ],
+     "im_band": false
+    },
+    "top_w": {
+     "mittel": 4.05,
+     "band": [
+      3.0,
+      5.84
+     ],
+     "im_band": false
+    },
+    "top50": {
+     "mittel": 18.2,
+     "band": [
+      13.71,
+      23.08
+     ],
+     "im_band": false
+    },
+    "o_an": {
+     "mittel": 35.86,
+     "band": [
+      30.43,
+      41.47
+     ],
+     "im_band": false
+    },
+    "belegt": {
+     "mittel": 55.99,
+     "band": [
+      51.17,
+      60.87
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 5.85,
+     "band": [
+      5.63,
+      6.06
+     ],
+     "im_band": false
+    },
+    "treffer": 0,
+    "lambda": 0.5
+   }
+  },
+  "B_generativ": {
+   "B1_alle_woerter_token": {
+    "hapax_pct": {
+     "mittel": 83.81,
+     "band": [
+      77.93,
+      88.96
+     ],
+     "im_band": true
+    },
+    "top_w": {
+     "mittel": 3.56,
+     "band": [
+      2.5,
+      5.0
+     ],
+     "im_band": true
+    },
+    "top50": {
+     "mittel": 11.62,
+     "band": [
+      8.03,
+      15.38
+     ],
+     "im_band": true
+    },
+    "o_an": {
+     "mittel": 85.11,
+     "band": [
+      81.27,
+      88.96
+     ],
+     "im_band": false
+    },
+    "belegt": {
+     "mittel": 32.93,
+     "band": [
+      27.76,
+      38.46
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 6.63,
+     "band": [
+      6.4,
+      6.87
+     ],
+     "im_band": false
+    },
+    "treffer": 3
+   },
+   "B1_alle_woerter_typ": {
+    "hapax_pct": {
+     "mittel": 95.66,
+     "band": [
+      92.31,
+      98.66
+     ],
+     "im_band": false
+    },
+    "top_w": {
+     "mittel": 2.06,
+     "band": [
+      1.83,
+      2.5
+     ],
+     "im_band": false
+    },
+    "top50": {
+     "mittel": 1.38,
+     "band": [
+      0.33,
+      2.68
+     ],
+     "im_band": false
+    },
+    "o_an": {
+     "mittel": 84.76,
+     "band": [
+      80.59,
+      88.63
+     ],
+     "im_band": false
+    },
+    "belegt": {
+     "mittel": 16.26,
+     "band": [
+      12.04,
+      20.74
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 7.64,
+     "band": [
+      7.41,
+      7.85
+     ],
+     "im_band": false
+    },
+    "treffer": 0
+   },
+   "B1_alle_woerter_misch": {
+    "hapax_pct": {
+     "mittel": 83.82,
+     "band": [
+      78.26,
+      89.3
+     ],
+     "im_band": true
+    },
+    "top_w": {
+     "mittel": 3.62,
+     "band": [
+      2.5,
+      5.0
+     ],
+     "im_band": true
+    },
+    "top50": {
+     "mittel": 11.68,
+     "band": [
+      8.35,
+      15.38
+     ],
+     "im_band": true
+    },
+    "o_an": {
+     "mittel": 85.29,
+     "band": [
+      80.94,
+      88.96
+     ],
+     "im_band": false
+    },
+    "belegt": {
+     "mittel": 32.82,
+     "band": [
+      27.76,
+      38.13
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 6.64,
+     "band": [
+      6.4,
+      6.89
+     ],
+     "im_band": false
+    },
+    "treffer": 3,
+    "lambda": 0.0
+   },
+   "B2_ohne_o_q_anlaut_token": {
+    "hapax_pct": {
+     "mittel": 77.56,
+     "band": [
+      71.23,
+      83.29
+     ],
+     "im_band": true
+    },
+    "top_w": {
+     "mittel": 4.52,
+     "band": [
+      3.0,
+      6.33
+     ],
+     "im_band": true
+    },
+    "top50": {
+     "mittel": 13.37,
+     "band": [
+      9.7,
+      17.39
+     ],
+     "im_band": true
+    },
+    "o_an": {
+     "mittel": 76.64,
+     "band": [
+      71.91,
+      81.27
+     ],
+     "im_band": true
+    },
+    "belegt": {
+     "mittel": 40.36,
+     "band": [
+      35.12,
+      45.48
+     ],
+     "im_band": true
+    },
+    "laenge": {
+     "mittel": 6.15,
+     "band": [
+      5.93,
+      6.38
+     ],
+     "im_band": true
+    },
+    "treffer": 6
+   },
+   "B2_ohne_o_q_anlaut_typ": {
+    "hapax_pct": {
+     "mittel": 93.55,
+     "band": [
+      89.62,
+      96.66
+     ],
+     "im_band": false
+    },
+    "top_w": {
+     "mittel": 2.13,
+     "band": [
+      2.0,
+      2.5
+     ],
+     "im_band": false
+    },
+    "top50": {
+     "mittel": 1.5,
+     "band": [
+      0.33,
+      3.01
+     ],
+     "im_band": false
+    },
+    "o_an": {
+     "mittel": 76.67,
+     "band": [
+      71.91,
+      81.27
+     ],
+     "im_band": true
+    },
+    "belegt": {
+     "mittel": 19.2,
+     "band": [
+      15.05,
+      23.41
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 7.26,
+     "band": [
+      7.04,
+      7.48
+     ],
+     "im_band": false
+    },
+    "treffer": 1
+   },
+   "B2_ohne_o_q_anlaut_misch": {
+    "hapax_pct": {
+     "mittel": 79.98,
+     "band": [
+      74.25,
+      85.62
+     ],
+     "im_band": true
+    },
+    "top_w": {
+     "mittel": 4.15,
+     "band": [
+      3.0,
+      5.67
+     ],
+     "im_band": true
+    },
+    "top50": {
+     "mittel": 12.12,
+     "band": [
+      8.7,
+      15.72
+     ],
+     "im_band": true
+    },
+    "o_an": {
+     "mittel": 76.53,
+     "band": [
+      71.57,
+      81.27
+     ],
+     "im_band": true
+    },
+    "belegt": {
+     "mittel": 38.27,
+     "band": [
+      32.78,
+      43.48
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 6.25,
+     "band": [
+      6.0,
+      6.48
+     ],
+     "im_band": true
+    },
+    "treffer": 5,
+    "lambda": 0.1
+   }
+  }
+ },
+ "Pharma": {
+  "praefix_verteilung": {
+   "ot": 39,
+   "o": 45,
+   "": 111,
+   "ok": 39
+  },
+  "real": {
+   "hapax_pct": 92.31,
+   "top_w": 2.83,
+   "top50": 7.69,
+   "o_an": 52.56,
+   "belegt": 35.04,
+   "laenge": 5.85
+  },
+  "real_gestrippt": {
+   "hapax_pct": 88.46,
+   "top_w": 3.33,
+   "top50": 11.54,
+   "o_an": 15.81,
+   "belegt": 37.61,
+   "laenge": 4.99
+  },
+  "A_gestrippt": {
+   "1_token": {
+    "hapax_pct": {
+     "mittel": 64.06,
+     "band": [
+      56.84,
+      71.37
+     ],
+     "im_band": false
+    },
+    "top_w": {
+     "mittel": 8.14,
+     "band": [
+      5.33,
+      11.5
+     ],
+     "im_band": false
+    },
+    "top50": {
+     "mittel": 36.6,
+     "band": [
+      30.34,
+      42.74
+     ],
+     "im_band": false
+    },
+    "o_an": {
+     "mittel": 16.13,
+     "band": [
+      11.97,
+      20.94
+     ],
+     "im_band": true
+    },
+    "belegt": {
+     "mittel": 71.71,
+     "band": [
+      66.24,
+      76.92
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 4.37,
+     "band": [
+      4.15,
+      4.58
+     ],
+     "im_band": false
+    },
+    "treffer": 1
+   },
+   "2_typ": {
+    "hapax_pct": {
+     "mittel": 93.49,
+     "band": [
+      88.46,
+      97.44
+     ],
+     "im_band": true
+    },
+    "top_w": {
+     "mittel": 2.09,
+     "band": [
+      2.0,
+      2.5
+     ],
+     "im_band": false
+    },
+    "top50": {
+     "mittel": 1.72,
+     "band": [
+      0.43,
+      3.43
+     ],
+     "im_band": false
+    },
+    "o_an": {
+     "mittel": 17.82,
+     "band": [
+      12.82,
+      22.65
+     ],
+     "im_band": true
+    },
+    "belegt": {
+     "mittel": 33.76,
+     "band": [
+      27.78,
+      39.74
+     ],
+     "im_band": true
+    },
+    "laenge": {
+     "mittel": 5.54,
+     "band": [
+      5.32,
+      5.74
+     ],
+     "im_band": false
+    },
+    "treffer": 3
+   },
+   "6_ohne_q": {
+    "hapax_pct": {
+     "mittel": 61.06,
+     "band": [
+      53.84,
+      67.95
+     ],
+     "im_band": false
+    },
+    "top_w": {
+     "mittel": 8.97,
+     "band": [
+      6.0,
+      12.83
+     ],
+     "im_band": false
+    },
+    "top50": {
+     "mittel": 38.69,
+     "band": [
+      32.48,
+      44.87
+     ],
+     "im_band": false
+    },
+    "o_an": {
+     "mittel": 18.03,
+     "band": [
+      13.25,
+      23.08
+     ],
+     "im_band": true
+    },
+    "belegt": {
+     "mittel": 71.86,
+     "band": [
+      66.24,
+      77.35
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 4.22,
+     "band": [
+      4.0,
+      4.42
+     ],
+     "im_band": false
+    },
+    "treffer": 1
+   },
+   "3_misch": {
+    "hapax_pct": {
+     "mittel": 88.56,
+     "band": [
+      82.91,
+      93.59
+     ],
+     "im_band": true
+    },
+    "top_w": {
+     "mittel": 3.19,
+     "band": [
+      2.0,
+      5.0
+     ],
+     "im_band": true
+    },
+    "top50": {
+     "mittel": 12.07,
+     "band": [
+      8.11,
+      16.24
+     ],
+     "im_band": true
+    },
+    "o_an": {
+     "mittel": 17.29,
+     "band": [
+      12.39,
+      21.79
+     ],
+     "im_band": true
+    },
+    "belegt": {
+     "mittel": 44.92,
+     "band": [
+      38.88,
+      51.29
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 5.2,
+     "band": [
+      4.98,
+      5.4
+     ],
+     "im_band": true
+    },
+    "treffer": 5,
+    "lambda": 0.7
+   }
+  },
+  "B_generativ": {
+   "B1_alle_woerter_token": {
+    "hapax_pct": {
+     "mittel": 78.8,
+     "band": [
+      72.22,
+      85.9
+     ],
+     "im_band": false
+    },
+    "top_w": {
+     "mittel": 4.64,
+     "band": [
+      3.0,
+      6.83
+     ],
+     "im_band": false
+    },
+    "top50": {
+     "mittel": 18.64,
+     "band": [
+      13.68,
+      23.93
+     ],
+     "im_band": false
+    },
+    "o_an": {
+     "mittel": 60.15,
+     "band": [
+      53.85,
+      66.25
+     ],
+     "im_band": false
+    },
+    "belegt": {
+     "mittel": 45.99,
+     "band": [
+      39.74,
+      51.72
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 5.23,
+     "band": [
+      4.99,
+      5.47
+     ],
+     "im_band": false
+    },
+    "treffer": 0
+   },
+   "B1_alle_woerter_typ": {
+    "hapax_pct": {
+     "mittel": 97.65,
+     "band": [
+      94.87,
+      100.0
+     ],
+     "im_band": false
+    },
+    "top_w": {
+     "mittel": 1.82,
+     "band": [
+      1.0,
+      2.01
+     ],
+     "im_band": false
+    },
+    "top50": {
+     "mittel": 0.85,
+     "band": [
+      0.0,
+      2.14
+     ],
+     "im_band": false
+    },
+    "o_an": {
+     "mittel": 60.9,
+     "band": [
+      55.13,
+      67.1
+     ],
+     "im_band": false
+    },
+    "belegt": {
+     "mittel": 18.28,
+     "band": [
+      13.25,
+      23.51
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 6.39,
+     "band": [
+      6.18,
+      6.61
+     ],
+     "im_band": false
+    },
+    "treffer": 0
+   },
+   "B1_alle_woerter_misch": {
+    "hapax_pct": {
+     "mittel": 91.43,
+     "band": [
+      86.32,
+      96.15
+     ],
+     "im_band": true
+    },
+    "top_w": {
+     "mittel": 2.89,
+     "band": [
+      2.0,
+      4.5
+     ],
+     "im_band": true
+    },
+    "top50": {
+     "mittel": 9.7,
+     "band": [
+      5.98,
+      13.25
+     ],
+     "im_band": true
+    },
+    "o_an": {
+     "mittel": 60.55,
+     "band": [
+      54.27,
+      66.68
+     ],
+     "im_band": false
+    },
+    "belegt": {
+     "mittel": 32.09,
+     "band": [
+      26.07,
+      38.03
+     ],
+     "im_band": true
+    },
+    "laenge": {
+     "mittel": 5.78,
+     "band": [
+      5.52,
+      6.03
+     ],
+     "im_band": true
+    },
+    "treffer": 5,
+    "lambda": 0.5
+   },
+   "B2_ohne_o_q_anlaut_token": {
+    "hapax_pct": {
+     "mittel": 73.64,
+     "band": [
+      66.67,
+      80.34
+     ],
+     "im_band": false
+    },
+    "top_w": {
+     "mittel": 5.75,
+     "band": [
+      3.83,
+      8.33
+     ],
+     "im_band": false
+    },
+    "top50": {
+     "mittel": 20.26,
+     "band": [
+      14.96,
+      25.64
+     ],
+     "im_band": false
+    },
+    "o_an": {
+     "mittel": 52.58,
+     "band": [
+      46.57,
+      58.55
+     ],
+     "im_band": true
+    },
+    "belegt": {
+     "mittel": 47.83,
+     "band": [
+      41.88,
+      53.85
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 4.98,
+     "band": [
+      4.74,
+      5.21
+     ],
+     "im_band": false
+    },
+    "treffer": 1
+   },
+   "B2_ohne_o_q_anlaut_typ": {
+    "hapax_pct": {
+     "mittel": 97.01,
+     "band": [
+      94.02,
+      99.15
+     ],
+     "im_band": false
+    },
+    "top_w": {
+     "mittel": 1.92,
+     "band": [
+      1.5,
+      2.33
+     ],
+     "im_band": false
+    },
+    "top50": {
+     "mittel": 0.9,
+     "band": [
+      0.0,
+      2.14
+     ],
+     "im_band": false
+    },
+    "o_an": {
+     "mittel": 52.74,
+     "band": [
+      46.58,
+      58.97
+     ],
+     "im_band": true
+    },
+    "belegt": {
+     "mittel": 17.64,
+     "band": [
+      13.25,
+      22.65
+     ],
+     "im_band": false
+    },
+    "laenge": {
+     "mittel": 6.2,
+     "band": [
+      5.95,
+      6.43
+     ],
+     "im_band": false
+    },
+    "treffer": 1
+   },
+   "B2_ohne_o_q_anlaut_misch": {
+    "hapax_pct": {
+     "mittel": 91.29,
+     "band": [
+      85.9,
+      96.15
+     ],
+     "im_band": true
+    },
+    "top_w": {
+     "mittel": 2.99,
+     "band": [
+      2.0,
+      4.5
+     ],
+     "im_band": true
+    },
+    "top50": {
+     "mittel": 8.73,
+     "band": [
+      5.56,
+      12.82
+     ],
+     "im_band": true
+    },
+    "o_an": {
+     "mittel": 52.56,
+     "band": [
+      46.15,
+      59.4
+     ],
+     "im_band": true
+    },
+    "belegt": {
+     "mittel": 30.02,
+     "band": [
+      24.36,
+      35.48
+     ],
+     "im_band": true
+    },
+    "laenge": {
+     "mittel": 5.66,
+     "band": [
+      5.42,
+      5.89
+     ],
+     "im_band": true
+    },
+    "treffer": 6,
+    "lambda": 0.6
+   }
+  }
+ }
+}

@@ -1,0 +1,19 @@
+Text                                            N  h2/h1  Länge   TTR  Nahkop   Wdh  PosB
+Voynich (ZL)                                36970   0.58   4.48  0.29   27.5%  0.8%  0.18
+Beda (Prosa, Referenz)                      41671   0.85   6.08  0.47    3.7%  0.0%  0.04
+Apicius Klartext                             7668   0.81   5.69  0.24    5.6%  0.2%  0.05
+Apicius + Sortier-Anagramm                   7668   0.62   5.69  0.24    4.7%  0.2%  0.14
+Apicius + Notae+sortiert                     7668   0.65  10.53  0.23    7.1%  0.2%  0.15
+Apicius + Gematrie+Homophon                  7668   0.58   2.56  0.61   11.5%  0.1%  0.19
+Cato agri Klartext                          15670   0.83   5.40  0.34    6.2%  0.1%  0.05
+Cato agri + Sortier-Anagramm                15670   0.64   5.40  0.33    7.2%  0.1%  0.13
+Cato agri + Notae+sortiert                  15670   0.68  10.32  0.30   10.1%  0.1%  0.14
+Cato agri + Gematrie+Homophon               15670   0.61   2.51  0.60   13.0%  0.0%  0.18
+Columella 12 Klartext                       15721   0.84   5.68  0.38    4.5%  0.0%  0.04
+Columella 12 + Sortier-Anagramm             15721   0.63   5.68  0.37    5.5%  0.0%  0.13
+Columella 12 + Notae+sortiert               15721   0.67  10.75  0.34    8.8%  0.1%  0.15
+Columella 12 + Gematrie+Homophon            15721   0.60   2.53  0.62   10.6%  0.0%  0.18
+Kunst-Tabelle Klartext                      10800   0.67   5.80  0.01   20.0%  0.0%  0.11
+Kunst-Tabelle + Sortier-Anagramm            10800   0.51   5.80  0.01   20.8%  0.0%  0.19
+Kunst-Tabelle + Notae+sortiert              10800   0.53   9.75  0.01   21.1%  0.0%  0.19
+Kunst-Tabelle + Gematrie+Homophon           10800   0.48   2.66  0.17    9.0%  0.0%  0.24

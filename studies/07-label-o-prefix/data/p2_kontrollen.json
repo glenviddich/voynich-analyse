@@ -1,0 +1,53 @@
+{
+ "positiv_woertlich": {
+  "fuge": {
+   "richtig": 1.0,
+   "sieger": {
+    "fuge": 50
+   }
+  },
+  "position": {
+   "richtig": 1.0,
+   "sieger": {
+    "position": 50
+   }
+  },
+  "thema": {
+   "richtig": 1.0,
+   "sieger": {
+    "thema": 50
+   }
+  },
+  "frei": {
+   "richtig": 1.0,
+   "sieger": {
+    "nichts": 50
+   }
+  },
+  "verwechslung_fuge_position": 0.0
+ },
+ "positiv_verrauscht": {
+  "fuge": {
+   "richtig": 1.0,
+   "sieger": {
+    "fuge": 50
+   }
+  },
+  "position": {
+   "richtig": 0.02,
+   "sieger": {
+    "fuge": 49,
+    "position": 1
+   }
+  },
+  "thema": {
+   "richtig": 0.82,
+   "sieger": {
+    "thema": 41,
+    "nichts": 9
+   }
+  },
+  "verwechslung_fuge_position": 0.49
+ },
+ "hinweis": "Erster Lauf nach 30 min abgebrochen; Werte aus Konsolenausgabe übernommen. Rest in p2_kontrollen_rest.json."
+}

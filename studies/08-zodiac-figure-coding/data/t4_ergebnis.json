@@ -1,0 +1,269 @@
+{
+ "zugelassen": [
+  "kopf",
+  "blick"
+ ],
+ "n": 298,
+ "seed": 20261127,
+ "schnell": false,
+ "B1": {
+  "tabelle": [
+   {
+    "bild": "blick",
+    "label": "an",
+    "mi": 0.0897,
+    "null_mittel": 0.0561,
+    "z": 1.25,
+    "p": 0.1124
+   },
+   {
+    "bild": "kopf",
+    "label": "stamm",
+    "mi": 0.6411,
+    "null_mittel": 0.6192,
+    "z": 0.61,
+    "p": 0.2723
+   },
+   {
+    "bild": "blick",
+    "label": "stamm",
+    "mi": 0.8316,
+    "null_mittel": 0.8145,
+    "z": 0.39,
+    "p": 0.3635
+   },
+   {
+    "bild": "kopf",
+    "label": "an",
+    "mi": 0.0519,
+    "null_mittel": 0.0485,
+    "z": 0.16,
+    "p": 0.4035
+   },
+   {
+    "bild": "kopf",
+    "label": "aus",
+    "mi": 0.002,
+    "null_mittel": 0.0018,
+    "z": 0.02,
+    "p": 0.4401
+   },
+   {
+    "bild": "blick",
+    "label": "aus",
+    "mi": 0.0243,
+    "null_mittel": 0.0271,
+    "z": -0.12,
+    "p": 0.4841
+   },
+   {
+    "bild": "kopf",
+    "label": "len",
+    "mi": 0.0124,
+    "null_mittel": 0.0143,
+    "z": -0.12,
+    "p": 0.5231
+   },
+   {
+    "bild": "kopf",
+    "label": "nw",
+    "mi": 0.0007,
+    "null_mittel": 0.0043,
+    "z": -0.42,
+    "p": 0.6107
+   },
+   {
+    "bild": "blick",
+    "label": "nw",
+    "mi": 0.006,
+    "null_mittel": 0.0159,
+    "z": -0.61,
+    "p": 0.7029
+   },
+   {
+    "bild": "kopf",
+    "label": "hase",
+    "mi": 0.0153,
+    "null_mittel": 0.0258,
+    "z": -0.78,
+    "p": 0.77
+   },
+   {
+    "bild": "blick",
+    "label": "hase",
+    "mi": 0.0069,
+    "null_mittel": 0.027,
+    "z": -1.24,
+    "p": 0.93
+   },
+   {
+    "bild": "blick",
+    "label": "len",
+    "mi": -0.0064,
+    "null_mittel": 0.0255,
+    "z": -1.56,
+    "p": 0.9856
+   }
+  ],
+  "p_gesamt": 0.73865,
+  "max_z": 1.25,
+  "kombinationen": 12
+ },
+ "positivkontrolle": {
+  "kopf": {
+   "an_0.6": 1.0,
+   "an_0.7": 1.0,
+   "an_0.8": 1.0,
+   "aus_0.6": 1.0,
+   "aus_0.7": 1.0,
+   "aus_0.8": 1.0,
+   "kleinste_treue_90": 0.6
+  },
+  "blick": {
+   "an_0.6": 1.0,
+   "an_0.7": 1.0,
+   "an_0.8": 1.0,
+   "aus_0.6": 1.0,
+   "aus_0.7": 1.0,
+   "aus_0.8": 1.0,
+   "kleinste_treue_90": 0.6
+  }
+ },
+ "negativkontrolle": {
+  "laeufe": 200,
+  "anschlaege": 2,
+  "quote": 0.01,
+  "ok": true
+ },
+ "B2": {
+  "zwillingspaare": 99,
+  "vergleichspaare": 1744,
+  "beobachtet": 0.0092,
+  "null_mittel": 0.0137,
+  "p": 0.54289,
+  "status": "bestaetigend"
+ },
+ "urteil_B1": "nein",
+ "urteil_B2": "nein",
+ "erkundung_familie7": {
+  "tabelle": [
+   {
+    "bild": "kopf",
+    "label": "stamm_o",
+    "mi": 0.6411,
+    "null_mittel": 0.62,
+    "z": 0.59,
+    "p": 0.2834
+   },
+   {
+    "bild": "blick",
+    "label": "stamm_o",
+    "mi": 0.8316,
+    "null_mittel": 0.8149,
+    "z": 0.38,
+    "p": 0.3628
+   }
+  ],
+  "p_gesamt": 0.48076,
+  "max_z": 0.59,
+  "kombinationen": 2
+ },
+ "erkundung_einzelwerte": [
+  {
+   "bild": "blick",
+   "label": "an",
+   "mi": 0.0897,
+   "null_mittel": 0.0561,
+   "z": 1.25,
+   "p": 0.1124
+  },
+  {
+   "bild": "kopf",
+   "label": "stamm",
+   "mi": 0.6411,
+   "null_mittel": 0.6192,
+   "z": 0.61,
+   "p": 0.2723
+  },
+  {
+   "bild": "blick",
+   "label": "stamm",
+   "mi": 0.8316,
+   "null_mittel": 0.8145,
+   "z": 0.39,
+   "p": 0.3635
+  },
+  {
+   "bild": "kopf",
+   "label": "an",
+   "mi": 0.0519,
+   "null_mittel": 0.0485,
+   "z": 0.16,
+   "p": 0.4035
+  },
+  {
+   "bild": "kopf",
+   "label": "aus",
+   "mi": 0.002,
+   "null_mittel": 0.0018,
+   "z": 0.02,
+   "p": 0.4401
+  },
+  {
+   "bild": "blick",
+   "label": "aus",
+   "mi": 0.0243,
+   "null_mittel": 0.0271,
+   "z": -0.12,
+   "p": 0.4841
+  },
+  {
+   "bild": "kopf",
+   "label": "len",
+   "mi": 0.0124,
+   "null_mittel": 0.0143,
+   "z": -0.12,
+   "p": 0.5231
+  },
+  {
+   "bild": "kopf",
+   "label": "nw",
+   "mi": 0.0007,
+   "null_mittel": 0.0043,
+   "z": -0.42,
+   "p": 0.6107
+  },
+  {
+   "bild": "blick",
+   "label": "nw",
+   "mi": 0.006,
+   "null_mittel": 0.0159,
+   "z": -0.61,
+   "p": 0.7029
+  },
+  {
+   "bild": "kopf",
+   "label": "hase",
+   "mi": 0.0153,
+   "null_mittel": 0.0258,
+   "z": -0.78,
+   "p": 0.77
+  },
+  {
+   "bild": "blick",
+   "label": "hase",
+   "mi": 0.0069,
+   "null_mittel": 0.027,
+   "z": -1.24,
+   "p": 0.93
+  },
+  {
+   "bild": "blick",
+   "label": "len",
+   "mi": -0.0064,
+   "null_mittel": 0.0255,
+   "z": -1.56,
+   "p": 0.9856
+  }
+ ]
+}

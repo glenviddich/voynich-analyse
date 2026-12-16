@@ -1,0 +1,37 @@
+{
+ "Lz": {
+  "n": 299,
+  "o_anlaut": 76.6,
+  "praefix_pct": {
+   "ot": 27.8,
+   "ok": 25.4,
+   "o": 23.4,
+   "keins": 23.4
+  },
+  "abweichung": {
+   "ot": -0.2,
+   "ok": 0.4,
+   "o": 0.4,
+   "keins": 0.4
+  },
+  "ok": true
+ },
+ "Pharma": {
+  "n": 234,
+  "o_anlaut": 52.6,
+  "praefix_pct": {
+   "ot": 16.7,
+   "ok": 16.7,
+   "o": 19.2,
+   "keins": 47.4
+  },
+  "abweichung": {
+   "ot": -0.3,
+   "ok": -0.3,
+   "o": 0.2,
+   "keins": 0.4
+  },
+  "ok": true
+ },
+ "bestanden": true
+}

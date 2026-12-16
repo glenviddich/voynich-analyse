@@ -1,0 +1,143 @@
+{
+ "hand1": {
+  "n_staemme": 41,
+  "n_vorkommen": 3998,
+  "o_quote": 0.2549,
+  "fuge": {
+   "stufen": 23,
+   "cmi_bit": 0.13388,
+   "null_mittel_bit": 0.09227,
+   "p": 0.0004997501249375312,
+   "anteil_abweichung": 0.0446,
+   "anteil_df_korr": 0.0386
+  },
+  "position": {
+   "stufen": 4,
+   "cmi_bit": 0.04287,
+   "null_mittel_bit": 0.02943,
+   "p": 0.0004997501249375312,
+   "anteil_abweichung": 0.0063,
+   "anteil_df_korr": 0.00548
+  },
+  "thema": {
+   "stufen": 113,
+   "cmi_bit": 0.3815,
+   "null_mittel_bit": 0.33539,
+   "p": 0.0004997501249375312,
+   "anteil_abweichung": 0.07473,
+   "anteil_df_korr": 0.04416
+  },
+  "lage": {
+   "stufen": 3,
+   "cmi_bit": 0.02484,
+   "null_mittel_bit": 0.01093,
+   "p": 0.0004997501249375312,
+   "anteil_abweichung": 0.01081,
+   "anteil_df_korr": 0.01027
+  },
+  "mindestmenge_erreicht": true,
+  "sieger": "thema",
+  "sieger_df_korr": "thema",
+  "staemme": {
+   "daiin": 532,
+   "chol": 337,
+   "chy": 243,
+   "y": 239,
+   "chor": 224,
+   "s": 213,
+   "aiin": 188,
+   "r": 169,
+   "l": 148,
+   "ol": 145,
+   "dy": 138,
+   "chey": 123,
+   "sho": 110,
+   "dar": 108,
+   "eey": 97,
+   "eol": 93,
+   "cho": 82,
+   "dal": 82,
+   "shy": 79,
+   "or": 70,
+   "al": 66,
+   "ar": 59,
+   "d": 55,
+   "chody": 52,
+   "ey": 42,
+   "char": 39,
+   "eody": 31,
+   "am": 26,
+   "eor": 26,
+   "ain": 22,
+   "eeey": 19,
+   "eeor": 17,
+   "eeol": 16,
+   "oiin": 15,
+   "m": 15,
+   "chal": 14,
+   "ody": 14,
+   "pchy": 14,
+   "eees": 13,
+   "eo": 12,
+   "eeody": 11
+  }
+ },
+ "hand4": {
+  "n_staemme": 16,
+  "n_vorkommen": 687,
+  "o_quote": 0.3872,
+  "fuge": {
+   "stufen": 17,
+   "cmi_bit": 0.29618,
+   "null_mittel_bit": 0.17905,
+   "p": 0.0004997501249375312,
+   "anteil_abweichung": 0.11697,
+   "anteil_df_korr": 0.09595
+  },
+  "position": {
+   "stufen": 4,
+   "cmi_bit": 0.0825,
+   "null_mittel_bit": 0.05886,
+   "p": 0.004997501249375313,
+   "anteil_abweichung": 0.0331,
+   "anteil_df_korr": 0.02916
+  },
+  "thema": {
+   "stufen": 27,
+   "cmi_bit": 0.32797,
+   "null_mittel_bit": 0.29647,
+   "p": 0.04047976011994003,
+   "anteil_abweichung": 0.09847,
+   "anteil_df_korr": 0.0643
+  },
+  "lage": {
+   "stufen": 3,
+   "cmi_bit": 0.03241,
+   "null_mittel_bit": 0.03375,
+   "p": 0.5442278860569715,
+   "anteil_abweichung": 0.00302,
+   "anteil_df_korr": 0.00039
+  },
+  "mindestmenge_erreicht": false,
+  "sieger": "fuge",
+  "sieger_df_korr": "fuge",
+  "staemme": {
+   "ar": 107,
+   "al": 77,
+   "aiin": 71,
+   "eey": 64,
+   "y": 46,
+   "daiin": 39,
+   "l": 38,
+   "o": 36,
+   "s": 36,
+   "r": 36,
+   "dy": 35,
+   "chy": 27,
+   "chol": 24,
+   "chey": 23,
+   "chdy": 17,
+   "aly": 11
+  }
+ }
+}

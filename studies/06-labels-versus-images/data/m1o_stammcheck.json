@@ -1,0 +1,20 @@
+{
+ "Lz": {
+  "n_o_labels": 229,
+  "stamm_in_fremdtext": 53.7,
+  "zufallswort_gleiche_hand_in_fremdtext": 78.1,
+  "band": [
+   72.5,
+   83.4
+  ]
+ },
+ "Lf+Lc": {
+  "n_o_labels": 123,
+  "stamm_in_fremdtext": 56.1,
+  "zufallswort_gleiche_hand_in_fremdtext": 77.3,
+  "band": [
+   69.1,
+   84.6
+  ]
+ }
+}

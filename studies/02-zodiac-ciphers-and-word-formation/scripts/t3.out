@@ -1,0 +1,24 @@
+Läufe pro Wort: [(1, 21045), (2, 12743), (3, 2664), (4, 278), (5, 17)]
+Lauftypen (Inventar): 1686  Tokens: 55720
+  Top  10:  28.0% der Läufe
+  Top  20:  41.9% der Läufe
+  Top  37:  55.6% der Läufe
+  Top  50:  61.7% der Läufe
+  Top 100:  76.2% der Läufe
+  Top 200:  87.6% der Läufe
+  Top 500:  95.7% der Läufe
+Top 40: ol(3646) y(1864) or(1700) o(1509) l(1504) che(1395) chedy(1063) s(1006) d(990) daiin(922) k(869) chy(858) ody(814) t(810) aiin(809) chey(804) she(730) dy(706) chol(705) ar(669) r(658) al(650) shedy(646) ot(562) qok(508) ok(456) shey(454) chor(448) chdy(444) dar(408) dal(398) qo(362) qot(356) ky(331) qokeey(310) cheey(307) qokeedy(307) os(299) qokain(282) cho(276)
+anf [('y', 1553), ('l', 1220), ('che', 1088), ('ol', 928), ('d', 811), ('she', 567), ('o', 558), ('t', 545), ('ot', 517), ('qok', 494), ('k', 484), ('s', 424)]
+end [('ol', 1727), ('or', 1046), ('ody', 766), ('chy', 647), ('o', 641), ('chedy', 543), ('chey', 439), ('dy', 379), ('aiin', 299), ('chdy', 294), ('ky', 292), ('os', 257)]
+solo [('daiin', 838), ('ol', 545), ('chedy', 505), ('aiin', 496), ('shedy', 433), ('chol', 393), ('ar', 378), ('or', 375), ('chey', 350), ('s', 335), ('dar', 311), ('qokeedy', 307)]
+Starrheit je Häufigkeitsklasse 1 | 2-4 | 5-19 | 20-99 | 100+  (r der Typen, Anzahl)
+Voynich   Token 0.556 Typen 0.652 | 0.67(2646) 0.60(767) 0.56(329) 0.46(104) 0.32(20)
+Modell D  Token 0.637 Typen 0.661 | 0.67(3183) 0.65(1323) 0.60(330) 0.50(75) 0.40(12)
+Latin     Token 0.827 Typen 0.833 | 0.83(2247) 0.82(947) 0.81(402) 0.74(109) 0.51(9)
+German    Token 0.759 Typen 0.813 | 0.81(1027) 0.80(600) 0.77(334) 0.70(111) 0.47(23)
+Hebrew    Token 0.810 Typen 0.846 | 0.85(2376) 0.82(1042) 0.80(425) 0.69(102) 0.46(13)
+Arabic    Token 0.837 Typen 0.863 | 0.86(2708) 0.84(1157) 0.81(446) 0.71(97) 0.45(13)
+K N,q,mut=(30, 0.5, 0.3) Abstand 44.9  r=0.425 T=0.046 hap=0.339 loc=0.89 edge=0.136 L=3.88
+K N,q,mut=(30, 0.5, 0.6) Abstand 36.5  r=0.490 T=0.072 hap=0.422 loc=0.97 edge=0.104 L=3.71
+K N,q,mut=(30, 0.8, 0.3) Abstand 54.4  r=0.478 T=0.054 hap=0.330 loc=0.86 edge=0.134 L=3.65
+K N,q,mut=(30, 0.8, 0.6) Abstand 39.8  r=0.532 T=0.083 hap=0.361 loc=1.02 edge=0.099 L=3.54

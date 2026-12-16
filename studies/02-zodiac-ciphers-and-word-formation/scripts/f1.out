@@ -1,0 +1,11 @@
+Text                                N  h2/h1  Länge   TTR  Dichte  Nahkop lokal x
+Voynich                         36000   0.58   4.48  0.29   18.2%   27.5%    1.51
+Latein Beda                     36000   0.85   6.08  0.47    3.5%    3.7%    1.06
+Latein Cato                     15670   0.83   5.40  0.34    4.2%    6.2%    1.49
+Arabisch unvokalisiert          25040   0.80   4.25  0.32    8.4%   10.2%    1.21
+Arabisch Rasm (ohne Punkte)     25040   0.91   4.25  0.30   12.9%   14.7%    1.14
+Hebräisch unpunktiert           36000   0.82   3.79  0.29    9.1%   12.7%    1.40
+-- Kombi mit Sortier-Anagramm (senkt h2/h1) --
+Arabisch unvok. + sortiert      25040   0.65   4.25  0.31    8.4%    9.9%    1.17  PosB 0.13
+Arabisch Rasm + sortiert        25040   0.67   4.25  0.24   18.7%   20.0%    1.07  PosB 0.16
+Hebräisch + sortiert            36000   0.66   3.79  0.26   12.3%   15.7%    1.28  PosB 0.15

@@ -1,0 +1,117 @@
+{
+ "paare": [
+  {
+   "kraut": "f18v",
+   "pharma": "f102r2 3:1",
+   "label": "koldarod",
+   "quelle": "Stolfi091",
+   "hand": "1"
+  },
+  {
+   "kraut": "f23r",
+   "pharma": "f102r2 3:2",
+   "label": "odalydary",
+   "quelle": "Stolfi091",
+   "hand": "1"
+  },
+  {
+   "kraut": "f19r",
+   "pharma": "f102v1 2:3",
+   "label": "opchdard",
+   "quelle": "Stolfi091",
+   "hand": "1"
+  },
+  {
+   "kraut": "f48r",
+   "pharma": "f89v2 3:4",
+   "label": "daseky",
+   "quelle": "Stolfi091",
+   "hand": "5"
+  },
+  {
+   "kraut": "f48v",
+   "pharma": "f89v2 1:5",
+   "label": "chokam",
+   "quelle": "Stolfi091",
+   "hand": "5"
+  },
+  {
+   "kraut": "f51r",
+   "pharma": "f99r 3:1",
+   "label": "okos",
+   "quelle": "Stolfi091 schwach",
+   "hand": "1"
+  },
+  {
+   "kraut": "f90v1",
+   "pharma": "f99v 3:2",
+   "label": "otal",
+   "quelle": "Stolfi091 schwach",
+   "hand": "1"
+  },
+  {
+   "kraut": "f90v2",
+   "pharma": "f100r 1:3",
+   "label": "otear",
+   "quelle": "ZL Stolfi ?",
+   "hand": "1"
+  },
+  {
+   "kraut": "f90v1",
+   "pharma": "f100r 1:3",
+   "label": "otear",
+   "quelle": "ZL Stolfi ?",
+   "hand": "1"
+  },
+  {
+   "kraut": "f96v",
+   "pharma": "f99r 4:1",
+   "label": "tolsasy",
+   "quelle": "ZL GL ?",
+   "hand": "1"
+  },
+  {
+   "kraut": "f1v",
+   "pharma": "f102r1 3:2",
+   "label": null,
+   "quelle": "Stolfi091",
+   "hand": "1"
+  },
+  {
+   "kraut": "f37v",
+   "pharma": "f102r1 3:1",
+   "label": null,
+   "quelle": "Stolfi091",
+   "hand": "1"
+  },
+  {
+   "kraut": "f32v",
+   "pharma": "f102r2 1:2",
+   "label": null,
+   "quelle": "Stolfi091",
+   "hand": "1"
+  },
+  {
+   "kraut": "f47v",
+   "pharma": "f102r2 1:1",
+   "label": null,
+   "quelle": "Stolfi091",
+   "hand": "1"
+  }
+ ],
+ "n_mit_label": 10,
+ "a": {
+  "treffer": 0,
+  "erwartet": 0.12,
+  "p": 1.0,
+  "erstwort": 0,
+  "erstwort_erwartet": 0.0
+ },
+ "b": {
+  "treffer": 2,
+  "erwartet": 1.65,
+  "p": 0.5475,
+  "erstwort": 0,
+  "erstwort_erwartet": 0.0
+ }
+}

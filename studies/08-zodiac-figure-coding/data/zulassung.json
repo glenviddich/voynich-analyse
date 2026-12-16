@@ -1,0 +1,286 @@
+{
+ "n_figuren": 298,
+ "merkmale": {
+  "halteschnur": {
+   "kappa_k1k2": 0.683,
+   "n_beide": 190,
+   "verteilung_k1": {
+    "j": 11,
+    "?": 89,
+    "n": 198
+   },
+   "verteilung_k2": {
+    "j": 19,
+    "n": 194,
+    "?": 85
+   },
+   "mensch": [
+    {
+     "quelle": "Stolfi (ODER)",
+     "kappa": 0.679,
+     "n": 122
+    }
+   ],
+   "b1_kappa": false,
+   "b2_mensch": "vorläufig",
+   "b3_streuung": false,
+   "seiten_mit_streuung": 2,
+   "verteilung_konsens": {
+    "j": 7,
+    "?": 114,
+    "n": 177
+   }
+  },
+  "freier_schweif": {
+   "kappa_k1k2": 0.895,
+   "n_beide": 192,
+   "verteilung_k1": {
+    "n": 194,
+    "?": 84,
+    "j": 20
+   },
+   "verteilung_k2": {
+    "n": 194,
+    "?": 86,
+    "j": 18
+   },
+   "mensch": [
+    {
+     "quelle": "Stolfi (ODER)",
+     "kappa": 0.679,
+     "n": 122
+    }
+   ],
+   "b1_kappa": true,
+   "b2_mensch": "vorläufig",
+   "b3_streuung": false,
+   "seiten_mit_streuung": 1,
+   "verteilung_konsens": {
+    "n": 175,
+    "?": 109,
+    "j": 14
+   }
+  },
+  "stern_lage": {
+   "kappa_k1k2": null,
+   "n_beide": 9,
+   "verteilung_k1": {
+    "?": 274,
+    "schulter": 19,
+    "ueber": 3,
+    "darunter": 2
+   },
+   "verteilung_k2": {
+    "?": 267,
+    "schulter": 31
+   },
+   "mensch": [],
+   "b1_kappa": false,
+   "b2_mensch": "vorläufig",
+   "b3_streuung": false,
+   "seiten_mit_streuung": 0,
+   "verteilung_konsens": {
+    "?": 289,
+    "schulter": 9
+   }
+  },
+  "strahlen": {
+   "kappa_k1k2": 1.0,
+   "n_beide": 17,
+   "verteilung_k1": {
+    "?": 267,
+    ">=8": 6,
+    "<=7": 25
+   },
+   "verteilung_k2": {
+    "?": 264,
+    "<=7": 29,
+    ">=8": 5
+   },
+   "mensch": [
+    {
+     "quelle": "Stolfi",
+     "kappa": null,
+     "n": 10
+    }
+   ],
+   "b1_kappa": true,
+   "b2_mensch": "vorläufig",
+   "b3_streuung": false,
+   "seiten_mit_streuung": 0,
+   "verteilung_konsens": {
+    "?": 281,
+    "<=7": 15,
+    ">=8": 2
+   }
+  },
+  "gefaess": {
+   "kappa_k1k2": 0.991,
+   "n_beide": 292,
+   "verteilung_k1": {
+    "j": 71,
+    "n": 221,
+    "?": 6
+   },
+   "verteilung_k2": {
+    "j": 72,
+    "n": 223,
+    "?": 3
+   },
+   "mensch": [],
+   "b1_kappa": true,
+   "b2_mensch": "vorläufig",
+   "b3_streuung": false,
+   "seiten_mit_streuung": 0,
+   "verteilung_konsens": {
+    "j": 71,
+    "n": 220,
+    "?": 7
+   }
+  },
+  "kleid": {
+   "kappa_k1k2": 1.0,
+   "n_beide": 274,
+   "verteilung_k1": {
+    "n": 243,
+    "?": 22,
+    "j": 33
+   },
+   "verteilung_k2": {
+    "n": 249,
+    "?": 15,
+    "j": 34
+   },
+   "mensch": [
+    {
+     "quelle": "Stolfi",
+     "kappa": null,
+     "n": 9
+    }
+   ],
+   "b1_kappa": true,
+   "b2_mensch": "vorläufig",
+   "b3_streuung": false,
+   "seiten_mit_streuung": 5,
+   "verteilung_konsens": {
+    "n": 242,
+    "?": 24,
+    "j": 32
+   }
+  },
+  "kopf": {
+   "kappa_k1k2": 0.97,
+   "n_beide": 190,
+   "verteilung_k1": {
+    "bloss": 165,
+    "?": 78,
+    "bedeckt": 55
+   },
+   "verteilung_k2": {
+    "bloss": 169,
+    "?": 78,
+    "bedeckt": 51
+   },
+   "mensch": [],
+   "b1_kappa": true,
+   "b2_mensch": "vorläufig",
+   "b3_streuung": true,
+   "seiten_mit_streuung": 7,
+   "verteilung_konsens": {
+    "bloss": 145,
+    "?": 110,
+    "bedeckt": 43
+   }
+  },
+  "blick": {
+   "kappa_k1k2": 0.734,
+   "n_beide": 149,
+   "verteilung_k1": {
+    "?": 107,
+    "rechts": 121,
+    "frontal": 66,
+    "links": 4
+   },
+   "verteilung_k2": {
+    "frontal": 67,
+    "rechts": 129,
+    "?": 96,
+    "links": 6
+   },
+   "mensch": [],
+   "b1_kappa": true,
+   "b2_mensch": "vorläufig",
+   "b3_streuung": true,
+   "seiten_mit_streuung": 8,
+   "verteilung_konsens": {
+    "?": 168,
+    "rechts": 85,
+    "frontal": 44,
+    "links": 1
+   }
+  },
+  "brueste": {
+   "kappa_k1k2": 1.0,
+   "n_beide": 207,
+   "verteilung_k1": {
+    "?": 79,
+    "j": 203,
+    "n": 16
+   },
+   "verteilung_k2": {
+    "?": 74,
+    "j": 211,
+    "n": 13
+   },
+   "mensch": [
+    {
+     "quelle": "Stolfi",
+     "kappa": 0.72,
+     "n": 74
+    }
+   ],
+   "b1_kappa": true,
+   "b2_mensch": true,
+   "b3_streuung": false,
+   "seiten_mit_streuung": 3,
+   "verteilung_konsens": {
+    "?": 91,
+    "j": 197,
+    "n": 10
+   }
+  },
+  "arm_frei": {
+   "kappa_k1k2": 0.792,
+   "n_beide": 120,
+   "verteilung_k1": {
+    "?": 157,
+    "huefte": 124,
+    "ausgestreckt": 17
+   },
+   "verteilung_k2": {
+    "?": 157,
+    "huefte": 126,
+    "ausgestreckt": 15
+   },
+   "mensch": [],
+   "b1_kappa": true,
+   "b2_mensch": "vorläufig",
+   "b3_streuung": false,
+   "seiten_mit_streuung": 2,
+   "verteilung_konsens": {
+    "?": 183,
+    "huefte": 104,
+    "ausgestreckt": 11
+   }
+  }
+ },
+ "zugelassen": [
+  "kopf",
+  "blick"
+ ],
+ "davon_vorlaeufig": [
+  "kopf",
+  "blick"
+ ],
+ "abbruch": false
+}

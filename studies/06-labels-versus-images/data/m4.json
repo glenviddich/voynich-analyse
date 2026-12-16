@@ -1,0 +1,61 @@
+{
+ "f67r1_Ri": {
+  "n_woerter": 17,
+  "a": {
+   "kennzahl": 2.22,
+   "null_mittel": 2.8,
+   "p": 0.7257
+  },
+  "b": {
+   "kennzahl": 2.89,
+   "null_mittel": 2.38,
+   "p": 0.1886
+  },
+  "c": {
+   "kennzahl": 2.56,
+   "null_mittel": 3.01,
+   "p": 0.7436
+  }
+ },
+ "f67r2_Labels": {
+  "n_woerter": 28,
+  "a": {
+   "kennzahl": 2.78,
+   "null_mittel": 1.89,
+   "p": 0.048
+  },
+  "b": {
+   "kennzahl": 2.56,
+   "null_mittel": 2.9,
+   "p": 0.6909
+  },
+  "c": {
+   "kennzahl": 2.22,
+   "null_mittel": 2.5,
+   "p": 0.7053
+  }
+ },
+ "f67r2_Absaetze": {
+  "n_woerter": 99,
+  "a": {
+   "kennzahl": 5.89,
+   "null_mittel": 5.72,
+   "p": 0.4145
+  },
+  "b": {
+   "kennzahl": 6.67,
+   "null_mittel": 5.42,
+   "p": 0.1719
+  },
+  "c": {
+   "kennzahl": 4.56,
+   "null_mittel": 5.62,
+   "p": 0.8089
+  }
+ },
+ "positivkontrolle_Ri_stufe_a": {
+  "4": 0.0,
+  "6": 0.3,
+  "8": 0.88
+ }
+}

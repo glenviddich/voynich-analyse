@@ -1,0 +1,36 @@
+Einheiten (Blattseiten mit Fließtext): 191
+
+## B0 Eichung: 133 Seiten >=12 Zeilen; AUC = 0.702; Rang-1 = 27.1% (Zufall ~8.5%)
+  Hand 1: n=66 AUC=0.650 Rang1=24%
+  Hand 2: n=33 AUC=0.689 Rang1=24%
+  Hand 3: n=27 AUC=0.811 Rang1=22%
+  Hand 4: n=4 AUC=1.000 Rang1=100%
+  Hand 5: n=2 AUC=0.583 Rang1=50%
+/tmp/claude-0/-home-user/74bed5d3-b356-5455-af97-90c21170aa13/scratchpad/w/q/b_naht.py:41: RuntimeWarning: Mean of empty slice
+  rr=[r for r in rows if r[1]==h]; print(f'  Hand {h}: n={len(rr)} AUC={np.nanmean([r[3] for r in rr]):.3f} Rang1={100*np.mean([r[4] for r in rr]):.0f}%')
+  Hand None: n=1 AUC=nan Rang1=100%
+  AUC 95%-Intervall (Bootstrap Seiten) [0.650,0.750]
+  mittl. S echt 0.0412
+
+## B1 echte Seitenwechsel: mittl. S(X->Y) vs h0 (Zufallsseite gleicher Hand+Lage), AUC, Permutations-p (5000x), Bonferroni
+  h1 recto->verso                Hand 1: n= 53 S=0.0439 rückwärts=0.0360 AUC=0.608 p=0.0030 p_Bonf=0.063
+  h1 recto->verso                Hand 2: n= 20 S=0.0338 rückwärts=0.0358 AUC=0.554 p=0.0794 p_Bonf=1.000
+  h1 recto->verso                Hand 3: n= 12 S=0.0303 rückwärts=0.0268 AUC=0.667 p=0.0196 p_Bonf=0.412
+  h2 Lesefolge verso->nächstes   Hand 1: n= 41 S=0.0349 rückwärts=0.0386 AUC=0.454 p=0.8170 p_Bonf=1.000
+  h2 Lesefolge verso->nächstes   Hand 2: n= 12 S=0.0382 rückwärts=0.0317 AUC=0.609 p=0.3793 p_Bonf=1.000
+  h2 Lesefolge verso->nächstes   Hand 3: n= 11 S=0.0341 rückwärts=0.0249 AUC=0.616 p=0.0050 p_Bonf=0.105
+  h3 innen Lv->Rr                Hand 1: n= 26 S=0.0343 rückwärts=0.0447 AUC=0.476 p=0.8494 p_Bonf=1.000
+  h3 innen Lv->Rr                Hand 2: n=  9 S=0.0392 rückwärts=0.0317 AUC=0.716 p=0.0594 p_Bonf=1.000
+  h3 innen Lv->Rr                Hand 3: n=  4 S=0.0435 rückwärts=0.0246 AUC=0.731 p=0.0002 p_Bonf=0.004
+  h3 innen Rr->Lv                Hand 1: n= 26 S=0.0447 rückwärts=0.0343 AUC=0.620 p=0.0618 p_Bonf=1.000
+  h3 innen Rr->Lv                Hand 2: n=  9 S=0.0317 rückwärts=0.0392 AUC=0.500 p=0.5885 p_Bonf=1.000
+  h3 innen Rr->Lv                Hand 3: n=  4 S=0.0246 rückwärts=0.0435 AUC=0.300 p=0.7796 p_Bonf=1.000
+  h3 außen Rv->Lr                Hand 1: n= 26 S=0.0366 rückwärts=0.0409 AUC=0.450 p=0.8156 p_Bonf=1.000
+  h3 außen Rv->Lr                Hand 2: n=  9 S=0.0372 rückwärts=0.0298 AUC=0.593 p=0.2873 p_Bonf=1.000
+  h3 außen Rv->Lr                Hand 3: n=  4 S=0.0164 rückwärts=0.0232 AUC=0.225 p=0.9288 p_Bonf=1.000
+  h3 außen Lr->Rv                Hand 1: n= 26 S=0.0409 rückwärts=0.0366 AUC=0.561 p=0.0666 p_Bonf=1.000
+  h3 außen Lr->Rv                Hand 2: n=  9 S=0.0298 rückwärts=0.0372 AUC=0.497 p=0.3337 p_Bonf=1.000
+  h3 außen Lr->Rv                Hand 3: n=  4 S=0.0232 rückwärts=0.0164 AUC=0.363 p=0.7423 p_Bonf=1.000
+  h4 gleicher Bogen, beliebig    Hand 1: n=314 S=0.0398 rückwärts=0.0398 AUC=0.538 p=0.0180 p_Bonf=0.378
+  h4 gleicher Bogen, beliebig    Hand 2: n=120 S=0.0331 rückwärts=0.0331 AUC=0.515 p=0.1096 p_Bonf=1.000
+  h4 gleicher Bogen, beliebig    Hand 3: n= 72 S=0.0270 rückwärts=0.0270 AUC=0.522 p=0.1546 p_Bonf=1.000

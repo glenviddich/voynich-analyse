@@ -1,0 +1,87 @@
+Zeilen 3464 Seiten 201 Zielpaare Δz1-8 21167
+
+## Karte E(Δz,Δx) K-phys gegen N-pos (beide Paarklassen; Δz=0 nur links). Spalten = Mitte der 3er-Klasse
+Δz\Δx   -30   -27   -24   -21   -18   -15   -12    -9    -6    -3     0     3     6     9    12    15    18    21    24    27    30
+    0  1.52  1.55  1.50  1.70  1.66  1.58  1.72  1.73  1.51  2.05     .     .     .     .     .     .     .     .     .     .     .
+    1  1.46  1.26  1.25  1.31  1.36  1.44  1.52  1.48  1.59  1.62  1.58  1.57  1.56  1.57  1.54  1.44  1.55  1.62  1.67  1.52  1.49
+    2  1.43  1.21  1.41  1.26  1.34  1.38  1.40  1.40  1.49  1.48  1.43  1.48  1.45  1.44  1.41  1.38  1.34  1.30  1.31  1.37  1.28
+    3  1.43  1.31  1.32  1.37  1.25  1.41  1.29  1.39  1.43  1.50  1.38  1.46  1.31  1.37  1.38  1.39  1.40  1.32  1.37  1.11  1.35
+    4  1.58  1.14  1.35  1.25  1.27  1.36  1.39  1.30  1.38  1.42  1.36  1.28  1.41  1.47  1.24  1.30  1.31  1.24  1.27  1.36  1.32
+    5  1.19  1.25  1.33  1.15  1.32  1.29  1.33  1.37  1.38  1.36  1.29  1.32  1.39  1.34  1.30  1.33  1.48  1.21  1.37  1.20  1.38
+    6  1.26  1.36  1.20  1.21  1.29  1.47  1.28  1.29  1.39  1.22  1.33  1.38  1.28  1.32  1.34  1.33  1.37  1.29  1.22  1.15  1.32
+    7  1.07  1.24  1.43  1.48  1.30  1.29  1.19  1.42  1.23  1.26  1.26  1.31  1.35  1.32  1.33  1.15  1.24  1.39  1.28  1.39  1.38
+    8  1.24  1.20  1.18  1.31  1.11  1.11  1.39  1.35  1.31  1.10  1.33  1.36  1.22  1.33  1.32  1.26  1.30  1.24  1.23  1.29  1.51
+
+## Rohraten Δz=1 (ähnlich ≤1) real vs N-pos, nah/fern, K-phys
+  nah |Δx|<=3  ≤1        R=5.50% R0=3.50% E=1.573 Paare=26757
+  nah |Δx|<=3  identisch R=1.21% R0=0.64% E=1.886 Paare=26757
+  nah |Δx|<=3  genau 1   R=4.29% R0=2.86% E=1.503 Paare=26757
+  fern 13-30   ≤1        R=4.40% R0=3.00% E=1.467 Paare=81195
+  fern 13-30   identisch R=0.85% R0=0.50% E=1.713 Paare=81195
+  fern 13-30   genau 1   R=3.54% R0=2.50% E=1.418 Paare=81195
+
+## A1/A2 Spaltentreue V (Δz=1, im Absatz) gegen N-pos, Bootstrap 1000x über Seiten
+  xphys   ≤1     V=1.072 [1.003,1.143]  E_nah=1.573 E_fern=1.467
+  xphys   ident  V=1.101 [0.927,1.289]  E_nah=1.886 E_fern=1.713
+  xphys   genau1 V=1.060 [0.980,1.140]  E_nah=1.503 E_fern=1.418
+  xidx    ≤1     V=1.034 [0.956,1.113]  E_nah=1.524 E_fern=1.473
+  xidx    ident  V=1.010 [0.830,1.204]  E_nah=1.742 E_fern=1.725
+  xidx    genau1 V=1.035 [0.951,1.118]  E_nah=1.474 E_fern=1.424
+  xright  ≤1     V=1.075 [1.010,1.137]  E_nah=1.583 E_fern=1.473
+  xright  ident  V=1.100 [0.945,1.267]  E_nah=1.822 E_fern=1.656
+  xright  genau1 V=1.066 [0.988,1.141]  E_nah=1.530 E_fern=1.436
+  (Nah/Fern: K-phys,K-rechts |Δx|<=3 vs 13-30 Glyphen; K-idx Δidx=0 vs 3-6 Wörter)
+
+## N-seite (Quelle = Zeile derselben Seite mit Abstand >8), K-phys, Δz=1 im Absatz
+  V gegen N-seite = 1.088 [1.011,1.173] E_nah=1.293 E_fern=1.188
+  Gesamtüberschuss Δz=1 |Δx|<=30: gegen N-seite 1.226, gegen N-pos 1.501  (R0 seite 3.87%, pos 3.16%)
+
+## A3 Abklingen (K-phys, beide Klassen): E nah (|Δx|<=3) und fern (13-30) je Δz; waagerecht E je Wortabstand d
+  Δz=1: E_nah=1.586 E_fern=1.461 V=1.085
+  Δz=2: E_nah=1.424 E_fern=1.337 V=1.065
+  Δz=3: E_nah=1.440 E_fern=1.353 V=1.064
+  Δz=4: E_nah=1.334 E_fern=1.312 V=1.017
+  Δz=5: E_nah=1.311 E_fern=1.294 V=1.013
+  Δz=6: E_nah=1.303 E_fern=1.298 V=1.004
+  Δz=7: E_nah=1.278 E_fern=1.302 V=0.982
+  Δz=8: E_nah=1.278 E_fern=1.249 V=1.023
+  d= 1: R=4.99% R0=3.21% E=1.555  (ident E=1.80)
+  d= 2: R=5.32% R0=3.10% E=1.718  (ident E=2.15)
+  d= 3: R=4.87% R0=3.01% E=1.620  (ident E=2.06)
+  d= 4: R=5.07% R0=2.92% E=1.735  (ident E=2.32)
+  d= 5: R=4.39% R0=2.84% E=1.546  (ident E=1.76)
+  d= 6: R=4.27% R0=2.73% E=1.562  (ident E=2.08)
+  d= 7: R=3.92% R0=2.61% E=1.502  (ident E=1.33)
+  d= 8: R=3.34% R0=2.52% E=1.327  (ident E=1.67)
+  d= 9: R=2.79% R0=2.29% E=1.220  (ident E=1.82)
+  d=10: R=2.77% R0=2.20% E=1.258  (ident E=2.11)
+
+## A4 Bilanz Überschuss-Treffer (K-phys)
+   {'h': np.float64(2055.6), 'v': np.float64(2511.6), 'rest': np.float64(13535.4), 'ph': np.float64(11.4), 'pv': np.float64(13.9), 'pr': np.float64(74.8)}
+
+## A5 Untergruppen: V K-phys / K-idx (Δz=1, im Absatz), Bootstrap über Seiten der Gruppe
+  Hand 1     Seiten=109 phys V=0.892 [0.784,1.005]  idx V=0.859 [0.749,0.974]
+  Hand 2     Seiten= 45 phys V=1.131 [1.006,1.247]  idx V=1.098 [0.962,1.235]
+  Hand 3     Seiten= 30 phys V=1.140 [0.999,1.292]  idx V=1.063 [0.946,1.181]
+  Hand 4     Seiten=  9 phys V=1.117 [0.715,2.308]  idx V=1.461 [0.706,2.095]
+  Hand 5     Seiten=  7 phys V=1.152 [0.733,2.115]  idx V=1.561 [0.000,2.186]
+  Currier A  Seiten=111 phys V=0.912 [0.794,1.039]  idx V=0.866 [0.762,0.987]
+  Currier B  Seiten= 81 phys V=1.133 [1.051,1.221]  idx V=1.090 [1.000,1.186]
+  Bild H     Seiten=123 phys V=0.970 [0.849,1.090]  idx V=0.891 [0.766,1.010]
+  Bild B     Seiten= 19 phys V=1.158 [1.032,1.300]  idx V=1.131 [0.945,1.314]
+  Bild S     Seiten= 25 phys V=1.124 [1.003,1.266]  idx V=1.045 [0.939,1.169]
+  Bild P     Seiten= 16 phys V=0.837 [0.682,0.983]  idx V=0.920 [0.743,1.131]
+  Bild T     Seiten=  6 phys V=1.037 [0.650,1.309]  idx V=1.082 [0.923,1.242]
+  Bild C     Seiten=  7 phys V=1.271 [0.980,1.586]  idx V=1.272 [0.651,1.696]
+  Bild A     Seiten=  5 phys V=1.118 [0.373,3.616]  idx V=0.847 [0.394,2.027]
+
+## A6 Absatzgrenze: Δz=1, Ziel = erste Zeile eines Absatzes, Quelle = letzte Zeile des vorigen
+  xphys   V=1.197 [0.962,1.450] E_nah=1.438 E_fern=1.201
+  xidx    V=1.205 [1.002,1.441] E_nah=1.540 E_fern=1.278
+  xright  V=0.768 [0.592,0.950] E_nah=1.131 E_fern=1.474
+## A6 Zeilen mit Zeichnungslücke einbezogen (Lücke = 1 Leerzeichen)
+  xphys   V=1.067 [1.001,1.133]
+  xidx    V=1.027 [0.958,1.097]
+  xright  V=1.087 [1.024,1.149]
+  nur Lückenpaare xphys   V=1.040 [0.908,1.180]  (Null aus allen Paaren, nur grob)
+  nur Lückenpaare xright  V=1.121 [0.972,1.292]  (Null aus allen Paaren, nur grob)

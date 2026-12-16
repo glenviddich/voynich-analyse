@@ -1,0 +1,299 @@
+id,page,n,band,ring_ord,clock,label,st_id,st_place,st_brst,st_hand,st_rays,st_tail,st_spos,st_dres,st_notes,alt_st_id
+f70v2.2,f70v2,2,outer,0,09:00,otalalg,S2.17,09:30,yes,,,yes,cw,,,S2.17
+f70v2.3,f70v2,3,outer,0,10:00,ykary,S2.18,10:15,yes,,,yes,cw,,,S2.18
+f70v2.4,f70v2,4,outer,0,10:30,otar?,S2.19,10:45,yes,,,yes,cw,,,S2.19
+f70v2.5,f70v2,5,outer,0,11:00,oty,S2.1,11:30,no,,,yes,cw,,smaller,S2.1
+f70v2.6,f70v2,6,outer,0,11:30,oky.ody,S2.2,11:45,no,,,yes,cw,,smaller,S2.2
+f70v2.7,f70v2,7,outer,0,00:00,oty.ar,S2.3,00:15,yes,,,yes,cw,,smaller,S2.3
+f70v2.8,f70v2,8,outer,0,00:30,okala,S2.4,00:30,yes,,,yes,cw,,smaller,S2.4
+f70v2.9,f70v2,9,outer,0,01:00,otody,S2.5,01:00,yes,,,yes,cw,,,S2.5
+f70v2.10,f70v2,10,outer,0,01:30,otald,S2.6,01:30,yes,,,yes,cw,,,S2.6
+f70v2.11,f70v2,11,outer,0,02:00,otaldar,S2.7,02:00,yes,,,yes,cw,,,S2.7
+f70v2.12,f70v2,12,outer,0,02:45,okody,S2.8,02:45,yes,,,yes,cw,,,S2.8
+f70v2.13,f70v2,13,outer,0,03:15,opysam,S2.9,03:30,yes,,,yes,cw,,,S2.9
+f70v2.14,f70v2,14,outer,0,04:00,chckhhy,S2.10,04:15,no,,,yes,cw,,male?,S2.10
+f70v2.15,f70v2,15,outer,0,04:30,otaly,S2.11,04:45,yes,,,yes,cw,,,S2.11
+f70v2.16,f70v2,16,outer,0,05:30,otal.arar,S2.12,05:30,yes,,,yes,cw,,,S2.12
+f70v2.17,f70v2,17,outer,0,06:30,otaldy,S2.13,06:30,yes,,,yes,cw,,,S2.13
+f70v2.18,f70v2,18,outer,0,07:00,okeoly,S2.14,07:00,no,,,yes,cw,,,S2.14
+f70v2.19,f70v2,19,outer,0,08:00,okydy,S2.15,07:45,yes,,,yes,cw,,,S2.15
+f70v2.20,f70v2,20,outer,0,08:30,okees,S2.16,08:30,yes,,,yes,cw,,,S2.16
+f70v2.22,f70v2,22,inner,1,10:00,otar.am,S1.10,10:15,?,,,yes,ccw,,,S1.10
+f70v2.23,f70v2,23,inner,1,11:00,otar.al,S1.1,11:30,?,,,no,cw,,,S1.1
+f70v2.24,f70v2,24,inner,1,00:00,otalar,S1.2,00:15,?,,,no,ccw,,right arm raised,S1.2
+f70v2.25,f70v2,25,inner,1,01:30,otalam,S1.3,01:30,?,,,yes,ccw,,,S1.3
+f70v2.26,f70v2,26,inner,1,03:00,dolaram,S1.4,03:00,yes,,,yes,ccw,,,S1.4
+f70v2.27,f70v2,27,inner,1,04:00,okaram,S1.5,04:15,yes,,,yes,ccw,,,S1.5
+f70v2.28,f70v2,28,inner,1,05:00,oteosal,S1.6,05:30,yes,,,no,ccw,,,S1.6
+f70v2.29,f70v2,29,inner,1,06:30,salols,S1.7,06:15,yes,,,no,ccw,,,S1.7
+f70v2.30,f70v2,30,inner,1,08:00,okaldal,S1.8,07:30,?,,,no,ccw,,on top of fold,S1.8
+f70v2.31,f70v2,31,inner,1,09:00,ykolaiin,S1.9,09:00,yes,,,yes,ccw,,nipples under breasts?,S1.9
+f70v1.2,f70v1,2,outer,0,10:30,otalchy.tar.am.dy,S2.1,10:30,?,,,yes,cw,no,thicker star tail,S2.1
+f70v1.3,f70v1,3,outer,0,00:00,opchey.sal,S2.2,00:00,yes,,,no,cw,no,,S2.2
+f70v1.4,f70v1,4,outer,0,01:00,otakaizan,S2.3,01:30,no,,,yes,cw,yes,,S2.3
+f70v1.5,f70v1,5,outer,0,02:30,okalal,S2.4,02:45,no,,,no,cw,yes,,S2.4
+f70v1.6,f70v1,6,outer,0,03:30,otaly,S2.5,03:45,?,,,yes,ccw,yes,,S2.5
+f70v1.7,f70v1,7,outer,0,04:30,oalcheg,S2.6,04:45,yes,,,yes,cw,yes,,S2.6
+f70v1.8,f70v1,8,outer,0,06:00,otchodals,S2.7,05:45,yes,,,yes,cw,yes,,S2.7
+f70v1.9,f70v1,9,outer,0,07:00,okolshy,S2.8,07:00,yes,,,yes,cw,no,,S2.8
+f70v1.10,f70v1,10,outer,0,08:00,otshshdy,S2.9,08:00,yes,,,no,cw,yes,,S2.9
+f70v1.11,f70v1,11,outer,0,09:00,otal.ypsharal,S2.10,09:00,yes,,,no,cw,no,,S2.10
+f70v1.13,f70v1,13,inner,1,10:30,okoly,S1.1,10:30,?,,,yes,cw,no,striped star tail,S1.1
+f70v1.14,f70v1,14,inner,1,00:00,otalaiin,S1.2,00:00,yes,,,yes,ccw,no,,S1.2
+f70v1.15,f70v1,15,inner,1,02:00,oteo.alals.araly,S1.3,02:30,?,,,yes,ccw,yes,,S1.3
+f70v1.16,f70v1,16,inner,1,05:00,oteoeey.otal.okealar,S1.4,04:00,no,,,yes,ccw,yes,,S1.4
+f70v1.17,f70v1,17,inner,1,08:00,otear.araydy,S1.5,08:00,yes,,,yes,cw,yes,,S1.5
+f71r.2,f71r,2,outer,0,10:00,oteos.arar,,,,,,,,,,
+f71r.3,f71r,3,outer,0,11:00,okldam,,,,,,,,,,
+f71r.4,f71r,4,outer,0,00:00,oteoaldy,,,,,,,,,,
+f71r.5,f71r,5,outer,0,01:00,oteolar,,,,,,,,,,
+f71r.6,f71r,6,outer,0,02:00,okeoaly,,,,,,,,,,
+f71r.7,f71r,7,outer,0,03:00,otaleky,,,,,,,,,,
+f71r.8,f71r,8,outer,0,04:30,otalsar,,,,,,,,,,
+f71r.9,f71r,9,outer,0,05:30,cheary,,,,,,,,,,
+f71r.10,f71r,10,outer,0,07:00,oteotey.rary,,,,,,,,,,
+f71r.11,f71r,11,outer,0,08:30,otalaly,,,,,,,,,,
+f71r.13,f71r,13,inner,1,11:00,otolchdy,,,,,,,,,,
+f71r.14,f71r,14,inner,1,00:30,otoloaram,,,,,,,,,,
+f71r.15,f71r,15,inner,1,03:30,oteeol,,,,,,,,,,
+f71r.16,f71r,16,inner,1,05:30,otolchd,,,,,,,,,,
+f71r.17,f71r,17,inner,1,08:00,otaldar,,,,,,,,,,
+f71v.2,f71v,2,outer,0,10:00,char.arom,,,,,,,,,,
+f71v.3,f71v,3,outer,0,11:00,chfaly,,,,,,,,,,
+f71v.4,f71v,4,outer,0,00:00,okolar,,,,,,,,,,
+f71v.5,f71v,5,outer,0,01:00,otchody,,,,,,,,,,
+f71v.6,f71v,6,outer,0,02:00,alcphy,,,,,,,,,,
+f71v.7,f71v,7,outer,0,03:00,otaiin,,,,,,,,,,
+f71v.8,f71v,8,outer,0,04:30,okaraiin,,,,,,,,,,
+f71v.9,f71v,9,outer,0,05:30,otar.ar.aly,,,,,,,,,,
+f71v.10,f71v,10,outer,0,07:00,opalar.am.dan,,,,,,,,,,
+f71v.11,f71v,11,outer,0,09:00,opalor.ar,,,,,,,,,,
+f71v.13,f71v,13,inner,1,10:00,ofaifom,,,,,,,,,,
+f71v.14,f71v,14,inner,1,00:00,otalody,,,,,,,,,,
+f71v.15,f71v,15,inner,1,03:00,otalaiin,,,,,,,,,,
+f71v.16,f71v,16,inner,1,05:30,otar.shar,,,,,,,,,,
+f71v.17,f71v,17,inner,1,08:30,sholshdy,,,,,,,,,,
+f72r1.2,f72r1,2,outer,0,09:30,oshodady,S1.1,09:45,yes,butt,7,,,,,S1.1
+f72r1.3,f72r1,3,outer,0,10:30,chdaiirdainy,S1.2,10:45,yes,hip,7,,,,,S1.2
+f72r1.4,f72r1,4,outer,0,00:00,oaiin.ar.ary,S1.3,00:00,yes,hip,8,,,,small; frontal; menses?,S1.3
+f72r1.5,f72r1,5,outer,0,01:00,okalam,S1.4,01:15,yes,hip,7,,,,left foot raised back,S1.4
+f72r1.6,f72r1,6,outer,0,02:00,ytalshdy,S1.5,02:00,yes,hip,8,,,,,S1.5
+f72r1.7,f72r1,7,outer,0,03:00,char.alif,S1.6,02:45,yes,07:00,7?,,,,,S1.6
+f72r1.8,f72r1,8,outer,0,03:30,otaraldy,S1.7,04:00,yes,hip,8,,,,,S1.7
+f72r1.9,f72r1,9,outer,0,05:00,otaiin.otain,S1.8,05:15,yes,hip,7,,,,,S1.8
+f72r1.10,f72r1,10,outer,0,07:00,otalef.ys.ainam,S1.9,07:15,yes,hip,7,,,,hat with long feather,S1.9
+f72r1.11,f72r1,11,outer,0,08:30,ochol.sharam,S1.10,08:45,yes,hip,7,,,,left foot raised back,S1.10
+f72r1.13,f72r1,13,inner,1,09:00,ofaralar,S2.1,08:45,yes,tub,7,,,,hat; barrel; dress; hole play,S2.1
+f72r1.14,f72r1,14,inner,1,00:00,otchoshy,S2.2,00:30,yes,tub,8?,,,,hat; barrel,S2.2
+f72r1.15,f72r1,15,inner,1,02:00,otchdal,S2.3,02:30,yes,belly,7,,,,hat; barrel,S2.3
+f72r1.16,f72r1,16,inner,1,04:00,okeey.ary,S2.4,04:30,yes,tub,8,,,,hat; barrel,S2.4
+f72r1.17,f72r1,17,inner,1,07:00,otainy,S2.5,07:15,yes,tub,7,,,,hat; barrel; misshapen,S2.5
+f72r2.1,f72r2,1,top,0,10:30,ofchdamy,S0.1,10:45,?,?,?,,,,left foot raised; grass,S0.1
+f72r2.2,f72r2,2,top,0,11:00,oklairdy,S0.2,11:00,yes,hip,7,,,,,S0.2
+f72r2.3,f72r2,3,top,0,00:00,okaram,S0.3,11:45,yes,belly,8,,,,skinny leg,S0.3
+f72r2.4,f72r2,4,top,0,00:30,okairy,S0.4,00:15,yes,butt,?,,,,left foot raised back,S0.4
+f72r2.5,f72r2,5,top,0,01:00,okealar,S0.5,01:00,yes,hip,8,,,,,S0.5
+f72r2.7,f72r2,7,second,1,10:00,otaraldy,S1.1,10:30,yes,08:30,7,,,,,S1.1
+f72r2.8,f72r2,8,second,1,11:00,okalar,S1.2,11:00,yes,belly,8,,,,,S1.2
+f72r2.9,f72r2,9,second,1,11:45,okal,S1.3,00:00,yes,hip,7t,,,,,S1.5
+f72r2.10,f72r2,10,second,1,00:15,okaly,S1.4,00:45,yes,ribs,8,,,,,S1.3
+f72r2.11,f72r2,11,second,1,01:00,okal,S1.5,01:15,no,thigh,8,,,,flat hips; shower cap; male?,S1.4
+f72r2.12,f72r2,12,second,1,02:00,okeey.ary,S1.6,02:00,yes,?,8?,,,,,S1.6
+f72r2.13,f72r2,13,second,1,03:00,oteeary,S1.7,03:00,yes,hip?,?,,,,,S1.7
+f72r2.14,f72r2,14,second,1,04:00,otair.dy,S1.8,04:00,yes,waist,?,,,,,S1.8
+f72r2.15,f72r2,15,second,1,05:00,okaircham,S1.9,05:15,yes,butt,7?,,,,,S1.9
+f72r2.16,f72r2,16,second,1,06:00,okeal,S1.10,06:15,yes,hip?,7?,,,,carpet,S1.10
+f72r2.17,f72r2,17,second,1,06:30,otarcr,S1.11,06:45,?,07:00,6,,,,barrel; dress; belt; male?,S1.11
+f72r2.18,f72r2,18,second,1,07:30,okaly,S1.12,07:15,?,06:30,6,,,,barrel; dress; male?,S1.12
+f72r2.19,f72r2,19,second,1,08:00,orary,S1.13,08:00,?,06:15,?,,,,long dress; belt;,S1.13
+f72r2.20,f72r2,20,second,1,09:00,okyd,S1.15,09:00,yes,06:15,7,,,,small; ;feet visible,S1.15
+f72r2.21,f72r2,21,second,1,09:30,otolam,S1.16,09:30,no,hip,?,,,,,S1.16
+f72r2.23,f72r2,23,inner,2,10:30,otal,S2.1,11:00,yes,hip,6,,,,left knee raised,S2.1
+f72r2.24,f72r2,24,inner,2,11:30,ralal,S2.2,00:00,yes,hip,7,,,,,S2.2
+f72r2.25,f72r2,25,inner,2,00:30,okam,S2.3,00:45,yes,belly,7,,,,,S2.3
+f72r2.26,f72r2,26,inner,2,02:00,otalshy,S2.4,01:45,yes,butt,6?,,,,,S2.4
+f72r2.27,f72r2,27,inner,2,03:30,okaldy,S2.5,03:30,yes,hip,8,,,,left knee raised,S2.5
+f72r2.28,f72r2,28,inner,2,05:00,chosar,S2.6,05:30,yes,hip,7,,,,,S2.6
+f72r2.29,f72r2,29,inner,2,06:30,otam,S2.7,06:30,yes,belly,7,,,,,S2.7
+f72r2.30,f72r2,30,inner,2,08:00,ainaly,S2.8,07:15,yes,butt,8,,,,,S2.8
+f72r2.31,f72r2,31,inner,2,09:00,okarcham,S2.9,08:45,yes,butt,7,,,,,S2.9
+f72r3.2,f72r3,2,outer,0,10:30,olkalaiin,Z.2,10:30,yes,?,7t,,,,shower cap,Z.2
+f72r3.3,f72r3,3,outer,0,11:00,olalsy,Z.3,11:00,no,belly,9t,,,,right hand holding ring?,Z.3
+f72r3.4,f72r3,4,outer,0,00:00,oraiinam,Z.4,00:00,no,?,8?,,,,,Z.4
+f72r3.5,f72r3,5,outer,0,01:00,osarsheeeo,Z.5,00:45,no,hip,8,,,,,Z.5
+f72r3.6,f72r3,6,outer,0,02:00,otoXaiin,Z.6,01:30,?,?,7t,,,,,Z.6
+f72r3.7,f72r3,7,outer,0,02:30,opoiiinoin.al.ches,Z.7,02:15,yes,hip,8t,,,,,Z.7
+f72r3.8,f72r3,8,outer,0,04:00,ypaiin.alaly,Z.8,03:45,yes,07:30,??,,,,,Z.8
+f72r3.9,f72r3,9,outer,0,05:00,oteey.daiin,Z.9,05:00,yes,07:30,7?t,,,,dressed? hat?,Z.9
+f72r3.10,f72r3,10,outer,0,06:30,oeeodaiin,Z.10,06:15,yes,hip?,7?t,,,,,Z.10
+f72r3.11,f72r3,11,outer,0,07:00,ofsholdy,Z.11,07:00,yes,?,?,,,,,Z.11
+f72r3.12,f72r3,12,outer,0,07:00,opoeey.okaiin,Z.12,08:00,?,?,??,,,,,Z.12
+f72r3.13,f72r3,13,outer,0,10:00,ykolairol,Z.1,10:00,?,hip,7t,,,,,Z.1
+f72r3.15,f72r3,15,middle,1,11:00,oralkam,Y.2,11:00,yes,hip,8t,,,,,Y.2
+f72r3.16,f72r3,16,middle,1,00:00,ytairal,Y.3,00:00,?,hip,7,,,,,Y.3
+f72r3.17,f72r3,17,middle,1,01:00,oeeesaiin,Y.4,01:00,no,waist,7,,,,,Y.4
+f72r3.18,f72r3,18,middle,1,01:30,ory,Y.5,01:45,yes,belly,?t,,,,,Y.5
+f72r3.19,f72r3,19,middle,1,02:30,ochey.fydy,Y.6,02:30,?,?,7,,,,,Y.6
+f72r3.20,f72r3,20,middle,1,03:30,of???.o.eeesaly,Y.7,03:15,yes,hip?,??,,,,,Y.7
+f72r3.21,f72r3,21,middle,1,05:00,ykaraiin.airal,Y.8,05:00,yes,butt,8?t,,,,,Y.8
+f72r3.22,f72r3,22,middle,1,06:30,okalar,Y.9,06:30,yes,hip?,??,,,,,Y.9
+f72r3.23,f72r3,23,middle,1,08:00,orara,Y.10,08:00,yes,hip,8t,,,,,Y.10
+f72r3.24,f72r3,24,middle,1,09:00,olaiin.olaikhy,Y.11,08:45,yes,07:00,??,,,,,Y.11
+f72r3.25,f72r3,25,middle,1,10:00,olfsheoral,Y.1,10:00,no,belly,6?t,,,,faces counterclockwise,Y.1
+f72r3.27,f72r3,27,inner,2,10:30,opalal,X.2,10:30,yes,butt?,9?,,,,,X.2
+f72r3.28,f72r3,28,inner,2,00:00,yfary,X.3,00:00,yes,butt?,7,,,,,X.3
+f72r3.29,f72r3,29,inner,2,01:30,oraiiral,X.4,01:15,?,butt,8,,,,right leg forward,X.4
+f72r3.30,f72r3,30,inner,2,03:00,ytoar.shar,X.5,03:05,yes,butt?,?t,,,,crowned,X.5
+f72r3.31,f72r3,31,inner,2,06:00,octho,X.6,06:00,yes,ribs?,8??,,,,,X.6
+f72r3.32,f72r3,32,inner,2,07:30,aral,X.7,07:30,yes,butt,7??,,,,,X.7
+f72r3.33,f72r3,33,inner,2,09:00,oletal,X.1,09:30,yes,?,7?,,,,,X.1
+f72v3.2,f72v3,2,outer,0,10:00,ocham,S1.2,10:30,,???,?t,,,,hat?,S1.2
+f72v3.3,f72v3,3,outer,0,11:00,orchey,S1.3,10:45,,07:00,8,,,,,S1.3
+f72v3.4,f72v3,4,outer,0,11:30,okam,S1.4,11:30,,back,8t,,,,,S1.4
+f72v3.5,f72v3,5,outer,0,00:00,okey,S1.5,00:00,,waist,8t,,,,,S1.5
+f72v3.6,f72v3,6,outer,0,00:30,otcheody,S1.6,00:45,,ribs,8t,,,,,S1.6
+f72v3.7,f72v3,7,outer,0,01:00,okyeeshy,S1.7,01:15,,waist,7,,,,,S1.7
+f72v3.8,f72v3,8,outer,0,01:30,cyofaiin,S1.8,01:45,,butt,7,,,,,S1.8
+f72v3.9,f72v3,9,outer,0,02:00,okaly,S1.9,02:15,,belly,9?,,,,,S1.9
+f72v3.10,f72v3,10,outer,0,02:45,otoly,S1.10,02:45,,butt,9?,,,,,S1.10
+f72v3.11,f72v3,11,outer,0,03:30,ofalals,S1.11,03:30,,hip,9?t,,,,,S1.11
+f72v3.12,f72v3,12,outer,0,04:00,sheeos.ocfhhy,S1.12,04:15,,hip,8,,,,left foot raised,S1.12
+f72v3.13,f72v3,13,outer,0,05:00,daiin.chepy,S1.13,05:00,,hip,8,,,,no breasts,S1.13
+f72v3.14,f72v3,14,outer,0,06:00,oteey.deeal,S1.14,06:15,,back,8,,,,,S1.14
+f72v3.15,f72v3,15,outer,0,07:00,chealpy,S1.15,07:15,,butt,?,,,,no breasts,S1.15
+f72v3.16,f72v3,16,outer,0,07:30,okeeol,S1.16,08:00,,belly,8,,,,,S1.16
+f72v3.17,f72v3,17,outer,0,08:30,okaly,S1.17,08:45,,butt,8,,,,,S1.17
+f72v3.18,f72v3,18,outer,0,09:00,okaldy,S1.18,09:00,,belly,?,,,,,S1.18
+f72v3.19,f72v3,19,outer,0,09:30,okeolyd,S1.1,10:00,,hip,9,,,,,S1.1
+f72v3.21,f72v3,21,inner,1,10:30,choleey,S2.2,10:45,,belly,7t,,,,,S2.2
+f72v3.22,f72v3,22,inner,1,11:30,oky,S2.3,11:45,,07:30,7,,,,left foot half-raised,S2.3
+f72v3.23,f72v3,23,inner,1,00:30,chcthhy,S2.4,00:30,,ribs,7t,,,,,S2.4
+f72v3.24,f72v3,24,inner,1,01:00,laly,S2.5,01:30,,waist,7,,,,left foot visible,S2.5
+f72v3.25,f72v3,25,inner,1,02:00,oeedy,S2.6,02:00,,butt,7,,,,left foot visible,S2.6
+f72v3.26,f72v3,26,inner,1,03:00,odairan,S2.7,03:00,,back,9,,,,left foot raised,S2.7
+f72v3.27,f72v3,27,inner,1,04:00,okary,S2.8,04:00,,butt,8t,,,,left foot half-raised,S2.8
+f72v3.28,f72v3,28,inner,1,05:00,oeesaiin,S2.9,05:00,,hip,9,,,,,S2.9
+f72v3.29,f72v3,29,inner,1,06:30,oteesed,S2.10,06:15,,08:00,8t,,,,holding by tail; tail between rays,S2.10
+f72v3.30,f72v3,30,inner,1,07:30,opal,S1.11,07:45,,butt,8?,,,,left foot raised,S1.11
+f72v3.31,f72v3,31,inner,1,08:30,otaly,S1.12,08:15,,belly,?,,,,no breasts?,S1.12
+f72v3.32,f72v3,32,inner,1,09:30,otaly.yty,S2.1,10:00,,butt?,?,,,,,S2.1
+f72v2.2,f72v2,2,outer,0,10:00,oeedey,S1.1,10:30,,star,8t,,,,no breasts; hat,S1.1
+f72v2.3,f72v2,3,outer,0,11:00,oeeodaiin,S1.2,11:00,,star,7,,,,no breasts; hat,S1.2
+f72v2.4,f72v2,4,outer,0,11:45,okeoram,S1.3,11:45,,back,8,,,,,S1.3
+f72v2.5,f72v2,5,outer,0,00:30,air.aim,S1.4,00:30,,butt,8t,,,,,S1.4
+f72v2.6,f72v2,6,outer,0,01:00,oshesy,S1.5,01:00,,hip,9t,,,,,S1.5
+f72v2.7,f72v2,7,outer,0,02:00,okeary,S1.6,01:45,,butt,8t,,,,,S1.6
+f72v2.8,f72v2,8,outer,0,02:30,cheoetey,S1.7,02:00,,waist,8t,,,,no breasts,S1.7
+f72v2.9,f72v2,9,outer,0,03:00,cheoldy,S1.8,03:15,,hip?,?t,,,,shallow breasts,S1.8
+f72v2.10,f72v2,10,outer,0,04:00,sheoeky,S1.9,03:45,,back?,7,,,,,S1.9
+f72v2.11,f72v2,11,outer,0,04:30,oteodar,S1.10,04:30,,waist,9,,,,,S1.10
+f72v2.12,f72v2,12,outer,0,05:30,ofchdysd,S1.11,05:00,,07:30,8,,,,crownlet,S1.11
+f72v2.13,f72v2,13,outer,0,06:00,oteoyd,S1.12,05:30,,belly,7t,,,,,S1.12
+f72v2.14,f72v2,14,outer,0,06:30,yteody,S1.13,06:30,,butt,7,,,,crownlet,S1.13
+f72v2.15,f72v2,15,outer,0,07:00,okeody,S1.14,07:00,,belly,9,,,,,S1.14
+f72v2.16,f72v2,16,outer,0,08:00,okeoldy,S1.15,07:30,,back,7,,,,crownlet,S1.15
+f72v2.17,f72v2,17,outer,0,08:30,ykeeor,S1.16,08:00,,hip,8,,,,,S1.16
+f72v2.18,f72v2,18,outer,0,09:00,opaiinam,S1.17,08:45,,07:00,9?,,,,erased ray?,S1.17
+f72v2.19,f72v2,19,outer,0,09:30,cheoldy,S1.18,09:30,,waist,7,,,,,S1.18
+f72v2.21,f72v2,21,inner,1,10:30,okaiin,S2.1,10:15,,star,8,,,,no breasts,S2.1
+f72v2.22,f72v2,22,inner,1,11:30,ockhol,S2.2,11:30,,ribs,8,,,,,S2.2
+f72v2.23,f72v2,23,inner,1,00:30,oeedy,S2.3,00:30,,07:00,7t,,,,hands clasped behind,S2.3
+f72v2.24,f72v2,24,inner,1,01:00,opalg,S2.4,01:15,,belly,-,,,,no star; no right arm; right foot half-raised,S2.4
+f72v2.25,f72v2,25,inner,1,02:00,okeeom,S2.5,02:00,,elbow,8,,,,"feet visible; shallow breasts,hips",S2.5
+f72v2.26,f72v2,26,inner,1,03:00,olkar,S2.6,03:00,,waist,8,,,,crownlet,S2.6
+f72v2.27,f72v2,27,inner,1,04:00,oeedaly,S2.7,04:00,,belly,7,,,,"smaller, standing in tub",S2.7
+f72v2.28,f72v2,28,inner,1,05:00,cheosy,S2.8,05:00,,07:00,8,,,,,S2.8
+f72v2.29,f72v2,29,inner,1,06:30,ofcheay,S2.9,06:15,,08:00,7,,,,,S2.9
+f72v2.30,f72v2,30,inner,1,07:30,yteedy,S2.10,07:15,,07:00,8,,,,crownlet,S2.10
+f72v2.31,f72v2,31,inner,1,08:30,onaiin,S1.11,08:00,,07:00,8,,,,,S1.11
+f72v2.32,f72v2,32,inner,1,09:30,okeorar,S1.12,09:15,,hip,8,,,,,S1.12
+f72v1.2,f72v1,2,outer,0,08:45,oeeoty,S1.1,09:00,,belly,?,,,,,S1.1
+f72v1.3,f72v1,3,outer,0,09:30,octhy,S1.2,09:45,,hip,?,,,,,S1.2
+f72v1.4,f72v1,4,outer,0,10:00,oteoly,S1.3,10:15,,07:30,8,,,,,S1.3
+f72v1.5,f72v1,5,outer,0,10:30,okeoly,S1.4,10:45,,hip,8?,,,,,S1.4
+f72v1.6,f72v1,6,outer,0,11:00,oeees,S1.5,11:15,,hip,7?,,,,erased ray?,S1.5
+f72v1.7,f72v1,7,outer,0,11:30,ocfhhy,S1.6,00:15,,hip,8,,,,,S1.6
+f72v1.8,f72v1,8,outer,0,01:45,oees,S1.9,01:45,,back,8,,,,,S1.9
+f72v1.9,f72v1,9,outer,0,01:00,okeeoly,S1.7,00:45,,hip,7,,,,with crown; left foot half-raised,S1.7
+f72v1.10,f72v1,10,outer,0,01:30,odal,S1.8,01:15,,07:30,8,,,,left foot raised,S1.8
+f72v1.11,f72v1,11,outer,0,02:00,aiinod,S1.10,02:15,,hip,8,,,,,S1.10
+f72v1.12,f72v1,12,outer,0,02:45,od?dy,S1.11,02:45,,hip,8,,,,,S1.11
+f72v1.13,f72v1,13,outer,0,03:15,oteod,S1.12,03:30,,butt,9,,,,with shower cap,S1.12
+f72v1.14,f72v1,14,outer,0,03:45,yteod,S1.13,04:00,,waist,7?,,,,erased ray?; left foot half-raised,S1.13
+f72v1.15,f72v1,15,outer,0,04:30,ok?ody,S1.14,04:45,,hip,7?,,,,left foot raised,S1.14
+f72v1.16,f72v1,16,outer,0,05:00,okal,S1.15,05:00,,07:00,7?t,,,,,S1.15
+f72v1.17,f72v1,17,outer,0,05:30,ytaly,S1.16,05:45,,hip,9,,,,,S1.16
+f72v1.18,f72v1,18,outer,0,06:00,oeeeos,S1.17,06:30,,butt,8,,,,,S1.17
+f72v1.19,f72v1,19,outer,0,06:30,oteofy,S1.18,07:00,,hip,8,,,,left foot raised,S1.18
+f72v1.20,f72v1,20,outer,0,07:30,cheoepy,S1.19,07:30,,hip,?,,,,left foot half-raised,S1.19
+f72v1.21,f72v1,21,outer,0,08:00,ykeedy,S1.20,08:15,,hip,8?,,,,left foot half-raised,S1.20
+f72v1.23,f72v1,23,inner,1,08:45,oeeoly,S2.1,09:15,,butt,8,,,,,S2.1
+f72v1.24,f72v1,24,inner,1,10:00,okydy,S2.2,10:15,,hip,7,,,,,S2.2
+f72v1.25,f72v1,25,inner,1,11:30,okeey,S2.3,11:45,,ribs,7,,,,,S2.3
+f72v1.26,f72v1,26,inner,1,00:00,oiiny,S2.4,00:45,,belly,7,,,,,S2.4
+f72v1.27,f72v1,27,inner,1,01:00,oeey,S2.5,01:45,,belly,7,,,,,S2.5
+f72v1.28,f72v1,28,inner,1,03:00,okedy,S2.6,03:30,,07:00,7,,,,just after hole,S2.6
+f72v1.29,f72v1,29,inner,1,04:30,ypaim,S2.7,05:00,,butt,7,,,,,S2.7
+f72v1.30,f72v1,30,inner,1,05:30,okalair,S2.8,05:45,,butt,8,,,,,S2.8
+f72v1.31,f72v1,31,inner,1,06:30,oeeody,S2.9,07:30,,butt,6,,,,,S2.9
+f72v1.32,f72v1,32,inner,1,07:30,okeol,S2.10,08:30,,belly,8,,,,,S2.10
+f73r.1,f73r,1,top,0,11:15,otaly,S0.1,11:00,,hip,8,,,,,S0.1
+f73r.2,f73r,2,top,0,11:45,chockhy,S0.2,11:30,,07:00,8,,,,,S0.2
+f73r.3,f73r,3,top,0,00:30,otedy,S0.3,00:00,,hip,8,,,,,S0.3
+f73r.4,f73r,4,top,0,01:00,yteeody,S0.4,00:30,,07:30,8,,,,,S0.4
+f73r.6,f73r,6,outer,1,11:00,otaly,S1.2,10:45,,hip,8,,,,,S1.2
+f73r.7,f73r,7,outer,1,11:30,okeody,S1.3,11:15,,hip,7,,,,"smaller, feet visible",S1.3
+f73r.8,f73r,8,outer,1,00:00,oteedyl,S1.4,00:00,,hip,7t,,,,,S1.4
+f73r.9,f73r,9,outer,1,00:30,ykeedy,S1.5,00:45,,back,7,,,,,S1.5
+f73r.10,f73r,10,outer,1,01:00,okeey,S1.6,01:15,,hip,7t,,,,,S1.6
+f73r.11,f73r,11,outer,1,02:00,okeedy,S1.7,02:15,,butt,8,,,,,S1.7
+f73r.12,f73r,12,outer,1,02:30,ykeeory,S1.8,03:00,,belly,8,,,,,S1.8
+f73r.13,f73r,13,outer,1,03:30,oteeosy,S1.9,03:45,,hip,7,,,,,S1.9
+f73r.14,f73r,14,outer,1,04:30,shekal,S1.10,04:30,,08:30,7,,,,,S1.10
+f73r.15,f73r,15,outer,1,05:30,oteedyy,S1.11,05:30,,08:30,7,,,,,S1.11
+f73r.16,f73r,16,outer,1,06:30,okedal,S1.12,06:15,,07:00,7,,,,,S1.12
+f73r.17,f73r,17,outer,1,07:00,chdy,S1.13,07:15,,back,7,,,,,S1.13
+f73r.18,f73r,18,outer,1,08:00,dalshey,S1.14,07:45,,07:00,7,,,,moon?,S1.14
+f73r.19,f73r,19,outer,1,08:45,opaiin,S1.15,08:45,,08:30,8,,,,,S1.15
+f73r.20,f73r,20,outer,1,09:30,okeos,S1.16,09:30,,back,8,,,,,S1.16
+f73r.21,f73r,21,outer,1,10:00,otey,S1.1,10:15,,back,7,,,,,S1.1
+f73r.23,f73r,23,inner,2,11:30,okary,S2.2,11:30,,07:00,7,,,,,S2.2
+f73r.24,f73r,24,inner,2,01:00,okeeody,S2.3,00:30,,hip,8t,,,,,S2.3
+f73r.25,f73r,25,inner,2,02:00,oyteedy,S2.4,01:30,,belly,7,,,,,S2.4
+f73r.26,f73r,26,inner,2,03:00,oky,S2.5,03:30,,hip,7,,,,,S2.5
+f73r.27,f73r,27,inner,2,04:30,chefy,S2.6,05:00,,belly,6,,,,tiny star,S2.6
+f73r.28,f73r,28,inner,2,06:00,otal,S2.7,06:30,,back,8,,,,,S2.7
+f73r.29,f73r,29,inner,2,07:00,chek,S2.8,07:30,,butt,7t,,,,,S2.8
+f73r.30,f73r,30,inner,2,08:30,ar,S2.9,08:30,,belly,7,,,,,S2.9
+f73r.31,f73r,31,inner,2,09:30,kar,S2.10,09:30,,07:30,7,,,,,S2.10
+f73r.32,f73r,32,inner,2,10:30,okeeos,S2.1,10:00,,hip,7,,,,,S2.1
+f73v.1,f73v,1,top,0,11:00,okol,S0.1,11:00,,butt,7t,,,,short tail,S0.1
+f73v.2,f73v,2,top,0,11:45,oteody,S0.2,11:30,,hip,7,,,,,S0.2
+f73v.3,f73v,3,top,0,00:30,oteedy,S0.3,00:00,,hip?,8?t,,,,short tail,S0.3
+f73v.4,f73v,4,top,0,01:00,eeeody,S0.4,00:30,,hip,6?t,,,,long tail,S0.4
+f73v.6,f73v,6,outer,1,10:00,okeody,S1.1,10:15,,08:30,8,,,,,S1.1
+f73v.7,f73v,7,outer,1,10:30,sheol,S1.2,10:45,,butt,8,,,,,S1.2
+f73v.8,f73v,8,outer,1,11:30,odees,S1.3,11:30,,butt,8,,,,crownlet,S1.3
+f73v.9,f73v,9,outer,1,00:00,eery,S1.4,00:15,,butt?,9,,,,,S1.4
+f73v.10,f73v,10,outer,1,01:00,okeor,S1.5,00:45,,thigh,9,,,,,S1.5
+f73v.11,f73v,11,outer,1,01:30,ofals,S1.6,01:15,,hip,7,,,,no breasts?,S1.6
+f73v.12,f73v,12,outer,1,02:00,ykeody,S1.7,01:45,,07:30,8,,,,,S1.7
+f73v.13,f73v,13,outer,1,03:00,oteody,S1.8,02:30,,hip,7,,,,crownlet,S1.8
+f73v.14,f73v,14,outer,1,03:30,ypaiin,S1.9,03:15,,butt,7,,,,,S1.9
+f73v.15,f73v,15,outer,1,04:00,yfaiin.y,S1.10,04:15,,butt?,8,,,,,S1.10
+f73v.16,f73v,16,outer,1,05:00,ofcheesy,S1.11,05:00,,waist,9,,,,,S1.11
+f73v.17,f73v,17,outer,1,06:00,oraiiny,S1.12,06:15,,hip,8,,,,,S1.12
+f73v.18,f73v,18,outer,1,07:00,ykeeody,S1.13,07:15,,hip,?,,,,star blotted out,S1.13
+f73v.19,f73v,19,outer,1,07:30,okeos,S1.14,07:45,,back,-,,,,no star; spot & moon,S1.14
+f73v.20,f73v,20,outer,1,08:30,ykeear,S1.15,08:30,,hip,7,,,,,S1.15
+f73v.21,f73v,21,outer,1,09:00,qokeoly,S1.16,09:30,,hip,7,,,,,S1.16
+f73v.23,f73v,23,inner,2,09:30,otedy,S2.10,09:30,,butt,7,,,,,S2.10
+f73v.24,f73v,24,inner,2,11:00,eeed,S2.1,11:30,,hip,9,,,,,S2.1
+f73v.25,f73v,25,inner,2,01:00,oky,S2.2,00:30,,hip,9,,,,,S2.2
+f73v.26,f73v,26,inner,2,02:00,oia?,S2.3,01:30,,hip,7,,,,,S2.3
+f73v.27,f73v,27,inner,2,02:30,okal,S2.4,02:45,,07:00,7,,,,,S2.4
+f73v.28,f73v,28,inner,2,03:30,ykey,S2.5,03:45,,waist,7,,,,,S2.5
+f73v.29,f73v,29,inner,2,05:00,ykeee,S2.6,05:00,,hip,7,,,,,S2.6
+f73v.30,f73v,30,inner,2,06:00,okeod,S2.7,06:00,,hip,8,,,,,S2.7
+f73v.31,f73v,31,inner,2,07:30,ykey,S2.8,07:15,,hip,8,,,,face blotted out,S2.8
+f73v.32,f73v,32,inner,2,08:30,ypal,S2.9,08:00,,hip,7?,,,,"star held down, donut",S2.9

@@ -1,0 +1,66 @@
+{
+ "pharma": {
+  "n_A": 40,
+  "n_B": 146,
+  "seiten": 12,
+  "auc": 0.642,
+  "p": 0.02879,
+  "null_q95": 0.628,
+  "null_q995": 0.682,
+  "positionskontrolle": {
+   "n_reihenanfang": 4,
+   "n_rest": 44,
+   "auc": 0.506,
+   "p": 0.4959,
+   "erste": [
+    "chosaroshol",
+    "okeeos",
+    "tolchd",
+    "sairaly"
+   ]
+  },
+  "nachweisquote_70": 0.97,
+  "urteil": "nein"
+ },
+ "bio": {
+  "n_A": 53,
+  "n_B": 36,
+  "seiten": 7,
+  "auc": 0.512,
+  "p": 0.37473,
+  "null_q95": 0.618,
+  "null_q995": 0.678,
+  "nachweisquote_70": 0.255,
+  "urteil": "nicht entscheidbar"
+ },
+ "positivkontrolle": {
+  "pharma": {
+   "0.6": {
+    "nachweis": 0.34,
+    "auc_mittel": 0.672
+   },
+   "0.7": {
+    "nachweis": 0.97,
+    "auc_mittel": 0.737
+   },
+   "0.8": {
+    "nachweis": 1.0,
+    "auc_mittel": 0.819
+   }
+  },
+  "bio": {
+   "0.6": {
+    "nachweis": 0.0,
+    "auc_mittel": 0.55
+   },
+   "0.7": {
+    "nachweis": 0.255,
+    "auc_mittel": 0.632
+   },
+   "0.8": {
+    "nachweis": 0.93,
+    "auc_mittel": 0.767
+   }
+  }
+ }
+}

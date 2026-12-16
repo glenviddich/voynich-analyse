@@ -1,0 +1,93 @@
+# Voynich Manuscript – statistical studies
+
+Quantitative, mostly pre-registered studies of the text of the Voynich Manuscript (Beinecke MS 408):
+word formation, copying, line structure, labels versus images, and replications of recent published
+work. Author: Denis Reiss, with Claude (Anthropic) as analysis tool. Started October 2026.
+
+> **Nothing has been deciphered.** This repository does not propose a reading. It reports which
+> generating mechanisms and cipher families are compatible with measured statistics and which are
+> not, with methods, controls and code. **None of it is peer-reviewed;** every finding carries a
+> status (see [`docs/PUBLICATION-STATUS.md`](docs/PUBLICATION-STATUS.md)).
+
+## Key results
+
+- **Line starts follow their own rules.** The first glyph of a line avoids the first glyph of the
+  line above (O/E 0.52); about one line start in five is an extra glyph (y, o, d, t, s – never q)
+  plus an ordinary word; the first-glyph sequence down a page rotates in a direction
+  d/o → q → y/ch/sh → d/o, confirmed on untouched line pairs (p < 0.0001). Partly anticipated by
+  Timm 2014, Anton 2021 and Stafford 2024. → [study 04](studies/04-line-initial-glyphs/)
+- **Labels are a separate word class without detectable reference to the drawn object.** Pharma
+  labels do not distinguish jars from plant parts, do not recur in their paragraph and carry no trace
+  of the plant-part type (detection power > 90 %). The o-prefix is label-specific. →
+  [studies 06–08](studies/06-labels-versus-images/)
+- **Ou's "Statistical Turing Test" (2026) replicates exactly but rests on construction errors**: its
+  Zipf anomaly is an estimation artefact and the Currier metric is inert; corrected, an existing
+  model passes all 8 metrics. → [study 11](studies/11-ou-statistical-turing-test/)
+- **Copying is not what makes Voynich special.** Chunaev's "edited copies" measure how densely the
+  vocabulary is packed with one-glyph variants, not local copying; Voynich repeats locally *less*
+  than 13 languages; the line-edge effect comes from rare word forms. Simple and homophonic word codes
+  are ruled out by these metrics. → [study 12](studies/12-chunaev-copy-metrics/)
+- **No readable channel and no tested cipher family fits.** ~150 feature channels, historical
+  ciphers alone and combined, vowel-less writing, per-scribe keys and a two-key nomenclator are
+  excluded; no copy or sub-vocabulary generator reproduces the word-building rigidity (h2/h1 0.556).
+  → [studies 02–03](studies/02-zodiac-ciphers-and-word-formation/)
+
+The full list with numbers and status is in [`docs/FINDINGS.md`](docs/FINDINGS.md).
+
+## Repository layout
+
+```
+studies/NN-topic/       one folder per study
+  README.md             question, method, results, interpretation, how to reproduce (English)
+  scripts/              analysis code (Python 3; inline comments in German)
+  data/                 own codings and result files
+  original-de/          original German plans and reports (authoritative record of each run)
+docs/                   METHODS, FINDINGS, LITERATURE, DATA, PUBLICATION-STATUS
+legacy/2026-10-initial-survey/   the original repository state (October 2026), unchanged
+tools/                  fetch_data.sh (third-party data), env.sh (paths)
+.env.example            path configuration
+```
+
+| Study | Topic | Type |
+|---|---|---|
+| [02](studies/02-zodiac-ciphers-and-word-formation/) | Zodiac labels, historical ciphers, abjads, slot grammar, copy generators, rigidity | exploratory series |
+| [03](studies/03-channel-search-and-generators/) | Search for hidden channels; generator models D–G as null models | pre-registered series |
+| [04](studies/04-line-initial-glyphs/) | Line-initial glyphs: avoidance, extra glyph, directed cycle | pre-registered |
+| [05](studies/05-vertical-copying-and-page-seams/) | Vertical copying, page seams, writing order | pre-registered |
+| [06](studies/06-labels-versus-images/) | Labels versus images (pharma, zodiac, bio, rosettes) | pre-registered |
+| [07](studies/07-label-o-prefix/) | The o-prefix of labels | pre-registered |
+| [08](studies/08-zodiac-figure-coding/) | Zodiac nymph features versus labels | pre-registered, **provisional** |
+| [09](studies/09-herbal-plant-identification/) | Herbal plant identifications; drawing = recipe? | review + pre-registered test |
+| [10](studies/10-chol-doubling-and-root-feature/) | "chol chol" doubling; chol ↔ root | pre-registered |
+| [11](studies/11-ou-statistical-turing-test/) | Replication and critique of Ou (2026) | replication |
+| [12](studies/12-chunaev-copy-metrics/) | Generators versus Chunaev's copy metrics; model H | re-implementation |
+
+Study numbering starts at 02; the October 2026 survey (in `legacy/`) counts as 01.
+
+## Reproducing
+
+```sh
+pip install -r requirements.txt
+sh tools/fetch_data.sh                 # transliterations + Bible corpus into data/external/ (not redistributed)
+cp .env.example .env                   # adjust paths if needed
+. tools/env.sh                         # exports absolute paths
+cd studies/02-zodiac-ciphers-and-word-formation/scripts && python3 s1.py && python3 s2.py   # word-building pickles used by later studies
+```
+
+Then follow the *Reproduce* section of each study. Spot checks on 16 December 2026 reproduced the
+reported numbers exactly (study 04 first-glyph O/E 0.518; study 03 model D distances 7.7/8.0/7.5).
+Some inputs must be obtained manually; see [`docs/DATA.md`](docs/DATA.md). Methods common to all
+studies are described in [`docs/METHODS.md`](docs/METHODS.md).
+
+## Important caveats
+
+- **Image codings are by AI models** (independent Claude instances; Kimi and Gemini in October).
+  Agreement between instances of one model can overstate reliability. No human coding is complete.
+- Results depend on the ZL 3b transliteration; cross-checks with IT2a/RF1b are reported where run.
+- Pre-registered plans were run once; every deviation is listed in the study reports.
+
+## License and data
+
+Code and own data: MIT (see [`LICENSE`](LICENSE)). Third-party transliterations, corpora, images,
+tables and papers are **not** included and not covered by this license; see
+[`docs/DATA.md`](docs/DATA.md). How to cite: [`CITATION.cff`](CITATION.cff).

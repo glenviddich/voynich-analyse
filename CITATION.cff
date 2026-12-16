@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below and state the status of the finding you use (see docs/PUBLICATION-STATUS.md). Nothing here is peer-reviewed."
+title: "Voynich Manuscript – statistical studies"
+type: software
+authors:
+  - family-names: Reiss
+    given-names: Denis
+repository-code: "https://github.com/glenviddich/voynich-analyse"
+license: MIT
+date-released: "2026-12-16"
+keywords:
+  - Voynich manuscript
+  - quantitative linguistics
+  - cryptanalysis
+  - pre-registration
+  - replication

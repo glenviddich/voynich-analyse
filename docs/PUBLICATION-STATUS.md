@@ -1,0 +1,32 @@
+# Publication status
+
+All results in this repository are **working results**. None has been peer-reviewed. The project
+owner decided (15 December 2026) to make every finding public, each with a clear status, rather than
+hold anything back. Draft manuscripts are not part of the repository.
+
+## Status vocabulary
+
+| Label | Meaning |
+|---|---|
+| **established** | pre-registered or replicated, controls passed; still not peer-reviewed |
+| **provisional** | waiting for a specific check (usually a human image coder) |
+| **preliminary** | recent, not yet fully cross-checked against the literature |
+| **exploratory** | not pre-registered; hypothesis-generating only |
+| **internal, not for publication** | relative to a model with a post-hoc relaxed null or controls below 90 %; do not cite as evidence |
+
+## Novelty check (29 November 2026, updated 16 December 2026)
+
+| Candidate | Already published? | What is new here | Plan |
+|---|---|---|---|
+| Replication and critique of Ou (2026) — [study 11](../studies/11-ou-statistical-turing-test/) | No replication or reply found (Research Square, voynich.ninja, web search; members-only forum posts cannot be excluded) | exact replication of all 18 models; Zipf artefact; inert M8; glued words at `<->`; L7 ≠ GPT-2; L2 ≠ Cardan grille; corrected L8b 8/8 | **strongest candidate**: short comment/preprint, author to be contacted first |
+| Line-start mechanisms — [study 04](../studies/04-line-initial-glyphs/) | **Partly.** Avoidance and o→q direction: tavie/Stafford 2024 and Malta 2026 talk; sorted first-glyph order: Anton 2021 (voynich.ninja tid 3515); extra glyph: Timm 2014 | ~20 % extra-glyph share with null and controls; avoidance not carried by the extra glyph; direction beyond drift; closed cycle confirmed on untouched pairs | forum contribution citing prior work; wait for Malta 2026 proceedings |
+| Labels as o-word class without image reference — [studies 06](../studies/06-labels-versus-images/), [07](../studies/07-label-o-prefix/) | **Largely.** Schwartz 2026 (label register, 59 % o-initial, no naming function); Zhang & Sheng 2026 | direct jar-vs-plant-part test with power analysis; o-prefix label-specific (P3) | at most a supplement citing Schwartz |
+| Chunaev copy metrics — [study 12](../studies/12-chunaev-copy-metrics/) | Chunaev hints at the edit-mass issue qualitatively, does not quantify it; line-edge shuffle test not in the paper | shuffle control for edit mass and line edge | possible short note after full review |
+| Currier-B residual excess — [study 03](../studies/03-channel-search-and-generators/) | indirectly (Zhang & Sheng 2026: stronger neighbour coupling in B) | only model-relative | **not for publication**; at most one sentence as consistent with Zhang & Sheng |
+| chol ↔ alien root — [study 10](../studies/10-chol-doubling-and-root-feature/) | not found | final pre-registered test passed | **provisional** until a human coder replicates the image coding |
+
+## Citation
+
+If you use anything from this repository, cite the repository (see `CITATION.cff`) and the status
+given here, and cite the prior work listed in [`LITERATURE.md`](LITERATURE.md) for the elements that
+are not new.

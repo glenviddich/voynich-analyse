@@ -100,7 +100,15 @@ spread of the classifier's P(B); distance = study-03 9-metric distance on the ra
   two block stocks (two writing habits). Next useful step: combine H5's affix table with
   Currier-specific inventories and blueprint lengths.
 
-**d) LSTM with the full 15 epochs**: running (CPU ≈ 18–27 min per epoch); result will be added.
+**d) LSTM with the full 15 epochs** (`run_lstm15.py`, `c6_lstm15.py`, `data/c6_lstm15.json`; Ou's code
+settings, resumed from per-epoch checkpoints). Result unchanged in substance: **1/8, D 2.26** (4 epochs:
+1/8, D 2.42; Ou: 1/8, D 2.56). Only M8 passes, and only because M8 is inert; with the correct M8 baseline
+0/8. Slope −1.09 (Ou −1.11), H1char 1.96 (Ou 1.91), STTR 0.470 (Ou 0.448). Training loss falls to
+0.31 nats/glyph (= 0.44 bit), far below Voynich's own conditional character entropy (2.16 bit): the network
+memorises the 36k-token text. Its output reproduces the Currier classifier spread (SD P(B) 0.275 vs
+0.272) because it replays memorised passages. Under the KS readings M2/M3 fail in every variant.
+Ou's statement that the LSTM "fails" therefore holds, but for the trivial reason of over-fitting a tiny
+corpus, not because sequence models cannot capture Voynich.
 
 ## Reproduce
 
@@ -114,6 +122,7 @@ python3 c2_ks_ou_modelle.py it_ou && python3 c2_ks_ou_modelle.py zl_sauber
 for g in D G; do for m in - P PL; do python3 c3_kalibrierung.py $g $m full; done; python3 c3_kalibrierung.py $g PL cur; done
 python3 c5_gemeinsam.py G && python3 c5_gemeinsam.py D
 python3 c4_beide_pruefstaende.py
+OU_TMP=/tmp/voynich-ou python3 run_lstm15.py && OU_TMP=/tmp/voynich-ou python3 c6_lstm15.py   # ~3 h CPU, resumable (OU_CKPT)
 ```
 
 Needs IT2a (`OU_IT`), ZL (`OU_ZL`), Bible XML (`OU_BIB`); L5 needs `hmmlearn`; the follow-up also needs `runs.pkl`/`slots.pkl` from study 02 and the study-03 and study-12 scripts; neural models (`gen_ou_neural.py`)

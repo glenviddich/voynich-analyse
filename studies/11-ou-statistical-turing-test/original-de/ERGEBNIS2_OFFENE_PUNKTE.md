@@ -8,7 +8,7 @@ Fortsetzung von `ERGEBNIS.md`, Abschnitt 4. Skripte `scripts/` (ks_varianten.py,
 3. **Currier-eigene Bausteine** (A-Seiten aus A-Inventar, B-Seiten aus B-Inventar) erzeugen erstmals ein Currier-Signal in unseren Modellen: Streuung P(B) 0,07–0,09 → 0,15 (nur Bausteine) bzw. 0,23–0,24 (Bausteine + Bauplan), Voynich 0,27.
 4. **Beide Prüfstände zusammen:** Bestes Modell G_PL_cur: korrigierter Ou-Prüfstand 5/8 (M1, M2, M3, M7, M8; Ou-Code-Regeln 3/8, D 1,65), unser 9er-Abstand 5,1 (Studie-03-Messung; D 9,2, G 12,2; H5a 6,0 und H5b 6,6 im selben Lauf). D_PL_cur_gem (auf beide Prüfstände gemeinsam kalibriert) ebenfalls 5/8 korrigiert, Ou-D 1,55, Abstand 5,1, Längen-KS 0,014. **Kein Modell besteht alle 8, kein einzelner Lauf.** Es fehlen M4 (STTR zu niedrig), M5 (Längen) und M6 (nPMI) bzw. M2/M3.
 5. **M5 ist bei dieser Textlänge praktisch ein Gleichheitstest:** Kritisches KS-D bei 2 × 34.560 Tokens ≈ 0,0103. D_PL_cur_gem liegt mit 0,014 nah dran und fällt trotzdem durch (p 0,02); nur L8b (zieht echte Voynich-Wörter, KS-D 0,004) besteht.
-6. **LSTM mit 15 Epochen**: läuft (CPU ≈ 18–27 Min./Epoche); Ergebnis wird nachgetragen.
+6. **LSTM mit 15 Epochen** (Nachtrag, `run_lstm15.py`, `c6_lstm15.py`): 1/8, D 2,26 (4 Epochen 2,42; Ou 2,56). Besteht nur das wirkungslose M8, mit korrekter Basis 0/8. Trainingsverlust 0,31 nats/Zeichen (0,44 bit) weit unter Voynichs H1char 2,16 bit → Auswendiglernen; dadurch trifft es zufällig die Currier-Streuung (0,275 vs 0,272), weil es gelernte Passagen wiedergibt. Ous „LSTM scheitert“ stimmt, aber wegen Überanpassung an 36k Tokens, nicht weil Folgemodelle grundsätzlich scheitern.
 
 ## 1. KS-Lesarten für M2/M3 (`ks_varianten.py`, `c2_ks_ou_modelle.py`)
 Paper 3.2: „KS test on 30 per-run values vs. the Voynich value, p > 0.05“. Code: |Mittel − Voynich| < 0,10.
@@ -75,5 +75,4 @@ Hinweis: H5b besteht hier 3/8 nach Ou-Code (Studie 12: 4/8 mit 10 Läufen); M3 4
 - Nächster sinnvoller Schritt: H5-Affixtabelle mit Currier-eigenem Inventar und Bauplan-Längen kombinieren (H5 trifft M2/Starrheit, G_PL_cur trifft Currier/M3).
 
 ## Offen
-- LSTM 15 Epochen (läuft, wird nachgetragen).
 - Parameterwahl aus 1-Saat-Suchen; Endwerte immer mit 30 frischen Läufen gemessen.

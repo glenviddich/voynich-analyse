@@ -22,7 +22,8 @@ work. Author: Denis Reiss, with Claude (Anthropic) as analysis tool. Started Oct
   [studies 06–08](studies/06-labels-versus-images/)
 - **Ou's "Statistical Turing Test" (2026) replicates exactly but rests on construction errors**: its
   Zipf anomaly is an estimation artefact and the Currier metric is inert; corrected, an existing
-  model passes all 8 metrics. → [study 11](studies/11-ou-statistical-turing-test/)
+  model passes all 8 metrics. Our own generators reach 5/8 once new words follow the length blueprint
+  of real words and Currier A/B pages use separate building-block stocks. → [study 11](studies/11-ou-statistical-turing-test/)
 - **Copying is not what makes Voynich special.** Chunaev's "edited copies" measure how densely the
   vocabulary is packed with one-glyph variants, not local copying; Voynich repeats locally *less*
   than 13 languages; the line-edge effect comes from rare word forms. Simple and homophonic word codes

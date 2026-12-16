@@ -1,0 +1,704 @@
+{
+"a": {
+"A": {
+"uni": "ol",
+"pre": "sh",
+"suf": "aiin"
+},
+"B": {
+"uni": "qokchdy",
+"pre": "dol",
+"suf": "l"
+},
+"C": {
+"uni": "chey",
+"pre": "lch",
+"suf": "eeey"
+},
+"D": {
+"uni": "cheey",
+"pre": "o",
+"suf": "eeody"
+},
+"E": {
+"uni": "chedy",
+"pre": "ch",
+"suf": "edy"
+},
+"F": {
+"uni": "qokchey",
+"pre": "shckh",
+"suf": "eam"
+},
+"G": {
+"uni": "qokchy",
+"pre": "cph",
+"suf": "g"
+},
+"H": {
+"uni": "qokchedy",
+"pre": "qotch",
+"suf": "eedal"
+},
+"I": {
+"uni": "shedy",
+"pre": "k",
+"suf": "dy"
+},
+"L": {
+"uni": "qokal",
+"pre": "cth",
+"suf": "es"
+},
+"M": {
+"uni": "qokar",
+"pre": "l",
+"suf": "ody"
+},
+"N": {
+"uni": "daiin",
+"pre": "opch",
+"suf": "al"
+},
+"O": {
+"uni": "aiin",
+"pre": "r",
+"suf": "or"
+},
+"P": {
+"uni": "qoky",
+"pre": "dch",
+"suf": "edar"
+},
+"Q": {
+"uni": "qokol",
+"pre": "dl",
+"suf": "iin"
+},
+"R": {
+"uni": "qokeedy",
+"pre": "t",
+"suf": "eedy"
+},
+"S": {
+"uni": "qokeey",
+"pre": "lk",
+"suf": "ar"
+},
+"T": {
+"uni": "qokaiin",
+"pre": "qok",
+"suf": "y"
+},
+"U": {
+"uni": "qokain",
+"pre": "ot",
+"suf": "eey"
+},
+"V": {
+"uni": "qokey",
+"pre": "qockh",
+"suf": "edor"
+},
+"X": {
+"uni": "qokor",
+"pre": "lpch",
+"suf": "edo"
+},
+"Y": {
+"uni": "qokdy",
+"pre": "ry",
+"suf": "oin"
+},
+"Z": {
+"uni": "qokeeedy",
+"pre": "ols",
+"suf": "eeaiin"
+}
+},
+"b1": {
+"A": {
+"uni": "or",
+"pre": "yt",
+"suf": "eol"
+},
+"B": {
+"uni": "okchdy",
+"pre": "qolch",
+"suf": "ory"
+},
+"C": {
+"uni": "okedy",
+"pre": "tsh",
+"suf": "r"
+},
+"D": {
+"uni": "cheedy",
+"pre": "dal",
+"suf": "eeos"
+},
+"E": {
+"uni": "ar",
+"pre": "ok",
+"suf": "ey"
+},
+"F": {
+"uni": "okchey",
+"pre": "rsh",
+"suf": "iiin"
+},
+"G": {
+"uni": "okchy",
+"pre": "solch",
+"suf": "eols"
+},
+"H": {
+"uni": "okchedy",
+"pre": "oiin",
+"suf": "er"
+},
+"I": {
+"uni": "qokedy",
+"pre": "yk",
+"suf": "eody"
+},
+"L": {
+"uni": "okal",
+"pre": "ypch",
+"suf": "eedaiin"
+},
+"M": {
+"uni": "okar",
+"pre": "s",
+"suf": "edain"
+},
+"N": {
+"uni": "dal",
+"pre": "kch",
+"suf": "d"
+},
+"O": {
+"uni": "al",
+"pre": "lkch",
+"suf": "eos"
+},
+"P": {
+"uni": "oky",
+"pre": "qoksh",
+"suf": "as"
+},
+"Q": {
+"uni": "okol",
+"pre": "of",
+"suf": "als"
+},
+"R": {
+"uni": "okeedy",
+"pre": "tch",
+"suf": "daiin"
+},
+"S": {
+"uni": "okeey",
+"pre": "or",
+"suf": "eeo"
+},
+"T": {
+"uni": "okaiin",
+"pre": "pch",
+"suf": "am"
+},
+"U": {
+"uni": "okain",
+"pre": "olk",
+"suf": "eo"
+},
+"V": {
+"uni": "okey",
+"pre": "daly",
+"suf": "sy"
+},
+"X": {
+"uni": "okor",
+"pre": "f",
+"suf": "eeeos"
+},
+"Y": {
+"uni": "okdy",
+"pre": "sok",
+"suf": "eory"
+},
+"Z": {
+"uni": "okeeedy",
+"pre": "lfch",
+"suf": "eds"
+}
+},
+"b2": {
+"A": {
+"uni": "qol",
+"pre": "olch",
+"suf": "air"
+},
+"B": {
+"uni": "otchdy",
+"pre": "dor",
+"suf": "oy"
+},
+"C": {
+"uni": "lkaiin",
+"pre": "y",
+"suf": "aiiin"
+},
+"D": {
+"uni": "lkain",
+"pre": "otsh",
+"suf": "dol"
+},
+"E": {
+"uni": "dar",
+"pre": "ol",
+"suf": "ol"
+},
+"F": {
+"uni": "otchey",
+"pre": "ly",
+"suf": "daiiin"
+},
+"G": {
+"uni": "otchy",
+"pre": "ssh",
+"suf": "saiin"
+},
+"H": {
+"uni": "otchedy",
+"pre": "aly",
+"suf": "eaiin"
+},
+"I": {
+"uni": "shey",
+"pre": "qot",
+"suf": "eor"
+},
+"L": {
+"uni": "otal",
+"pre": "sch",
+"suf": "edol"
+},
+"M": {
+"uni": "otar",
+"pre": "shcth",
+"suf": "dain"
+},
+"N": {
+"uni": "dain",
+"pre": "okch",
+"suf": "oiin"
+},
+"O": {
+"uni": "ain",
+"pre": "lt",
+"suf": "eeedy"
+},
+"P": {
+"uni": "oty",
+"pre": "qolk",
+"suf": "eeod"
+},
+"Q": {
+"uni": "otol",
+"pre": "dary",
+"suf": "edaiiin"
+},
+"R": {
+"uni": "oteedy",
+"pre": "qopch",
+"suf": "s"
+},
+"S": {
+"uni": "oteey",
+"pre": "sol",
+"suf": "edal"
+},
+"T": {
+"uni": "otaiin",
+"pre": "od",
+"suf": "edaiin"
+},
+"U": {
+"uni": "otain",
+"pre": "p",
+"suf": "eeol"
+},
+"V": {
+"uni": "otey",
+"pre": "sar",
+"suf": "sdy"
+},
+"X": {
+"uni": "otor",
+"pre": "do",
+"suf": "ery"
+},
+"Y": {
+"uni": "otdy",
+"pre": "olpch",
+"suf": "osy"
+},
+"Z": {
+"uni": "oteeedy",
+"pre": "om",
+"suf": "eda"
+}
+},
+"b3": {
+"A": {
+"uni": "chdy",
+"pre": "ls",
+"suf": "ed"
+},
+"B": {
+"uni": "sheckhy",
+"pre": "octh",
+"suf": "eoy"
+},
+"C": {
+"uni": "shckhy",
+"pre": "och",
+"suf": "aiir"
+},
+"D": {
+"uni": "chor",
+"pre": "dar",
+"suf": "oly"
+},
+"E": {
+"uni": "dar",
+"pre": "qo",
+"suf": "ain"
+},
+"F": {
+"uni": "shal",
+"pre": "osh",
+"suf": "do"
+},
+"G": {
+"uni": "shar",
+"pre": "orch",
+"suf": "eeam"
+},
+"H": {
+"uni": "shy",
+"pre": "qoch",
+"suf": "eeoy"
+},
+"I": {
+"uni": "otedy",
+"pre": "ych",
+"suf": "o"
+},
+"L": {
+"uni": "saiin",
+"pre": "ykch",
+"suf": "edair"
+},
+"M": {
+"uni": "sain",
+"pre": "aiiin",
+"suf": "eedar"
+},
+"N": {
+"uni": "dy",
+"pre": "oly",
+"suf": "eod"
+},
+"O": {
+"uni": "y",
+"pre": "ody",
+"suf": "edam"
+},
+"P": {
+"uni": "sheody",
+"pre": "ofch",
+"suf": "e"
+},
+"Q": {
+"uni": "shody",
+"pre": "es",
+"suf": "ols"
+},
+"R": {
+"uni": "sheol",
+"pre": "ysh",
+"suf": "eeor"
+},
+"S": {
+"uni": "shol",
+"pre": "chcth",
+"suf": "eed"
+},
+"T": {
+"uni": "sheey",
+"pre": "ar",
+"suf": "ees"
+},
+"U": {
+"uni": "sheedy",
+"pre": "op",
+"suf": "eal"
+},
+"V": {
+"uni": "shor",
+"pre": "dyk",
+"suf": "sd"
+},
+"X": {
+"uni": "shaiin",
+"pre": "qolsh",
+"suf": "ch"
+},
+"Y": {
+"uni": "shain",
+"pre": "opsh",
+"suf": "yl"
+},
+"Z": {
+"uni": "sheeey",
+"pre": "daiir",
+"suf": "ady"
+}
+},
+"g1": {
+"A": {
+"uni": "chol",
+"pre": "chckh",
+"suf": "dal"
+},
+"B": {
+"uni": "qotchdy",
+"pre": "psh",
+"suf": "eeed"
+},
+"C": {
+"uni": "sar",
+"pre": "qofch",
+"suf": "ail"
+},
+"D": {
+"uni": "chckhey",
+"pre": "qol",
+"suf": "eeeody"
+},
+"E": {
+"uni": "chckhy",
+"pre": "dsh",
+"suf": "ear"
+},
+"F": {
+"uni": "qotchey",
+"pre": "qotsh",
+"suf": "eel"
+},
+"G": {
+"uni": "qotchy",
+"pre": "sy",
+"suf": "ok"
+},
+"H": {
+"uni": "qotchedy",
+"pre": "ory",
+"suf": "eedam"
+},
+"I": {
+"uni": "raiin",
+"pre": "sal",
+"suf": "od"
+},
+"L": {
+"uni": "qotal",
+"pre": "qokch",
+"suf": "daly"
+},
+"M": {
+"uni": "qotar",
+"pre": "q",
+"suf": "dor"
+},
+"N": {
+"uni": "dair",
+"pre": "aiir",
+"suf": "eees"
+},
+"O": {
+"uni": "air",
+"pre": "solk",
+"suf": "dair"
+},
+"P": {
+"uni": "qoty",
+"pre": "qor",
+"suf": "eoly"
+},
+"Q": {
+"uni": "qotol",
+"pre": "air",
+"suf": "ealy"
+},
+"R": {
+"uni": "qoteedy",
+"pre": "qop",
+"suf": "dam"
+},
+"S": {
+"uni": "qoteey",
+"pre": "ytch",
+"suf": "an"
+},
+"T": {
+"uni": "qotaiin",
+"pre": "rch",
+"suf": "ary"
+},
+"U": {
+"uni": "qotain",
+"pre": "ckh",
+"suf": "ee"
+},
+"V": {
+"uni": "qotey",
+"pre": "da",
+"suf": "aiis"
+},
+"X": {
+"uni": "qotor",
+"pre": "dk",
+"suf": "dl"
+},
+"Y": {
+"uni": "qotdy",
+"pre": "sk",
+"suf": "ry"
+},
+"Z": {
+"uni": "qoteeedy",
+"pre": "so",
+"suf": "in"
+}
+},
+"g2": {
+"A": {
+"uni": "cheol",
+"pre": "al",
+"suf": "aly"
+},
+"B": {
+"uni": "olkchdy",
+"pre": "ary",
+"suf": "eom"
+},
+"C": {
+"uni": "lchey",
+"pre": "olt",
+"suf": "esy"
+},
+"D": {
+"uni": "olkedy",
+"pre": "sair",
+"suf": "a"
+},
+"E": {
+"uni": "lchedy",
+"pre": "lsh",
+"suf": "dar"
+},
+"F": {
+"uni": "olkchey",
+"pre": "dair",
+"suf": "sairy"
+},
+"G": {
+"uni": "olkchy",
+"pre": "dyt",
+"suf": "iir"
+},
+"H": {
+"uni": "olkchedy",
+"pre": "qocth",
+"suf": "eer"
+},
+"I": {
+"uni": "qotedy",
+"pre": "olsh",
+"suf": "m"
+},
+"L": {
+"uni": "olkal",
+"pre": "ockh",
+"suf": "eesy"
+},
+"M": {
+"uni": "olkar",
+"pre": "d",
+"suf": "eeal"
+},
+"N": {
+"uni": "dam",
+"pre": "os",
+"suf": "eain"
+},
+"O": {
+"uni": "am",
+"pre": "oksh",
+"suf": "aim"
+},
+"P": {
+"uni": "olky",
+"pre": "chcph",
+"suf": "ais"
+},
+"Q": {
+"uni": "olkol",
+"pre": "oiiin",
+"suf": "oiiin"
+},
+"R": {
+"uni": "olkeedy",
+"pre": "otch",
+"suf": "eear"
+},
+"S": {
+"uni": "olkeey",
+"pre": "ksh",
+"suf": "os"
+},
+"T": {
+"uni": "olkaiin",
+"pre": "sor",
+"suf": "om"
+},
+"U": {
+"uni": "olkain",
+"pre": "fch",
+"suf": "eedain"
+},
+"V": {
+"uni": "olkey",
+"pre": "soiin",
+"suf": "eeeo"
+},
+"X": {
+"uni": "olkor",
+"pre": "x",
+"suf": "eedo"
+},
+"Y": {
+"uni": "olkdy",
+"pre": "ail",
+"suf": "yr"
+},
+"Z": {
+"uni": "olkeeedy",
+"pre": "chcfh",
+"suf": "alsy"
+}
+}
+}

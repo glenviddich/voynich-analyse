@@ -2,7 +2,8 @@
 
 **Date:** 15–16 December 2026 · **Type:** re-implementation + model comparison ·
 **Original reports (German):** [`original-de/ERGEBNIS.md`](original-de/ERGEBNIS.md),
-[`original-de/ERGEBNIS2_FOLGETESTS.md`](original-de/ERGEBNIS2_FOLGETESTS.md) (follow-up tests)
+[`original-de/ERGEBNIS2_FOLGETESTS.md`](original-de/ERGEBNIS2_FOLGETESTS.md) (follow-up tests),
+[`original-de/ERGEBNIS3_NAIBBE_H3.md`](original-de/ERGEBNIS3_NAIBBE_H3.md) (Naibbe re-implementation, model H3)
 
 **Subject:** Chunaev (2026), arXiv 2612.21159 — a probabilistic model that explains each token as a
 mixture of a background character bigram and copies (exact or edited) of earlier tokens. Code not
@@ -77,8 +78,7 @@ word mapped rank-faithfully to k Voynich word forms, one drawn per occurrence:
 
 Voynich's weak locality is only reached at 8–16 homophones, and then with twice the vocabulary and
 half the exact copy mass; no k matches all three. **Simple and homophonic word codes are ruled out**
-by these metrics. The Naibbe code itself could not be downloaded automatically; from Chunaev's table
-it shows practically no locality, i.e. less than Voynich.
+by these metrics. The Naibbe cipher is tested directly in T4.
 
 **T2 – Model H** (`genh.py`, `h_suche.py`, `ou_h.py`; `data/t2_*.json`). Vocabulary grows by
 modifying a *globally* drawn word, reuse by frequency, short **variant echoes** (variant of one of the
@@ -94,14 +94,62 @@ paragraph start, -m/rare forms at line end. Best point over 48 configurations ×
 
 H matches locality and line start and nearly the edit mass, cutting the Chunaev distance to a third.
 Still open: line end, half-life (no slow vocabulary drift across pages/sections), rigidity (h2/h1
-0.64 vs 0.57, like every generator). On Ou's bench H scores 1/8 (same gaps as G). Work on H may
-continue (next: slow vocabulary drift per section/hand).
+0.64 vs 0.57, like every generator). On Ou's bench H scores 1/8 (same gaps as G). Drift is added in T5.
+
+**T4 – Naibbe cipher, re-implemented** (`naibbe.py`, `naibbe_tabellen.json`, `run_naibbe.py`;
+`data/t4_naibbe.json`). Tables 1–4 and the procedure of section 2 of Greshko (2026, CC BY 4.0):
+plaintext stripped to 23 letters (our mapping j→i, k→c, w→u), standard two-dice respacing
+(47.2 % unigrams / 52.8 % bigrams), one table per letter drawn by card (52-card 20/8/8/8/4/4,
+78-card 28/14/11/11/7/7), unigram → word, bigram → prefix + suffix, bigram ciphertexts that equal a
+unigram word are redrawn. Check: the table entries of Greshko's worked example match (A prefix β1
+<yt>, R suffix β3 <eeor>, M unigram α <qokar>); ~4,470 types per 20,000 tokens (paper: "often 4,500
+or more"). Plaintexts: Latin and Italian Bible, 52- and 78-card decks, 2 seeds each, 36,825 tokens.
+
+| | exact | edit | gain | half-life | Δgain (local) | 9-metric distance |
+|---|---|---|---|---|---|---|
+| Voynich | 0.400 | 0.381 | 3.13 | 236 | **0.49** | 0 |
+| Naibbe (8 runs) | 0.35–0.37 | 0.32–0.34 | 2.5–2.7 | 500 | **−0.03 … 0.07** | 16.9–18.0 |
+| Chunaev's Naibbe (Pliny) | 0.429 | 0.309 | 3.16 | 500 | surrogates reach it 29–128/199 | – |
+
+- Naibbe nearly matches the edit mass but has **no local repetition** (shuffled = original),
+  confirming Chunaev's surrogate result with an independent re-implementation.
+- It misses short variant echoes (local ±1 variants 0.99 vs 1.58 × shuffle), **edge coupling**
+  (word end → next word start 0.004 vs 0.143 bit) and the hapax share (0.51 vs 0.70).
+- **But Naibbe matches the rigidity** h2/h1 (0.542 vs Voynich 0.569) and the variant density
+  (0.127 vs 0.151), which none of our generators reach (0.60–0.65). The reason is its fixed, small
+  prefix/suffix inventory built on a slot grammar. This points to the source of rigidity (study 02,
+  finding A4): a fixed affix inventory, not copying.
+- On local repetition Voynich lies between Naibbe (≈ 0) and languages / word codes (≥ 1.0).
+
+**T5 – Model H3: H plus vocabulary drift** (`genh.py` parameters `p_sec`, `p_rec`, `L_rec`, `sec_key`;
+`h_suche.py` with `H_DRIFT=1`; `ou_h.py` with `OUH_PAR`; `data/t5_*.json`). The source word for reuse
+or variation is drawn with probability p_sec from the current section (quire Q or hand H), with
+p_rec from the most recent L_rec tokens, otherwise globally. 36 random configurations around the best
+H point.
+
+- Quire beats hand as section key in every top configuration (consistent with finding A8).
+- 9-metric distance 8.7–8.9 (H 10.8, D 7.8); Chunaev distance 10.3–12 (H 10.7). The half-life stays
+  at the 500 bound: drift is much slower than Chunaev's 250-token window, so Voynich's 236 comes from
+  something else.
+
+| Model (10 runs on Ou's bench) | passed | D | M2 rigidity | word-length KS | M7/M8 |
+|---|---|---|---|---|---|
+| Voynich | – | – | 2.08 | – | – |
+| **H3a** (p_sec 0.9, p_rec 0.5, L_rec 3000, quire) | **2/8** | **2.04** | 2.44 | 0.20 | no |
+| H3b (p_sec 0.6, p_rec 0.2, L_rec 1000, quire) | 1/8 | 2.54 | 2.44 | 0.20 | no |
+| H (no drift) | 1/8 | 3.32 | 2.42 | 0.20 | no |
+| D–G (study 11) | 0–2/8 | 2.51–3.82 | 2.33–2.47 | 0.16–0.22 | no |
+
+H3a is our best generator on Ou's bench so far (smallest D). Still unsolved: word lengths, rigidity,
+section/Currier signal (M7/M8), line end. Next step: build words from a fixed prefix × suffix table
+(as in Naibbe) instead of glyph mutation.
 
 ## Interpretation
 
 Local copy models (D–G, probably also Timm's) start at the wrong end. Voynich needs a **dense,
 variant-rich vocabulary with weak, long-range repetition** and **own word forms at line edges**, not
-strong near copying.
+strong near copying. The published Naibbe cipher errs the other way (no local repetition, no edge
+coupling) but shows where rigidity comes from: a fixed affix inventory. Voynich sits between the two.
 
 ## Reproduce
 
@@ -113,14 +161,19 @@ python3 run_ct2.py   # run 2: shuffle control    → data/c2_gemischt.json
 python3 zr.py        # T1 line edge             (ZR_OUT)
 python3 hom.py       # T3 homophonic word codes (HOM_OUT)
 python3 h_suche.py   # T2 model H search (H_STAGE, H_N, H_OUT); ou_h.py runs H on Ou's bench
+python3 run_naibbe.py               # T4 Naibbe re-implementation (NB_OUT)
+H_DRIFT=1 python3 h_suche.py        # T5 model H3 search; OUH_PAR='{...}' python3 ou_h.py for Ou
 ```
 
-Needs `KS_ALT` (runs.pkl/slots.pkl from study 02), `KS_ZL`, `KS_BIB`; T2 also `KS_SKRIPTE` (study 03) and, for `ou_h.py`, `OU_ZL` and study 11. Inline comments are in German.
+Needs `KS_ALT` (runs.pkl/slots.pkl from study 02), `KS_ZL`, `KS_BIB`; T2/T5 also `KS_SKRIPTE` (study 03) and, for `ou_h.py`, `OU_ZL` and study 11. Inline comments are in German.
 
 ## Limits
 
 Re-implementation, not Chunaev's code; one window, one bigram order; languages = Bible; hand and
-topic not computed; no significance tests beyond 5 seeds/shuffles (edit scatter ±0.01).
+topic not computed; no significance tests beyond 5 seeds/shuffles (edit scatter ±0.01). Naibbe is our
+re-implementation from the paper (supplementary code not used); plaintexts are Bible texts, not
+Greshko's Dante/Pliny/Grosseteste mix; the letter mapping j/k/w is our choice. Ou's bench needs
+`scipy` and `scikit-learn`.
 
 ## Status
 

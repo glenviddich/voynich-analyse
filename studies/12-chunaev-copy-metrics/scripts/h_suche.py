@@ -24,6 +24,9 @@ def measure(w, seed):
     return dict(st=st, d9=d9, ct=c, dct=dc, A9=sum(d9.values()), ACT=sum(dc.values()), types=len(set(w)))
 
 def sample(r):
+    if os.environ.get('H_DRIFT'):
+        return dict(p_sec=r.choice([0.3, 0.6, 0.9]), p_rec=r.choice([0.0, 0.2, 0.5]), L_rec=r.choice([1000, 3000]), sec_key=r.choice(['H', 'Q']),
+                    v_near=r.choice([0.15, 0.2, 0.25]), p_new=r.choice([0.4, 0.5]), m_mut=0.1, r_loc=0.05, L=500, k_cand=2, z=0.3, f_new=2.0, e_m=0.1, g=0.6)
     return dict(v_near=r.choice([0.05, 0.1, 0.15, 0.2, 0.3]), p_new=r.choice([0.3, 0.35, 0.4, 0.5]), m_mut=r.choice([0.1, 0.2, 0.3, 0.5]), r_loc=r.choice([0.0, 0.05, 0.1]),
                 L=r.choice([50, 500]), k_cand=r.choice([1, 2, 4]), z=r.choice([0.1, 0.2, 0.3]), f_new=r.choice([1.0, 1.5, 2.0, 3.0]),
                 e_m=r.choice([0.05, 0.1, 0.15]), g=0.6)

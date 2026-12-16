@@ -18,7 +18,7 @@ controls failed.
 | A1 | Line-initial first glyph avoids the first glyph of the line above | O/E 0.52, p 0.002; only the first glyph; absent in Latin/German on the same layout | established (partly prior work: tavie/Stafford 2024) | [04](../studies/04-line-initial-glyphs/) |
 | A2 | About one line start in five is "extra glyph + ordinary word" | Δπ 0.199 [0.171; 0.228], null max 0.026; carriers y/o/d/t/s, never q | established (pre-registered; extends Timm 2014) | [04](../studies/04-line-initial-glyphs/) |
 | A3 | First-glyph sequence down the page is directed and closes a cycle d/o → q → y/ch/sh → d/o | C = 47 vs null −5.8, p < 0.0001 on untouched pairs; power 82 %, false alarm 0.4 % | established (pre-registered replication; direction partly prior work: tavie 2024, Anton 2021) | [04](../studies/04-line-initial-glyphs/) |
-| A4 | Rigidity of word building (h2/h1) is lower than any generator or language; it is concentrated in frequent words and nearly fixed word endings | Voynich 0.556 (A 0.558, B 0.515); generators 0.61–0.65; languages ≥ 0.73 | established (descriptive) | [02](../studies/02-zodiac-ciphers-and-word-formation/) |
+| A4 | Rigidity of word building (h2/h1) is lower than in any of our generators or any language; it is concentrated in frequent words and nearly fixed word endings | Voynich 0.556 (A 0.558, B 0.515); generators 0.61–0.65; languages ≥ 0.73; only the Naibbe cipher (fixed affix tables) reaches it: 0.542 vs Voynich 0.569 on the 9-metric measure of study 12 | established (descriptive) | [02](../studies/02-zodiac-ciphers-and-word-formation/), [12](../studies/12-chunaev-copy-metrics/) |
 | A5 | Spaces do not behave like word boundaries of syllable languages | within/across coherence 0.91 vs 1.5–2.7 in 16 languages | established (descriptive; consistent with Rozanova & Temerev 2026) | [02](../studies/02-zodiac-ciphers-and-word-formation/) |
 | A6 | Local similarity lives in the frequent core vocabulary | near copies: Voynich median frequency rank 39 vs model D 171 | established (descriptive) | [03](../studies/03-channel-search-and-generators/) |
 | A7 | Chunaev's "edited copies" measure vocabulary density, not local copying; Voynich repeats locally less than 13 languages; the line-edge effect is a word-form property (rare words + extra glyph) | edit mass 0.381 → 0.417 after shuffling; Δgain 0.49 vs ≥ 1.06; line start −0.106 → −0.011 within frequency classes | preliminary | [12](../studies/12-chunaev-copy-metrics/) |
@@ -55,6 +55,7 @@ controls failed.
 | C12 | Brindley's ring pattern (-ey inner, -al outer) | if anything reversed | [08](../studies/08-zodiac-figure-coding/) |
 | C13 | 17 further hypotheses from the October survey (substitution, shorthand, grille, syllabary, Llull, …) | see legacy report | [legacy](../legacy/2026-10-initial-survey/) |
 | C14 | Simple and homophonic word codes (k = 1–16 homophones) | no k matches exact, edit and locality together | [12](../studies/12-chunaev-copy-metrics/) |
+| C15 | Naibbe cipher as published (re-implemented, Latin/Italian, 52/78 cards) | no local repetition (Δgain ≈ 0 vs 0.49), edge coupling 0.004 vs 0.143 bit, hapax 0.51 vs 0.70; 9-metric distance 17 | [12](../studies/12-chunaev-copy-metrics/) |
 
 ## D. Models
 
@@ -64,6 +65,8 @@ controls failed.
 | D2 | No model of the family D/D2/E/F/G reproduces surface statistics, long-range structure and rigidity together | [03](../studies/03-channel-search-and-generators/) |
 | D3 | All our generators fail Ou's word-length and character-entropy metrics (0–2/8) and Chunaev's copy metrics (half-life 42–60 vs 236 tokens) | [11](../studies/11-ou-statistical-turing-test/), [12](../studies/12-chunaev-copy-metrics/) |
 | D4 | Model H (global variation + short variant echoes, no exact local copying) matches Voynich's locality and line start; Chunaev distance 10.7 vs ~27–33 for D/G; still misses line end, long-range drift and rigidity | [12](../studies/12-chunaev-copy-metrics/) |
+| D5 | Model H3 (H + vocabulary drift per quire and over the last 3,000 tokens) is our best generator on Ou's bench (2/8, D 2.04 vs ≥ 2.51 for D–G); 9-metric distance 8.7–8.9; still misses word lengths, rigidity, Currier/section signal | [12](../studies/12-chunaev-copy-metrics/) |
+| D6 | Rigidity likely comes from a fixed affix inventory: Naibbe's prefix/suffix tables reach it, no copy or mutation generator does | [12](../studies/12-chunaev-copy-metrics/) (exploratory) |
 
 ## E. Critique of published work
 
@@ -71,6 +74,7 @@ controls failed.
 |---|---|---|---|
 | E1 | Ou's Statistical Turing Test replicates exactly, but its "Zipf anomaly" is an estimation artefact, M8 is inert, L7 is not GPT-2, L2 is not a Cardan grille; corrected, L8b passes 8/8 | **publication candidate, not peer-reviewed** | [11](../studies/11-ou-statistical-turing-test/) |
 | E2 | Chunaev's edit mass is not local; line-edge effect is a word-form property | preliminary | [12](../studies/12-chunaev-copy-metrics/) |
+| E5 | The Naibbe cipher reproduces edit mass and rigidity but not local repetition, edge coupling or hapax rate (independent re-implementation; agrees with Chunaev's surrogate counts and Rozanova & Temerev) | preliminary | [12](../studies/12-chunaev-copy-metrics/) |
 | E3 | Layfield & Davis's reorderings of quires 13 and 20 are not supported by page-seam similarity | undecidable (seam signal thin) | [05](../studies/05-vertical-copying-and-page-seams/) |
 | E4 | The preprint's o[tk]…al label pattern (12.7 % vs 0 %) does not reproduce on ZL 3b (5.0 % vs 1.3 %) | exploratory | [07](../studies/07-label-o-prefix/) |
 

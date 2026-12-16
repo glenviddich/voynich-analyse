@@ -4,7 +4,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 OU = os.environ.get('OU_SKRIPTE', '../../11-ou-statistical-turing-test/scripts'); sys.path.insert(0, OU); sys.path.insert(0, os.environ.get('KS_SKRIPTE', '../../03-channel-search-and-generators/scripts'))
 import korpus_it, ou_metriken as om, basis, genh
 from multiprocessing import Pool
-HPAR = dict(L=500, e_m=0.1, f_new=2.0, g=0.6, k_cand=2, m_mut=0.1, p_new=0.5, r_loc=0.05, v_near=0.2, z=0.3)
+HPAR = json.loads(os.environ['OUH_PAR']) if os.environ.get('OUH_PAR') else dict(L=500, e_m=0.1, f_new=2.0, g=0.6, k_cand=2, m_mut=0.1, p_new=0.5, r_loc=0.05, v_near=0.2, z=0.3)
 w0, recs = korpus_it.load(os.environ['OU_ZL'], modus='sauber', loci='P'); N = len(w0)
 P = basis.voynich(); R = int(os.environ.get('OU_RUNS', '10'))
 _B = None

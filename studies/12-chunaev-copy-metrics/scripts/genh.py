@@ -1,4 +1,4 @@
-"""Modell H (H2 mit v_near: kurze Abwandlungs-Echos aus den letzten K_near Woertern, nie exakt): Wortschatz waechst durch Abwandlung GLOBAL (nicht aus dem Nahfenster), Wiederverwendung nach Haeufigkeit,
+"""Modell H (H3: Drift ueber p_sec = Quelle aus eigenem Abschnitt/Hand, p_rec = Quelle aus juengsten L_rec Tokens; H2 mit v_near: kurze Abwandlungs-Echos aus den letzten K_near Woertern, nie exakt): Wortschatz waechst durch Abwandlung GLOBAL (nicht aus dem Nahfenster), Wiederverwendung nach Haeufigkeit,
 schwache weitreichende Wiederholung, Anschlussregel wie D, eigene Formen an Zeilenraendern. Erzeugt direkt in Voynichs Seiten/Zeilen.
 
 Pro Token:
@@ -16,9 +16,9 @@ CARR = (['y', 'o', 'd', 't', 's'], [0.39, 0.29, 0.28, 0.23, 0.15])
 GAL = (['p', 't', 'k', 'f'], [0.45, 0.3, 0.2, 0.05])
 
 class GenH:
-    def __init__(self, seed, v_near=0.0, K_near=10, p_new=0.12, m_mut=0.7, a=1.0, r_loc=0.1, L=200, k_cand=4, z=0.2, f_new=2.0, e_m=0.1, g=0.6):
-        self.r = random.Random(seed); self.p = dict(v_near=v_near, K_near=K_near, p_new=p_new, m_mut=m_mut, a=a, r_loc=r_loc, L=L, k_cand=k_cand, z=z, f_new=f_new, e_m=e_m, g=g)
-        self.types = []; self.tix = {}; self.cnt = []; self.hist = []
+    def __init__(self, seed, p_sec=0.0, p_rec=0.0, L_rec=2000, sec_key='H', v_near=0.0, K_near=10, p_new=0.12, m_mut=0.7, a=1.0, r_loc=0.1, L=200, k_cand=4, z=0.2, f_new=2.0, e_m=0.1, g=0.6):
+        self.r = random.Random(seed); self.p = dict(p_sec=p_sec, p_rec=p_rec, L_rec=L_rec, sec_key=sec_key, v_near=v_near, K_near=K_near, p_new=p_new, m_mut=m_mut, a=a, r_loc=r_loc, L=L, k_cand=k_cand, z=z, f_new=f_new, e_m=e_m, g=g)
+        self.types = []; self.tix = {}; self.cnt = []; self.hist = []; self.sec_hist = {}; self.cur = None
     def _mutate(self, w):
         r = self.r; ts = TOK.findall(w)
         u = r.random()
@@ -30,6 +30,13 @@ class GenH:
         g = TOK.findall(basis.fresh(r))
         if r.random() < 0.5: return ''.join([g[0]] + ts)
         return ''.join(ts + [g[-1]])
+    def _src(self):
+        """Quelle fuer Wiederverwendung/Abwandlung: eigener Abschnitt (p_sec), juengste L_rec Tokens (p_rec), sonst global."""
+        r = self.r; P = self.p; u = r.random()
+        sh = self.sec_hist.get(self.cur)
+        if sh and u < P['p_sec']: return r.choice(sh)
+        if u < P['p_sec'] + P['p_rec']: return r.choice(self.hist[-P['L_rec']:])
+        return r.choice(self.hist)
     def _add(self, w):
         if w not in self.tix: self.tix[w] = len(self.types); self.types.append(w); self.cnt.append(0)
         self.cnt[self.tix[w]] += 1
@@ -44,14 +51,14 @@ class GenH:
             cands = []
             for _ in range(P['k_cand']):
                 if self.hist and r.random() < P['m_mut']:
-                    src = r.choice(self.hist); cands.append(self._mutate(src) or basis.fresh(r))
+                    src = self._src(); cands.append(self._mutate(src) or basis.fresh(r))
                 else:
                     cands.append(''.join(basis.fresh(r, plt) if j == 0 else basis.fresh(r) for j in range(r.choice([1, 1, 2]))))
         else:
             if self.hist and r.random() < P['r_loc']:
                 win = self.hist[-P['L']:]; cands = [r.choice(win) for _ in range(P['k_cand'])]
             else:
-                cands = [r.choice(self.hist) for _ in range(P['k_cand'])]
+                cands = [self._src() for _ in range(P['k_cand'])]
         ws = [basis.fitw(plt, TOK.findall(c)[0]) if c else 1e-9 for c in cands]
         w = r.choices(cands, ws)[0]
         return w
@@ -59,13 +66,14 @@ class GenH:
         """Liefert Wortliste in Voynich-Struktur."""
         out = []; P = self.p; r = self.r
         for p in pages:
+            self.cur = p.get(P['sec_key'], '?'); self.sec_hist.setdefault(self.cur, [])
             for l, par in zip(p['lines'], p['par']):
                 n = len(l)
                 for i in range(n):
                     fin = (i == n-1 and n > 1)
                     w = self.word(P['f_new'] if fin else 1.0)
                     if not w: w = basis.fresh(r)
-                    self._add(w); self.hist.append(w)
+                    self._add(w); self.hist.append(w); self.sec_hist[self.cur].append(w)
                     if i == 0 and par and r.random() < P['g']: w = r.choices(*GAL)[0] + w
                     elif i == 0 and not par and n > 1 and r.random() < P['z']: w = r.choices(*CARR)[0] + w
                     if fin and r.random() < P['e_m']:

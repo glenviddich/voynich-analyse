@@ -18,7 +18,7 @@ be excluded.
 | Zattera (2022). Slot alphabet, CEUR 3313 paper 10; v4j | 12-slot word model | rebuilt on ZL 3b: study 02 |
 | Brindley (2026). Working paper, Zenodo 19372575 | AI-model visual scores; ring endings -ey inner / -al outer | used as external check (10); ring pattern not confirmed (08) |
 | Schwartz, M. D. (2026). *How the Voynich Manuscript was written.* bootloops.ai [preprint, partly AI-generated] | label register, 59 % o-initial, no naming function | prior work for studies 06–07 |
-| Greshko (2025). The Naibbe cipher. Cryptologia, doi:10.1080/01611194.2025.2566408 | hand-executable homophonic cipher with Voynich-like statistics | compared via Chunaev's table (12) and Rozanova & Temerev |
+| Greshko (2025). The Naibbe cipher. Cryptologia, doi:10.1080/01611194.2025.2566408 | hand-executable homophonic cipher with Voynich-like statistics (Cryptologia 50(6), 2026, 573–609, CC BY 4.0) | re-implemented from tables 1–4; fails local repetition and edge coupling, matches rigidity: study 12 |
 
 ## Prior work for the line-start findings (study 04)
 

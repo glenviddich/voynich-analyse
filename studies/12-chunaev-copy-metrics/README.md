@@ -184,6 +184,52 @@ k_cand 4, alpha 1, p_glyph 0.6, k_fit 16, p_uni 0.47.
 - Still open: hapax and word length (a table with shorter parts and a long tail of rare parts),
   boundary coupling, Zipf slope, line end, section signal (M7/M8).
 
+**T7 – Model H5: H4 with short parts, a long tail and a stronger boundary rule** (`genh4.py`
+parameters `lam`, `n_tail`, `tail_mass`, `beta`; `h5_sieb.py`, `h5_suche.py`; `data/t7_*.json`).
+Naibbe inventory as in H4a, plus: a length weight exp(−lam × glyphs) on all table parts; a **long
+tail** of n_tail extra rare prefixes and suffixes, generated once and then fixed (draw a table part,
+swap or drop one glyph; weights ~ 1/rank, total share tail_mass); and an exponent beta on the boundary
+rule, also for reuse. Coarse screen of 300 random points on the nine metrics only, then the best 8
+points fully measured with 3 **new** seeds each; the two best on Ou's bench (10 runs). Parameters were
+not selected on Ou's metrics.
+
+| Model (mean of 3 new seeds) | rigidity r | hapax | edge MI | word length | types | 9-metric | exact | edit | Δgain | line start/end | Chunaev distance |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Voynich | 0.569 | 0.696 | 0.143 | 4.77 | 7,452 | 0 | 0.400 | 0.381 | 0.49 | −0.128/−0.152 | 0 |
+| H4a | 0.544 | 0.537 | 0.095 | 5.39 | 5,643 | 10.3 | 0.393 | 0.363 | 0.51 | −0.080/−0.073 | 6.4 |
+| **H5a** | 0.582 | 0.587 | 0.123 | **4.89** | 7,156 | **5.6** | 0.364 | 0.362 | 0.39 | −0.088/−0.057 | 9.2 |
+| **H5b** | **0.557** | 0.584 | 0.172 | 5.41 | 7,276 | 6.7 | 0.356 | 0.360 | 0.59 | −0.088/−0.057 | 9.3 |
+
+H5a: v_near 0.2, p_new 0.5, k_cand 4, p_glyph 0.6, p_uni 0.6, lam 0.3, n_tail 1000, tail_mass 0.1,
+beta 1. H5b: v_near 0.2, p_new 0.4, k_cand 2, p_glyph 0.6, p_uni 0.6, lam 0, n_tail 300, tail_mass 0.1,
+beta 3. Everything else as H4a.
+
+| Model (10 runs on Ou's bench) | passed | D | M2 rigidity | word-length KS | Zipf slope |
+|---|---|---|---|---|---|
+| Voynich | – | – | 2.08 | – | – |
+| H3a | 2/8 (M1, M4) | 2.04 | 2.44 | 0.20 | −0.89 |
+| H4a | 1/8 (M2) | 1.52 | 2.09 | 0.085 | −1.05 |
+| H5a | 3/8 (M1, M3, M4) | 1.60 | 2.22 | **0.052** | −0.93 |
+| **H5b** | **4/8 (M1–M4)** | **1.32** | **2.11** | 0.083 | −0.94 |
+
+For comparison, Ou's own model list in our replication (study 11): best profile L3 O5 with 3/8 and
+D 1.10; most passes L8 with 5/8 and D 2.65.
+
+- **Best 9-metric distance of all our generators**: 5.6 (H5a) on new seeds; D had 7.8. Word length,
+  type count and edge coupling are now on target while rigidity stays matched (0.56–0.58).
+- **Ou's bench: 4/8 with D 1.32** (H5b); our previous best was 2/8.
+- What helped: the long tail and glyph variation raise hapax and type count and flatten Zipf; the
+  length weight fixes word length; beta 2–3 restores edge coupling. A small tail (10 % of the mass)
+  is enough.
+- The Chunaev distance is somewhat worse than H4a (9.2 vs 6.4): half-life back at the 500 bound, line
+  end weak (−0.057 vs −0.152), exact mass slightly low. H4a and H5 do not hit the same things at once.
+- Still open: hapax (0.59 vs 0.70), word-length KS (narrow fail), line end, half-life 236, M6,
+  section/Currier signal (M7/M8).
+- H5 is a content-free generator. It shows that weak long-range reuse + variant echoes + drift per
+  quire + a fixed affix table with a rare tail accounts for most word statistics. That is neither proof
+  of meaninglessness nor a decipherment route. Caveats: selection among 300 points with 3 seeds each;
+  the tail is built with the slot grammar of study 02 and thus leans on Voynich's glyph classes.
+
 ## Interpretation
 
 Local copy models (D–G, probably also Timm's) start at the wrong end. Voynich needs a **dense,
@@ -191,7 +237,8 @@ variant-rich vocabulary with weak, long-range repetition** and **own word forms 
 strong near copying. The published Naibbe cipher errs the other way (no local repetition, no edge
 coupling) but shows where rigidity comes from: a fixed affix inventory. Voynich sits between the two:
 model H4 (T6) combines weak long-range reuse, variant echoes and a fixed affix table and gets closer on
-Chunaev's metrics and on Ou's profile than anything before, though not on hapax and edge coupling.
+Chunaev's metrics than anything before; H5 (T7) adds a rare tail of parts and reaches our best 9-metric
+distance (5.6) and 4/8 on Ou's bench. Hapax, line end and the section signal remain open.
 
 ## Reproduce
 
@@ -206,9 +253,10 @@ python3 h_suche.py   # T2 model H search (H_STAGE, H_N, H_OUT); ou_h.py runs H o
 python3 run_naibbe.py               # T4 Naibbe re-implementation (NB_OUT)
 H_DRIFT=1 python3 h_suche.py        # T5 model H3 search; OUH_PAR='{...}' python3 ou_h.py for Ou
 python3 h4_suche.py                 # T6 model H4 search (H_STAGE, H_N, H_OUT); OUH_GEN=h4 OUH_PAR='{...}' python3 ou_h.py
+python3 h5_sieb.py && python3 h5_suche.py   # T7 model H5: coarse screen (H5_SIEB, H_N), then full measurement (H5_TOP, H_OUT)
 ```
 
-Needs `KS_ALT` (runs.pkl/slots.pkl from study 02), `KS_ZL`, `KS_BIB`; T2/T5/T6 also `KS_SKRIPTE` (study 03) and, for `ou_h.py`, `OU_ZL` and study 11. Inline comments are in German.
+Needs `KS_ALT` (runs.pkl/slots.pkl from study 02), `KS_ZL`, `KS_BIB`; T2/T5/T6/T7 also `KS_SKRIPTE` (study 03) and, for `ou_h.py`, `OU_ZL` and study 11. Inline comments are in German.
 
 ## Limits
 

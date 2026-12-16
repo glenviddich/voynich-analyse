@@ -62,7 +62,7 @@ class GenH:
                 win = self.hist[-P['L']:]; cands = [r.choice(win) for _ in range(P['k_cand'])]
             else:
                 cands = [self._src() for _ in range(P['k_cand'])]
-        ws = [basis.fitw(plt, TOK.findall(c)[0]) if c else 1e-9 for c in cands]
+        ws = [basis.fitw(plt, TOK.findall(c)[0], P.get('beta', 1.0)) if c else 1e-9 for c in cands]   # beta: Staerke der Anschlussregel (H5), Standard 1
         w = r.choices(cands, ws)[0]
         return w
     def page_words(self, pages):

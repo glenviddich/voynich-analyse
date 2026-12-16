@@ -1,0 +1,344 @@
+{
+ "punktfolge_brueche": [
+  {
+   "seite": "f103r",
+   "zeile": 5,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "pocharal okedar"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 8,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "daroal okey"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 9,
+   "dotted": false,
+   "absatzanfang": false,
+   "erstes": "oteeos ar"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 13,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "podar sheor"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 16,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "dshol sholkar"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 18,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "polchedy qokeol"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 21,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "pcheam sokedy"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 24,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "tchoky okeal"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 27,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "qokechy okeey"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 30,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "pcholkchdy sheckhy"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 33,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "qokeey chechy"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 35,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "qokecar chain"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 37,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "pchedy qokeey"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 40,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "qokeey sheeol"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 42,
+   "dotted": false,
+   "absatzanfang": false,
+   "erstes": "tshey sheol"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 44,
+   "dotted": false,
+   "absatzanfang": false,
+   "erstes": "odeeey qokeey"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 48,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "polarar lshedy"
+  },
+  {
+   "seite": "f103r",
+   "zeile": 52,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "pchedal oteey"
+  },
+  {
+   "seite": "f104r",
+   "zeile": 5,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "kchdal qotaiin"
+  },
+  {
+   "seite": "f104r",
+   "zeile": 10,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "tol chedal"
+  },
+  {
+   "seite": "f104r",
+   "zeile": 12,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "tshdol qotchedy"
+  },
+  {
+   "seite": "f104r",
+   "zeile": 16,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "ocheoithey qoctheody"
+  },
+  {
+   "seite": "f104r",
+   "zeile": 19,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "toaiin chdar"
+  },
+  {
+   "seite": "f104r",
+   "zeile": 22,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "tshedar chllo"
+  },
+  {
+   "seite": "f104r",
+   "zeile": 27,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "pchedar qokaiin"
+  },
+  {
+   "seite": "f104r",
+   "zeile": 30,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "okeeo l"
+  },
+  {
+   "seite": "f105r",
+   "zeile": 6,
+   "dotted": true,
+   "absatzanfang": true,
+   "erstes": "par arody"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 5,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "tchokedy chey"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 8,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "pochedy shy"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 11,
+   "dotted": false,
+   "absatzanfang": false,
+   "erstes": "teodeey ar"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 14,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "polchal shol"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 17,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "fcheokair okedaiin"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 21,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "qolshy qoeedy"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 24,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "folaiin chkhy"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 29,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "polchedy okedy"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 31,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "keol sheody"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 35,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "pychory opchey"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 37,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "tchedy qokey"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 39,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "poro l"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 42,
+   "dotted": false,
+   "absatzanfang": false,
+   "erstes": "okeey qokeey"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 45,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "dain sheckhy"
+  },
+  {
+   "seite": "f108r",
+   "zeile": 48,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "pcheedy qokeo"
+  },
+  {
+   "seite": "f108v",
+   "zeile": 34,
+   "dotted": true,
+   "absatzanfang": false,
+   "erstes": "tolshey ochey"
+  },
+  {
+   "seite": "f112v",
+   "zeile": 7,
+   "dotted": false,
+   "absatzanfang": true,
+   "erstes": "pcheokeey oeeeky"
+  },
+  {
+   "seite": "f115r",
+   "zeile": 19,
+   "dotted": true,
+   "absatzanfang": true,
+   "erstes": "pcheodain qokchey"
+  }
+ ],
+ "n_brueche": 45,
+ "abstand_stern_dicht": {
+  "4": 5,
+  "2": 14,
+  "5": 5,
+  "3": 24,
+  "1": 1
+ },
+ "mittel_dicht": 2.979591836734694,
+ "sd_dicht": 0.9365546045374502,
+ "abstand_absatz_sonst": {
+  "4": 59,
+  "3": 102,
+  "5": 21,
+  "2": 51,
+  "7": 2,
+  "6": 6,
+  "10": 1,
+  "13": 1,
+  "15": 1
+ },
+ "mittel_absatz": 3.430327868852459,
+ "sd_absatz": 1.4707748233589688,
+ "cv_dicht": 0.31432312070092505,
+ "cv_absatz": 0.42875634038182603
+}

@@ -48,6 +48,9 @@ be excluded.
 - Stafford (2022), CEUR 3313 paper 13: gallows behaviour by paragraph position.
 - Steckley & Steckley (2024), arXiv 2404.13069: token distribution depends on layout and drawing.
 - Stolfi, word grammar and Report 091 (repeated plant drawings), ic.unicamp.br/~stolfi/voynich.
+- Zandbergen, Quire 20 page (voynich.nu/q20) and Pelling, Cipher Mysteries (2010, 2016): star counts,
+  alternating colours, "fake" stars on f111r, tail = "ytem" hypothesis; descriptive (study 13).
+- Bax (2014), stephenbax.net: proposed star names for the f68r labels (not tested here).
 - Brewer & Lewis (2024), Social History of Medicine 37(3): women's-health reading of the rosettes
   (interpretation, not tested here).
 - Turenne (2026), arXiv 2609.20835 [preprint]: "pastiche hypothesis", LLM-based image matching

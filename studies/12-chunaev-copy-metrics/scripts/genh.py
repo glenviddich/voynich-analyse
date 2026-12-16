@@ -30,6 +30,9 @@ class GenH:
         g = TOK.findall(basis.fresh(r))
         if r.random() < 0.5: return ''.join([g[0]] + ts)
         return ''.join(ts + [g[-1]])
+    def _fresh(self, plt):
+        """Frisches Wort aus dem Lauf-Modell (H4 ueberschreibt: Praefix x Suffix aus fester Tabelle)."""
+        r = self.r; return ''.join(basis.fresh(r, plt) if j == 0 else basis.fresh(r) for j in range(r.choice([1, 1, 2])))
     def _src(self):
         """Quelle fuer Wiederverwendung/Abwandlung: eigener Abschnitt (p_sec), juengste L_rec Tokens (p_rec), sonst global."""
         r = self.r; P = self.p; u = r.random()
@@ -53,7 +56,7 @@ class GenH:
                 if self.hist and r.random() < P['m_mut']:
                     src = self._src(); cands.append(self._mutate(src) or basis.fresh(r))
                 else:
-                    cands.append(''.join(basis.fresh(r, plt) if j == 0 else basis.fresh(r) for j in range(r.choice([1, 1, 2]))))
+                    cands.append(self._fresh(plt))
         else:
             if self.hist and r.random() < P['r_loc']:
                 win = self.hist[-P['L']:]; cands = [r.choice(win) for _ in range(P['k_cand'])]

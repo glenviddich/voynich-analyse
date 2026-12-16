@@ -141,15 +141,57 @@ H point.
 | D–G (study 11) | 0–2/8 | 2.51–3.82 | 2.33–2.47 | 0.16–0.22 | no |
 
 H3a is our best generator on Ou's bench so far (smallest D). Still unsolved: word lengths, rigidity,
-section/Currier signal (M7/M8), line end. Next step: build words from a fixed prefix × suffix table
-(as in Naibbe) instead of glyph mutation.
+section/Currier signal (M7/M8), line end. T6 builds the words from a fixed prefix × suffix table.
+
+**T6 – Model H4: H3 with a fixed prefix × suffix table** (`genh4.py`, `h4_suche.py`, `ou_h.py` with
+`OUH_GEN=h4`; `data/t6_*.json`). H3 unchanged except word building: a new word is a whole table word
+(probability p_uni) or prefix + suffix drawn from a fixed table, chosen among k_fit candidates by the
+boundary rule; a variant replaces one half (prefix or suffix) from the table, or with p_glyph mutates a
+glyph as in H. Two inventories: **naibbe** = all six Naibbe tables (138 prefixes, 138 suffixes, 137
+whole words; weights = Latin letter frequency × 52-card deck), external and not fitted to Voynich;
+**voy** = Voynich types split into prefix|suffix by frequency, top K each (fitted, an upper bound only).
+32 random configurations, then the best 3 per inventory plus a k_cand = 4 variant × 3 seeds.
+
+| Model (mean of 3 seeds) | rigidity r | hapax | edge MI | word length | 9-metric | exact | edit | Δgain | line start/end | Chunaev distance |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Voynich | 0.569 | 0.696 | 0.143 | 4.77 | 0 | 0.400 | 0.381 | 0.49 | −0.128/−0.152 | 0 |
+| H3a | 0.63 | 0.60 | 0.15 | 4.5 | 8.7–10 | – | – | – | – | 10.3–11 |
+| **H4a** (naibbe, k_cand 4) | **0.544** | 0.537 | 0.095 | 5.39 | 10.3 | **0.393** | **0.363** | **0.51** | −0.080/−0.073 | **6.4** |
+| H4a, k_cand 2 | 0.549 | 0.532 | 0.063 | 5.51 | 11.8 | 0.386 | 0.338 | 0.46 | −0.076/−0.074 | 7.6 |
+| H4v (voy, K 300) | 0.598 | 0.556 | 0.065 | 4.52 | 15.0 | 0.388 | 0.388 | 0.52 | −0.093/−0.060 | 7.5 |
+
+H4a parameters: H3a drift (p_sec 0.9, p_rec 0.5, L_rec 3000, quire), v_near 0.1, p_new 0.3, m_mut 0.1,
+k_cand 4, alpha 1, p_glyph 0.6, k_fit 16, p_uni 0.47.
+
+| Model (10 runs on Ou's bench) | passed | D | M2 rigidity | word-length KS | Zipf slope |
+|---|---|---|---|---|---|
+| Voynich | – | – | 2.08 | – | – |
+| H3a | 2/8 (M1, M4) | 2.04 | 2.44 | 0.20 | −0.89 |
+| **H4a** | 1/8 (M2) | **1.52** | **2.09** | **0.085** | −1.05 |
+| H4v | 1/8 (M1) | 2.31 | 2.26 | 0.20 | −1.01 |
+
+- **A fixed affix table produces the rigidity.** With the external Naibbe inventory, H4a reaches
+  r 0.544 and Ou's M2 2.09 (Voynich 2.08); every earlier generator of ours stayed at 0.61–0.65
+  (M2 2.33–2.47).
+- Best Chunaev distance so far (6.4 vs 10.3 for H3, 27–33 for D–G) and smallest profile distance on
+  Ou's bench (D 1.52); the word-length KS halves (0.085). Pass count is only 1/8, because the Zipf
+  slope becomes too steep (−1.05) and M4 is lost.
+- Cost: too few hapax (0.54 vs 0.70), weaker boundary coupling (0.095 vs 0.143), words too long
+  (5.4 vs 4.8; Naibbe's parts are long), line end still too weak; the 9-metric distance is therefore
+  not better than H3.
+- The inventory fitted to Voynich (voy) is **not** better than Naibbe's. Rigidity depends on the
+  construction (few fixed parts, freely combined), not on Voynich's exact affixes.
+- Still open: hapax and word length (a table with shorter parts and a long tail of rare parts),
+  boundary coupling, Zipf slope, line end, section signal (M7/M8).
 
 ## Interpretation
 
 Local copy models (D–G, probably also Timm's) start at the wrong end. Voynich needs a **dense,
 variant-rich vocabulary with weak, long-range repetition** and **own word forms at line edges**, not
 strong near copying. The published Naibbe cipher errs the other way (no local repetition, no edge
-coupling) but shows where rigidity comes from: a fixed affix inventory. Voynich sits between the two.
+coupling) but shows where rigidity comes from: a fixed affix inventory. Voynich sits between the two:
+model H4 (T6) combines weak long-range reuse, variant echoes and a fixed affix table and gets closer on
+Chunaev's metrics and on Ou's profile than anything before, though not on hapax and edge coupling.
 
 ## Reproduce
 
@@ -163,9 +205,10 @@ python3 hom.py       # T3 homophonic word codes (HOM_OUT)
 python3 h_suche.py   # T2 model H search (H_STAGE, H_N, H_OUT); ou_h.py runs H on Ou's bench
 python3 run_naibbe.py               # T4 Naibbe re-implementation (NB_OUT)
 H_DRIFT=1 python3 h_suche.py        # T5 model H3 search; OUH_PAR='{...}' python3 ou_h.py for Ou
+python3 h4_suche.py                 # T6 model H4 search (H_STAGE, H_N, H_OUT); OUH_GEN=h4 OUH_PAR='{...}' python3 ou_h.py
 ```
 
-Needs `KS_ALT` (runs.pkl/slots.pkl from study 02), `KS_ZL`, `KS_BIB`; T2/T5 also `KS_SKRIPTE` (study 03) and, for `ou_h.py`, `OU_ZL` and study 11. Inline comments are in German.
+Needs `KS_ALT` (runs.pkl/slots.pkl from study 02), `KS_ZL`, `KS_BIB`; T2/T5/T6 also `KS_SKRIPTE` (study 03) and, for `ou_h.py`, `OU_ZL` and study 11. Inline comments are in German.
 
 ## Limits
 

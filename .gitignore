@@ -1,40 +1,34 @@
-# Transliterationen (voynich.nu) und Klartextkorpora: per fetch_data.sh laden
-ZL.txt
-ZL3b-n.txt
-IT*.txt
-GC*.txt
-la.txt
-it.txt
-de.txt
-cs.txt
-fi.txt
-hu.txt
-zh.txt
-ap.txt
-culp.txt
-vi_raw.txt
-en_epiktet.txt
-g*.txt
-l*.txt
-# Rohonc-Transkription (rechnitzer-kodex.hu): nicht weiterverbreiten
-kt/
-kt_*.json
-rohonc/
-# Bilder und PDFs
-th/
-ph/
-big/
-bod/
-uvm/
-ap/
-cap/
-*.jpg
-*.png
-*.pdf
-# Laufzeit
+# Third-party inputs, downloaded by tools/fetch_data.sh, not redistributed
+data/external/
+# Local configuration
+.env
+# Generated intermediates
+*.pkl
 __pycache__/
-log_*.txt
-take/
-ant1471.txt
-tesoro.txt
-morgan/
+*.pyc
+# Legacy survey: transliterations, corpora and images (see legacy/2026-10-initial-survey/README.md)
+legacy/2026-10-initial-survey/ZL*.txt
+legacy/2026-10-initial-survey/ZL.txt
+legacy/2026-10-initial-survey/IT*.txt
+legacy/2026-10-initial-survey/GC*.txt
+legacy/2026-10-initial-survey/kt/
+legacy/2026-10-initial-survey/*.jpg
+legacy/2026-10-initial-survey/*.png
+legacy/2026-10-initial-survey/*.pdf
+# Large null-model dumps (regenerable with the fixed seeds, see study 03)
+studies/03-channel-search-and-generators/data/*_null.json.gz
+legacy/2026-10-initial-survey/la.txt
+legacy/2026-10-initial-survey/it.txt
+legacy/2026-10-initial-survey/de.txt
+legacy/2026-10-initial-survey/cs.txt
+legacy/2026-10-initial-survey/fi.txt
+legacy/2026-10-initial-survey/hu.txt
+legacy/2026-10-initial-survey/zh.txt
+legacy/2026-10-initial-survey/ap.txt
+legacy/2026-10-initial-survey/culp.txt
+legacy/2026-10-initial-survey/vi_raw.txt
+legacy/2026-10-initial-survey/en_epiktet.txt
+legacy/2026-10-initial-survey/ant1471.txt
+legacy/2026-10-initial-survey/tesoro.txt
+legacy/2026-10-initial-survey/nib/
+legacy/2026-10-initial-survey/*.html

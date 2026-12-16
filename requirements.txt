@@ -1,0 +1,8 @@
+# Core (all statistical studies)
+numpy>=1.26
+scipy>=1.11          # studies 09, 10, 11
+scikit-learn>=1.3    # study 11 (Currier classifier M8)
+pillow>=10           # image crops, studies 08 and legacy image helpers
+# Optional: only for the neural baselines L6/L7 of study 11
+# torch>=2.2
+# transformers>=4.40

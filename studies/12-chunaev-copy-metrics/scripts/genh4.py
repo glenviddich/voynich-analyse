@@ -3,6 +3,8 @@ Neues Wort: mit p_uni ein ganzes Tabellenwort (UNI), sonst Praefix + Suffix aus 
 Frische Woerter: k_fit Kandidaten, Wahl nach Anschlussregel basis.fitw.
 Abwandlung: Wort in Praefix|Suffix zerlegen (falls im Inventar), eine Haelfte neu aus der Tabelle ziehen;
 mit p_glyph stattdessen Glyph-Abwandlung wie H. Nicht zerlegbare Woerter (Randformen) -> Glyph-Abwandlung.
+H5-Erweiterungen (Standard aus): lam = Laengengewicht exp(-lam*Glyphen) auf Tabellenteile; n_tail/tail_mass = Long Tail
+seltener Teile (add_tail); beta = Exponent der Anschlussregel (auch bei Wiederverwendung).
 Inventare:
   inv='naibbe': Praefixe/Suffixe/Unigramm-Woerter aller 6 Naibbe-Tabellen (Greshko 2026), Gewicht je Eintrag
                 = lateinische Buchstabenhaeufigkeit x Deckgewicht (52er-Deck). Externes Inventar, nicht an Voynich angepasst.
@@ -51,19 +53,38 @@ def inv_voy(K=80, rounds=3):
     pre = Counter(dict(tp.most_common(K))); suf = Counter(dict(ts_.most_common(K)))
     return pre, suf, Counter()
 
+def add_tail(cnt, n_tail, tail_mass, seed):
+    """Long Tail (H5): n_tail zusaetzliche seltene Teile, einmalig und fest erzeugt (unabhaengig von der Generator-Saat):
+    Tabellenteil nach Gewicht ziehen, 1 Glyph tauschen (Slot-Nachbar) oder streichen. Gewichte ~ 1/Rang,
+    zusammen Anteil tail_mass an der Gesamtmasse."""
+    if not n_tail or not cnt: return cnt
+    r = random.Random(seed); keys = list(cnt); ws = list(cnt.values()); new = []; seen = set(cnt); tries = 0
+    while len(new) < n_tail and tries < 200*n_tail:
+        tries += 1; b = r.choices(keys + new, ws + [min(ws)]*len(new))[0]; ts = TOK.findall(b)
+        if len(ts) > 1 and r.random() < 0.4: del ts[r.randrange(len(ts))]; x = ''.join(ts)
+        else: x = basis.mutate_glyph(b, r)
+        if x and x not in seen: seen.add(x); new.append(x)
+    tot = sum(ws); H = sum(1.0/(i+1) for i in range(len(new))); m = tot*tail_mass/(1-tail_mass)
+    out = Counter(cnt)
+    for i, x in enumerate(new): out[x] = m/(i+1)/H
+    return out
+
 _CACHE = {}
-def inventory(inv, K):
-    key = (inv, K)
-    if key not in _CACHE: _CACHE[key] = inv_naibbe() if inv == 'naibbe' else inv_voy(K)
+def inventory(inv, K, n_tail=0, tail_mass=0.0):
+    key = (inv, K, n_tail, tail_mass)
+    if key not in _CACHE:
+        pre, suf, uni = inv_naibbe() if inv == 'naibbe' else inv_voy(K)
+        _CACHE[key] = (add_tail(pre, n_tail, tail_mass, 11), add_tail(suf, n_tail, tail_mass, 12), uni)
     return _CACHE[key]
 
 class GenH4(genh.GenH):
-    def __init__(self, seed, inv='naibbe', K=80, p_uni=0.47, alpha=1.0, p_glyph=0.0, k_fit=4, **kw):
+    def __init__(self, seed, inv='naibbe', K=80, p_uni=0.47, alpha=1.0, p_glyph=0.0, k_fit=4, lam=0.0, n_tail=0, tail_mass=0.0, beta=1.0, **kw):
         super().__init__(seed, **kw)
-        self.p.update(inv=inv, K=K, p_uni=p_uni, alpha=alpha, p_glyph=p_glyph, k_fit=k_fit)
-        pre, suf, uni = inventory(inv, K)
-        self.PRE = (list(pre), [v**alpha for v in pre.values()]); self.SUF = (list(suf), [v**alpha for v in suf.values()])
-        self.UNI = (list(uni), [v**alpha for v in uni.values()]) if uni else None
+        self.p.update(inv=inv, K=K, p_uni=p_uni, alpha=alpha, p_glyph=p_glyph, k_fit=k_fit, lam=lam, n_tail=n_tail, tail_mass=tail_mass, beta=beta)
+        pre, suf, uni = inventory(inv, K, n_tail, tail_mass)
+        # Gewicht^alpha, dazu Laengengewicht exp(-lam * Glyphenzahl) (H5: kuerzere Teile bevorzugen)
+        W = lambda c: (list(c), [v**alpha * math.exp(-lam*len(TOK.findall(k))) for k, v in c.items()])
+        self.PRE = W(pre); self.SUF = W(suf); self.UNI = W(uni) if uni else None
         self.pset = set(pre); self.sset = set(suf)
         self._sp = {}
     def _fresh(self, plt):
@@ -71,7 +92,7 @@ class GenH4(genh.GenH):
         if self.UNI and r.random() < self.p['p_uni']: c = r.choices(*self.UNI, k=self.p['k_fit'])
         else: c = [a + b for a, b in zip(r.choices(*self.PRE, k=self.p['k_fit']), r.choices(*self.SUF, k=self.p['k_fit']))]
         # Anschlussregel wie D: Kandidaten nach Wortende(vorher) -> Wortanfang gewichtet
-        return r.choices(c, [basis.fitw(plt, TOK.findall(x)[0]) for x in c])[0]
+        return r.choices(c, [basis.fitw(plt, TOK.findall(x)[0], self.p['beta']) for x in c])[0]
     def _split(self, w):
         if w in self._sp: return self._sp[w]
         ts = TOK.findall(w); out = None

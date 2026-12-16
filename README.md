@@ -27,8 +27,9 @@ work. Author: Denis Reiss, with Claude (Anthropic) as analysis tool. Started Oct
   vocabulary is packed with one-glyph variants, not local copying; Voynich repeats locally *less*
   than 13 languages; the line-edge effect comes from rare word forms. Simple and homophonic word codes
   are ruled out by these metrics. The Naibbe cipher (re-implemented) has no local repetition and no
-  edge coupling, but its fixed affix tables reproduce the word-building rigidity that no generator of
-  ours reaches. → [study 12](studies/12-chunaev-copy-metrics/)
+  edge coupling, but its fixed affix tables reproduce the word-building rigidity; our generator H4
+  (variant echoes + vocabulary drift + those tables) matches rigidity and comes closest on Chunaev's and
+  Ou's measures, still missing hapax and edge coupling. → [study 12](studies/12-chunaev-copy-metrics/)
 - **No readable channel and no tested cipher family fits.** ~150 feature channels, historical
   ciphers alone and combined, vowel-less writing, per-scribe keys and a two-key nomenclator are
   excluded; no copy or sub-vocabulary generator reproduces the word-building rigidity (h2/h1 0.556).
@@ -62,7 +63,7 @@ tools/                  fetch_data.sh (third-party data), env.sh (paths)
 | [09](studies/09-herbal-plant-identification/) | Herbal plant identifications; drawing = recipe? | review + pre-registered test |
 | [10](studies/10-chol-doubling-and-root-feature/) | "chol chol" doubling; chol ↔ root | pre-registered |
 | [11](studies/11-ou-statistical-turing-test/) | Replication and critique of Ou (2026) | replication |
-| [12](studies/12-chunaev-copy-metrics/) | Generators versus Chunaev's copy metrics; Naibbe re-implementation; models H/H3 | re-implementation |
+| [12](studies/12-chunaev-copy-metrics/) | Generators versus Chunaev's copy metrics; Naibbe re-implementation; models H/H3/H4 | re-implementation |
 
 Study numbering starts at 02; the October 2026 survey (in `legacy/`) counts as 01.
 

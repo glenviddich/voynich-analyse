@@ -36,7 +36,6 @@ controls failed.
 | B4 | In running text o- is a joining phenomenon (depends on the previous word's ending) | joint 4.5 % deviance, p 0.0005, survives removal of line starts | established | [07](../studies/07-label-o-prefix/) |
 | B5 | chol-family words are rarer on herbal pages with an alien root | 5.87 vs 8.63 per 100 words, p 0.0028 | **provisional** — passed its final pre-registered test, but same pages as Oct. 2026 and AI coders only | [10](../studies/10-chol-doubling-and-root-feature/) |
 | B6 | Zodiac labels: 30 per sign; label drift across signs that the ring text does not share | ot- 50–80 % → 7–27 %; p 0.002 | established (descriptive) | [02](../studies/02-zodiac-ciphers-and-word-formation/) |
-| B7 | Q20 stars inside a paragraph prefer lines that begin like an entry (t-gallows); first positive word–image link, about layout, not content | gallows-initial 16.7 % (9/54) vs 4.4 %, p 0.0003; detection 100 %, false alarm 0.5 % | **preliminary** (pre-registered; star-to-line assignment from ZL, checked by eye only) | [13](../studies/13-stars-cosmology-rosettes/) |
 
 ## C. Negative results (hypotheses rejected with adequate power)
 
@@ -58,6 +57,7 @@ controls failed.
 | C14 | Simple and homophonic word codes (k = 1–16 homophones) | no k matches exact, edit and locality together | [12](../studies/12-chunaev-copy-metrics/) |
 | C15 | Q20 star ray count (7 vs 8) relates to the paragraph it marks | max MI 0.016, p 0.059 (detection 100 %); vocabulary p 0.76 but undecidable (control too weak) | [13](../studies/13-stars-cosmology-rosettes/) |
 | C16 | Cosmological diagrams / rosettes with the same picture type share more text (exploratory) | face vs other p 0.65; four types p 0.21; rosettes p ≥ 0.44 | [13](../studies/13-stars-cosmology-rosettes/) |
+| C17 | Q20 stars inside a paragraph mark entry-like (gallows-initial) lines | 16.7 % vs 4.4 % (p 0.0003) only under ZL's star-to-line assignment; most stars sit between lines; blind scan check 2/20 on-line stars, p 0.22 (weak power); hint at most | [13](../studies/13-stars-cosmology-rosettes/) (**not confirmed**) |
 | C15 | Naibbe cipher as published (re-implemented, Latin/Italian, 52/78 cards) | no local repetition (Δgain ≈ 0 vs 0.49), edge coupling 0.004 vs 0.143 bit, hapax 0.51 vs 0.70; 9-metric distance 17 | [12](../studies/12-chunaev-copy-metrics/) |
 
 ## D. Models

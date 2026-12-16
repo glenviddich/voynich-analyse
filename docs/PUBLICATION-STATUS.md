@@ -24,7 +24,7 @@ hold anything back. Draft manuscripts are not part of the repository.
 | Chunaev copy metrics — [study 12](../studies/12-chunaev-copy-metrics/) | Chunaev hints at the edit-mass issue qualitatively, does not quantify it; line-edge shuffle test not in the paper | shuffle control for edit mass and line edge | possible short note after full review |
 | Naibbe re-implementation — [study 12](../studies/12-chunaev-copy-metrics/) | Chunaev (surrogate counts) and Rozanova & Temerev (edge coupling, hapax) report parts of the failure | independent re-implementation with shuffle control; rigidity matched by the affix tables | possible forum contribution; author could be contacted |
 | Currier-B residual excess — [study 03](../studies/03-channel-search-and-generators/) | indirectly (Zhang & Sheng 2026: stronger neighbour coupling in B) | only model-relative | **not for publication**; at most one sentence as consistent with Zhang & Sheng |
-| Q20 stars mark entry starts — [study 13](../studies/13-stars-cosmology-rosettes/) | not found (Zandbergen, Pelling: descriptive only, "fake" stars on f111r) | pre-registered test with null and controls; ray count and dot not linked to text | internal until a blind star-to-line assignment confirms it; then possibly a forum note |
+| Q20 stars mark entry starts — [study 13](../studies/13-stars-cosmology-rosettes/) | not found (Zandbergen, Pelling: descriptive only) | not confirmed on the scans (most stars sit between lines; effect depends on the transliteration's assignment) | **not for publication** |
 | chol ↔ alien root — [study 10](../studies/10-chol-doubling-and-root-feature/) | not found | final pre-registered test passed | **provisional** until a human coder replicates the image coding |
 
 ## Citation

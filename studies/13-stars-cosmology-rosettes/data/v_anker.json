@@ -1,0 +1,2157 @@
+{
+ "gueltigkeit": {
+  "n": 141,
+  "gleich": 89,
+  "anteil": 0.6312056737588653,
+  "n_zwischen": 76
+ },
+ "mitte": {
+  "n": 48,
+  "zwischen": 20,
+  "eindeutig_gleich": 17,
+  "eindeutig_anders": 11
+ },
+ "sterne": [
+  {
+   "page": "f103v",
+   "zl": 0,
+   "bild": 3,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f103v",
+   "zl": 4,
+   "bild": 1,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f103v",
+   "zl": 8,
+   "bild": 8,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f103v",
+   "zl": 11,
+   "bild": 11,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f103v",
+   "zl": 13,
+   "bild": 13,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f103v",
+   "zl": 16,
+   "bild": 17,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f103v",
+   "zl": 19,
+   "bild": 18,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f103v",
+   "zl": 20,
+   "bild": 20,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 1
+  },
+  {
+   "page": "f103v",
+   "zl": 26,
+   "bild": 26,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f103v",
+   "zl": 29,
+   "bild": 29,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f103v",
+   "zl": 32,
+   "bild": 32,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f103v",
+   "zl": 36,
+   "bild": 35,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f103v",
+   "zl": 38,
+   "bild": 39,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f103v",
+   "zl": 42,
+   "bild": 42,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f104r",
+   "zl": 1,
+   "bild": 1,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f104r",
+   "zl": 4,
+   "bild": 4,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 5
+  },
+  {
+   "page": "f104r",
+   "zl": 9,
+   "bild": 9,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f104r",
+   "zl": 11,
+   "bild": 11,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f104r",
+   "zl": 15,
+   "bild": 15,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f104r",
+   "zl": 18,
+   "bild": 18,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f104r",
+   "zl": 21,
+   "bild": 21,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f104r",
+   "zl": 26,
+   "bild": 24,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f104r",
+   "zl": 29,
+   "bild": 31,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f104r",
+   "zl": 33,
+   "bild": 31,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f104r",
+   "zl": 35,
+   "bild": 37,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f104r",
+   "zl": 38,
+   "bild": 37,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f104r",
+   "zl": 42,
+   "bild": 42,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f104v",
+   "zl": 0,
+   "bild": 2,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 5
+  },
+  {
+   "page": "f104v",
+   "zl": 5,
+   "bild": 5,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f104v",
+   "zl": 7,
+   "bild": 7,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f104v",
+   "zl": 10,
+   "bild": 10,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f104v",
+   "zl": 14,
+   "bild": 14,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f104v",
+   "zl": 18,
+   "bild": 19,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f104v",
+   "zl": 21,
+   "bild": 20,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f104v",
+   "zl": 26,
+   "bild": 26,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f104v",
+   "zl": 28,
+   "bild": 28,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f104v",
+   "zl": 31,
+   "bild": 31,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f104v",
+   "zl": 34,
+   "bild": 34,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f104v",
+   "zl": 36,
+   "bild": 36,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f104v",
+   "zl": 40,
+   "bild": 39,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f105r",
+   "zl": 0,
+   "bild": 1,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 5
+  },
+  {
+   "page": "f105r",
+   "zl": 5,
+   "bild": 4,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 5
+  },
+  {
+   "page": "f105r",
+   "zl": 9,
+   "bild": 9,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f105r",
+   "zl": 13,
+   "bild": 13,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f105r",
+   "zl": 16,
+   "bild": 16,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f105r",
+   "zl": 23,
+   "bild": 24,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f105r",
+   "zl": 25,
+   "bild": 25,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f105r",
+   "zl": 27,
+   "bild": 27,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f105r",
+   "zl": 30,
+   "bild": 30,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f105r",
+   "zl": 33,
+   "bild": 34,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f105v",
+   "zl": 0,
+   "bild": 2,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 7
+  },
+  {
+   "page": "f105v",
+   "zl": 3,
+   "bild": 2,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f105v",
+   "zl": 7,
+   "bild": 5,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 7
+  },
+  {
+   "page": "f105v",
+   "zl": 12,
+   "bild": 13,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 5
+  },
+  {
+   "page": "f105v",
+   "zl": 17,
+   "bild": 18,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f105v",
+   "zl": 19,
+   "bild": 18,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f105v",
+   "zl": 22,
+   "bild": 22,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f105v",
+   "zl": 24,
+   "bild": 24,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f105v",
+   "zl": 28,
+   "bild": 27,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f105v",
+   "zl": 31,
+   "bild": 31,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f106r",
+   "zl": 0,
+   "bild": 1,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f106r",
+   "zl": 3,
+   "bild": 2,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f106r",
+   "zl": 7,
+   "bild": 7,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106r",
+   "zl": 9,
+   "bild": 9,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106r",
+   "zl": 12,
+   "bild": 12,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106r",
+   "zl": 14,
+   "bild": 14,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106r",
+   "zl": 17,
+   "bild": 17,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f106r",
+   "zl": 21,
+   "bild": 21,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106r",
+   "zl": 23,
+   "bild": 23,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106r",
+   "zl": 26,
+   "bild": 26,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f106r",
+   "zl": 31,
+   "bild": 31,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106r",
+   "zl": 33,
+   "bild": 32,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106r",
+   "zl": 35,
+   "bild": 35,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106r",
+   "zl": 37,
+   "bild": 37,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106r",
+   "zl": 41,
+   "bild": 41,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f106v",
+   "zl": 0,
+   "bild": 0,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f106v",
+   "zl": 4,
+   "bild": 4,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f106v",
+   "zl": 8,
+   "bild": 8,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106v",
+   "zl": 10,
+   "bild": 11,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f106v",
+   "zl": 14,
+   "bild": 13,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f106v",
+   "zl": 17,
+   "bild": 17,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106v",
+   "zl": 19,
+   "bild": 19,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106v",
+   "zl": 25,
+   "bild": 25,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106v",
+   "zl": 27,
+   "bild": 27,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106v",
+   "zl": 31,
+   "bild": 31,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106v",
+   "zl": 33,
+   "bild": 33,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f106v",
+   "zl": 36,
+   "bild": 37,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f106v",
+   "zl": 39,
+   "bild": 38,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f106v",
+   "zl": 41,
+   "bild": 42,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f107r",
+   "zl": 0,
+   "bild": 1,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107r",
+   "zl": 3,
+   "bild": 2,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107r",
+   "zl": 7,
+   "bild": 7,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f107r",
+   "zl": 12,
+   "bild": 11,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 5
+  },
+  {
+   "page": "f107r",
+   "zl": 15,
+   "bild": 15,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f107r",
+   "zl": 17,
+   "bild": 17,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107r",
+   "zl": 20,
+   "bild": 20,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107r",
+   "zl": 23,
+   "bild": 22,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107r",
+   "zl": 26,
+   "bild": 26,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107r",
+   "zl": 29,
+   "bild": 29,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107r",
+   "zl": 33,
+   "bild": 33,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f107r",
+   "zl": 37,
+   "bild": 37,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f107r",
+   "zl": 41,
+   "bild": 40,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107r",
+   "zl": 44,
+   "bild": 44,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107r",
+   "zl": 47,
+   "bild": 47,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107v",
+   "zl": 0,
+   "bild": 1,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f107v",
+   "zl": 4,
+   "bild": 4,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107v",
+   "zl": 7,
+   "bild": 7,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107v",
+   "zl": 10,
+   "bild": 10,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 5
+  },
+  {
+   "page": "f107v",
+   "zl": 15,
+   "bild": 16,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f107v",
+   "zl": 19,
+   "bild": 20,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107v",
+   "zl": 22,
+   "bild": 21,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107v",
+   "zl": 24,
+   "bild": 26,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f107v",
+   "zl": 28,
+   "bild": 28,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107v",
+   "zl": 31,
+   "bild": 32,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107v",
+   "zl": 34,
+   "bild": 33,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f107v",
+   "zl": 36,
+   "bild": 38,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f107v",
+   "zl": 40,
+   "bild": 38,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f107v",
+   "zl": 42,
+   "bild": 42,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f108r",
+   "zl": 0,
+   "bild": 1,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f108r",
+   "zl": 4,
+   "bild": 4,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f108r",
+   "zl": 7,
+   "bild": 7,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f108r",
+   "zl": 10,
+   "bild": 11,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f108r",
+   "zl": 13,
+   "bild": 13,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f108r",
+   "zl": 16,
+   "bild": 16,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f108r",
+   "zl": 20,
+   "bild": 21,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f108r",
+   "zl": 23,
+   "bild": 22,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f108r",
+   "zl": 28,
+   "bild": 28,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f108r",
+   "zl": 30,
+   "bild": 30,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f108r",
+   "zl": 34,
+   "bild": 34,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f108r",
+   "zl": 36,
+   "bild": 36,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f108r",
+   "zl": 38,
+   "bild": 39,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f108r",
+   "zl": 41,
+   "bild": 41,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f108r",
+   "zl": 44,
+   "bild": 44,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f108r",
+   "zl": 47,
+   "bild": 47,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f108v",
+   "zl": 0,
+   "bild": 0,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f108v",
+   "zl": 4,
+   "bild": 4,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f108v",
+   "zl": 6,
+   "bild": 6,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f108v",
+   "zl": 11,
+   "bild": 11,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f108v",
+   "zl": 14,
+   "bild": 14,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f108v",
+   "zl": 19,
+   "bild": 17,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 5
+  },
+  {
+   "page": "f108v",
+   "zl": 22,
+   "bild": 22,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f108v",
+   "zl": 25,
+   "bild": 26,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f108v",
+   "zl": 29,
+   "bild": 28,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 10
+  },
+  {
+   "page": "f108v",
+   "zl": 33,
+   "bild": 33,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f108v",
+   "zl": 36,
+   "bild": 36,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 7
+  },
+  {
+   "page": "f108v",
+   "zl": 39,
+   "bild": 39,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 10
+  },
+  {
+   "page": "f108v",
+   "zl": 42,
+   "bild": 42,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 13
+  },
+  {
+   "page": "f108v",
+   "zl": 45,
+   "bild": 45,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 16
+  },
+  {
+   "page": "f108v",
+   "zl": 47,
+   "bild": 47,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 18
+  },
+  {
+   "page": "f108v",
+   "zl": 49,
+   "bild": 49,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 20
+  },
+  {
+   "page": "f111r",
+   "zl": 0,
+   "bild": 2,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 5
+  },
+  {
+   "page": "f111r",
+   "zl": 5,
+   "bild": 3,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 5
+  },
+  {
+   "page": "f111r",
+   "zl": 7,
+   "bild": 7,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f111r",
+   "zl": 9,
+   "bild": 9,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f111r",
+   "zl": 12,
+   "bild": 12,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 7
+  },
+  {
+   "page": "f111r",
+   "zl": 16,
+   "bild": 16,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 11
+  },
+  {
+   "page": "f111r",
+   "zl": 19,
+   "bild": 19,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 14
+  },
+  {
+   "page": "f111r",
+   "zl": 22,
+   "bild": 22,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 13
+  },
+  {
+   "page": "f111r",
+   "zl": 25,
+   "bild": 26,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 10
+  },
+  {
+   "page": "f111r",
+   "zl": 28,
+   "bild": 28,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 7
+  },
+  {
+   "page": "f111r",
+   "zl": 31,
+   "bild": 31,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f111r",
+   "zl": 33,
+   "bild": 33,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f111r",
+   "zl": 35,
+   "bild": 35,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 8
+  },
+  {
+   "page": "f111r",
+   "zl": 38,
+   "bild": 38,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f111r",
+   "zl": 43,
+   "bild": 44,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f111r",
+   "zl": 47,
+   "bild": 46,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f111r",
+   "zl": 50,
+   "bild": 51,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f111v",
+   "zl": 0,
+   "bild": 3,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 25
+  },
+  {
+   "page": "f111v",
+   "zl": 3,
+   "bild": 2,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f111v",
+   "zl": 5,
+   "bild": 4,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 5
+  },
+  {
+   "page": "f111v",
+   "zl": 7,
+   "bild": 6,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 7
+  },
+  {
+   "page": "f111v",
+   "zl": 10,
+   "bild": 8,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 10
+  },
+  {
+   "page": "f111v",
+   "zl": 12,
+   "bild": 11,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 12
+  },
+  {
+   "page": "f111v",
+   "zl": 15,
+   "bild": 16,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 10
+  },
+  {
+   "page": "f111v",
+   "zl": 17,
+   "bild": 18,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 8
+  },
+  {
+   "page": "f111v",
+   "zl": 20,
+   "bild": 21,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 5
+  },
+  {
+   "page": "f111v",
+   "zl": 23,
+   "bild": 23,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f111v",
+   "zl": 25,
+   "bild": 26,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f111v",
+   "zl": 28,
+   "bild": 29,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f111v",
+   "zl": 30,
+   "bild": 29,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f111v",
+   "zl": 31,
+   "bild": 31,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 1
+  },
+  {
+   "page": "f111v",
+   "zl": 33,
+   "bild": 33,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f111v",
+   "zl": 36,
+   "bild": 36,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f111v",
+   "zl": 39,
+   "bild": 39,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f111v",
+   "zl": 44,
+   "bild": 44,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f111v",
+   "zl": 47,
+   "bild": 47,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113r",
+   "zl": 0,
+   "bild": 1,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113r",
+   "zl": 3,
+   "bild": 2,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113r",
+   "zl": 7,
+   "bild": 7,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f113r",
+   "zl": 9,
+   "bild": 9,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113r",
+   "zl": 12,
+   "bild": 12,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113r",
+   "zl": 15,
+   "bild": 14,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113r",
+   "zl": 19,
+   "bild": 18,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f113r",
+   "zl": 22,
+   "bild": 22,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113r",
+   "zl": 26,
+   "bild": 26,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113r",
+   "zl": 29,
+   "bild": 29,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113r",
+   "zl": 33,
+   "bild": 33,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113r",
+   "zl": 36,
+   "bild": 37,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f113r",
+   "zl": 38,
+   "bild": 37,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f113r",
+   "zl": 41,
+   "bild": 41,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113r",
+   "zl": 44,
+   "bild": 44,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113r",
+   "zl": 47,
+   "bild": 47,
+   "zwischen": true,
+   "par_start": false,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113v",
+   "zl": 0,
+   "bild": 0,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113v",
+   "zl": 3,
+   "bild": 3,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113v",
+   "zl": 6,
+   "bild": 6,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113v",
+   "zl": 9,
+   "bild": 9,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113v",
+   "zl": 12,
+   "bild": 12,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113v",
+   "zl": 17,
+   "bild": 17,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113v",
+   "zl": 20,
+   "bild": 20,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113v",
+   "zl": 24,
+   "bild": 24,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113v",
+   "zl": 27,
+   "bild": 27,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113v",
+   "zl": 32,
+   "bild": 32,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f113v",
+   "zl": 35,
+   "bild": 35,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f113v",
+   "zl": 37,
+   "bild": 37,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f113v",
+   "zl": 41,
+   "bild": 40,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f113v",
+   "zl": 44,
+   "bild": 44,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f113v",
+   "zl": 46,
+   "bild": 46,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f114v",
+   "zl": 0,
+   "bild": 0,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 5
+  },
+  {
+   "page": "f114v",
+   "zl": 5,
+   "bild": 4,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f114v",
+   "zl": 7,
+   "bild": 8,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f114v",
+   "zl": 10,
+   "bild": 9,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f114v",
+   "zl": 13,
+   "bild": 13,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f114v",
+   "zl": 17,
+   "bild": 17,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f114v",
+   "zl": 19,
+   "bild": 19,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f114v",
+   "zl": 22,
+   "bild": 23,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f114v",
+   "zl": 25,
+   "bild": 24,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f114v",
+   "zl": 28,
+   "bild": 29,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f114v",
+   "zl": 32,
+   "bild": 32,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f114v",
+   "zl": 35,
+   "bild": 35,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115r",
+   "zl": 0,
+   "bild": 1,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115r",
+   "zl": 3,
+   "bild": 2,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115r",
+   "zl": 7,
+   "bild": 6,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f115r",
+   "zl": 9,
+   "bild": 10,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f115r",
+   "zl": 12,
+   "bild": 12,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115r",
+   "zl": 18,
+   "bild": 17,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115r",
+   "zl": 21,
+   "bild": 22,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115r",
+   "zl": 25,
+   "bild": 25,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115r",
+   "zl": 28,
+   "bild": 28,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115r",
+   "zl": 34,
+   "bild": 34,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f115r",
+   "zl": 36,
+   "bild": 36,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f115r",
+   "zl": 39,
+   "bild": 38,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f115r",
+   "zl": 41,
+   "bild": 42,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f115v",
+   "zl": 0,
+   "bild": 0,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 5
+  },
+  {
+   "page": "f115v",
+   "zl": 5,
+   "bild": 5,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f115v",
+   "zl": 7,
+   "bild": 7,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f115v",
+   "zl": 10,
+   "bild": 9,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f115v",
+   "zl": 12,
+   "bild": 13,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 2
+  },
+  {
+   "page": "f115v",
+   "zl": 17,
+   "bild": 17,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115v",
+   "zl": 20,
+   "bild": 20,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115v",
+   "zl": 23,
+   "bild": 23,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115v",
+   "zl": 27,
+   "bild": 27,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115v",
+   "zl": 30,
+   "bild": 30,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115v",
+   "zl": 33,
+   "bild": 34,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115v",
+   "zl": 36,
+   "bild": 35,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f115v",
+   "zl": 40,
+   "bild": 41,
+   "zwischen": true,
+   "par_start": true,
+   "anker_abstand": 4
+  },
+  {
+   "page": "f116r",
+   "zl": 0,
+   "bild": 1,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f116r",
+   "zl": 3,
+   "bild": 4,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f116r",
+   "zl": 6,
+   "bild": 5,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f116r",
+   "zl": 9,
+   "bild": 8,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f116r",
+   "zl": 12,
+   "bild": 11,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f116r",
+   "zl": 14,
+   "bild": 13,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f116r",
+   "zl": 17,
+   "bild": 18,
+   "zwischen": false,
+   "par_start": true,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f116r",
+   "zl": 20,
+   "bild": 19,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 3
+  },
+  {
+   "page": "f116r",
+   "zl": 23,
+   "bild": 22,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 6
+  },
+  {
+   "page": "f116r",
+   "zl": 26,
+   "bild": 24,
+   "zwischen": false,
+   "par_start": false,
+   "anker_abstand": 9
+  }
+ ],
+ "seiten": [
+  "f103v",
+  "f104r",
+  "f104v",
+  "f105r",
+  "f105v",
+  "f106r",
+  "f106v",
+  "f107r",
+  "f107v",
+  "f108r",
+  "f108v",
+  "f111r",
+  "f111v",
+  "f113r",
+  "f113v",
+  "f114v",
+  "f115r",
+  "f115v",
+  "f116r"
+ ]
+}

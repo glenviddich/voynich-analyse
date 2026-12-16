@@ -20,11 +20,11 @@ work. Author: Denis Reiss, with Claude (Anthropic) as analysis tool. Started Oct
   labels do not distinguish jars from plant parts, do not recur in their paragraph and carry no trace
   of the plant-part type (detection power > 90 %). The o-prefix is label-specific. →
   [studies 06–08](studies/06-labels-versus-images/)
-- **Stars in the "recipes" quire know where entries begin, but say nothing about content.** A star
-  placed inside a paragraph sits at a line that starts like an entry (t-gallows) four times as often as
-  chance (16.7 % vs 4.4 %, p 0.0003, pre-registered; preliminary because the star-to-line assignment
-  comes from ZL). Star ray count and red dot are not linked to the text, and cosmological diagrams and
-  rosettes show no picture-type-to-text link. → [study 13](studies/13-stars-cosmology-rosettes/)
+- **No word–image link in the stars, cosmological diagrams or rosettes.** Star ray count and red dot are
+  unrelated to the text, and so are the diagram and rosette picture types. An apparent link between
+  mid-paragraph stars and entry-like lines (p 0.0003) did not survive a blind check on the scans: most
+  stars sit between two lines, and the effect depends on the transliteration's assignment.
+  → [study 13](studies/13-stars-cosmology-rosettes/)
 - **Ou's "Statistical Turing Test" (2026) replicates exactly but rests on construction errors**: its
   Zipf anomaly is an estimation artefact and the Currier metric is inert; corrected, an existing
   model passes all 8 metrics. Our own generators reach 5/8 once new words follow the length blueprint
@@ -70,7 +70,7 @@ tools/                  fetch_data.sh (third-party data), env.sh (paths)
 | [10](studies/10-chol-doubling-and-root-feature/) | "chol chol" doubling; chol ↔ root | pre-registered |
 | [11](studies/11-ou-statistical-turing-test/) | Replication and critique of Ou (2026) | replication |
 | [12](studies/12-chunaev-copy-metrics/) | Generators versus Chunaev's copy metrics; Naibbe re-implementation; models H/H3/H4/H5 | re-implementation |
-| [13](studies/13-stars-cosmology-rosettes/) | Words versus images II: Q20 stars (placement, ray count), cosmological diagrams, rosettes | pre-registered |
+| [13](studies/13-stars-cosmology-rosettes/) | Words versus images II: Q20 stars (placement, ray count), cosmological diagrams, rosettes; blind star-to-line check | pre-registered |
 
 Study numbering starts at 02; the October 2026 survey (in `legacy/`) counts as 01.
 

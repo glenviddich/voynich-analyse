@@ -1,5 +1,7 @@
 # Wort-Bild-Test II: Sterne (Q20), Kosmologie, Rosetten – Ergebnis
 
+> **Nachtrag 16.12.2026:** A1 wurde am Scan nachgeprüft (`ERGEBNIS2_ZUORDNUNG.md`) und ist **nicht bestätigt**. Die meisten Sterne sitzen zwischen zwei Zeilen, die Zuordnung zur Galgenzeile stammt aus der Umschrift. Das „ja“ unten gilt nur unter der ZL-Zuordnung.
+
 Gerechnet 16.12.2026 nach dem vorher eingefrorenen Plan `PLAN.md` (SHA-256 in `daten/plan.sha256`). Text ZL 3b, Seed 20261216. Skripte `skripte/`, Zahlen `daten/*.json`.
 
 ## Kurzfassung

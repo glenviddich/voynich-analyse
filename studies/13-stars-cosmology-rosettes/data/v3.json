@@ -1,0 +1,94 @@
+{
+ "eichung": {
+  "n": 46,
+  "kodierer_galgen": 40,
+  "zl_galgen": 42,
+  "uebereinstimmung": 0.9130434782608695,
+  "lage": {
+   "auf": 12,
+   "zwischen": 34,
+   "unklar": 2
+  }
+ },
+ "v3a": {
+  "n_auf": 20,
+  "galgen": 2,
+  "anteil": 0.1,
+  "basis": 0.0443,
+  "p_einseitig": 0.22137378375784109
+ },
+ "v3a_zl_auf": {
+  "zl_galgen": 2,
+  "uebereinstimmung": 1.0
+ },
+ "v3b": {
+  "n_zwischen": 27,
+  "unten_galgen": 5,
+  "oben_galgen": 6,
+  "zl_galgen": 6
+ },
+ "mitte_lage": {
+  "auf": 20,
+  "zwischen": 27,
+  "unklar": 1
+ },
+ "mitte_zl_galgen_alle": 8,
+ "zl_galgen_faelle": [
+  {
+   "page": "f111v",
+   "n": 18,
+   "lage": "zwischen",
+   "gu": "ja",
+   "go": "nein"
+  },
+  {
+   "page": "f113r",
+   "n": 48,
+   "lage": "zwischen",
+   "gu": "nein",
+   "go": "ja"
+  },
+  {
+   "page": "f107r",
+   "n": 16,
+   "lage": "auf",
+   "gu": "ja",
+   "go": "nein"
+  },
+  {
+   "page": "f111v",
+   "n": 32,
+   "lage": "zwischen",
+   "gu": "ja",
+   "go": "ja"
+  },
+  {
+   "page": "f108v",
+   "n": 34,
+   "lage": "zwischen",
+   "gu": "nein",
+   "go": "ja"
+  },
+  {
+   "page": "f111r",
+   "n": 34,
+   "lage": "auf",
+   "gu": "ja",
+   "go": "nein"
+  },
+  {
+   "page": "f108r",
+   "n": 11,
+   "lage": "zwischen",
+   "gu": "ja",
+   "go": "ja"
+  },
+  {
+   "page": "f103v",
+   "n": 21,
+   "lage": "zwischen",
+   "gu": "ja",
+   "go": "ja"
+  }
+ ]
+}

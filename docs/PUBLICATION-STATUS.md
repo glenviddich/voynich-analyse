@@ -25,6 +25,7 @@ hold anything back. Draft manuscripts are not part of the repository.
 | Naibbe re-implementation — [study 12](../studies/12-chunaev-copy-metrics/) | Chunaev (surrogate counts) and Rozanova & Temerev (edge coupling, hapax) report parts of the failure | independent re-implementation with shuffle control; rigidity matched by the affix tables | possible forum contribution; author could be contacted |
 | Currier-B residual excess — [study 03](../studies/03-channel-search-and-generators/) | indirectly (Zhang & Sheng 2026: stronger neighbour coupling in B) | only model-relative | **not for publication**; at most one sentence as consistent with Zhang & Sheng |
 | Q20 stars mark entry starts — [study 13](../studies/13-stars-cosmology-rosettes/) | not found (Zandbergen, Pelling: descriptive only) | not confirmed on the scans (most stars sit between lines; effect depends on the transliteration's assignment) | **not for publication** |
+| No recurring topics (word-pair memory) — [study 14](../studies/14-recurring-topics-and-hidden-structure/) | not found in this form (web search 22 Dec 2026); Zhang & Sheng 2026 test pairs within a line | form-controlled null across distant pages, cipher calibration | preliminary; possible short note after a literature check |
 | chol ↔ alien root — [study 10](../studies/10-chol-doubling-and-root-feature/) | not found | final pre-registered test passed | **provisional** until a human coder replicates the image coding |
 
 ## Citation

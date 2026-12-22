@@ -1,0 +1,4 @@
+neue Zeilen 115
+Erstwort Haende 1-3 {'V1': 0.99, 'V2': 0.95, 'V3': 0.86, 'anteil_anfang': 0.72, 'anteil_innen': 0.08, 'bilanz': 1.0, 'bilanz_nackt': 0.3} V1+V3 0.86 Bilanz 90%: 0.69..1.36
+Gegenprobe zweites Wort {'V1': 0.0, 'V2': 0.16, 'V3': 0.0, 'anteil_anfang': 0.08, 'anteil_innen': 0.08, 'bilanz': 1.42, 'bilanz_nackt': 1.43} V1+V3 0.00 Bilanz 90%: 1.12..1.68
+Gegenprobe drittes Wort {'V1': 0.0, 'V2': 0.16, 'V3': 0.0, 'anteil_anfang': 0.09, 'anteil_innen': 0.08, 'bilanz': 1.18, 'bilanz_nackt': 1.17} V1+V3 0.00 Bilanz 90%: 0.94..1.49

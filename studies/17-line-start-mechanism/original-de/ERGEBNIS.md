@@ -33,6 +33,8 @@ Die am Zeilenanfang fehlenden ch/sh-Wörter tauchen also etwa in gleicher Zahl m
 Auffällig bei Hand 1: „che…“ kommt am Zeilenanfang fast nie nackt vor, „cho…“ dagegen schon.
 Nach einer Zeichnung mitten in der Zeile tritt der Effekt nur schwach auf (Hand 1: 23 %). Er gehört also überwiegend zum echten Zeilenanfang.
 
+**Nachtrag:** Der Kern (y/d vor ch/sh, Bilanz) ist inzwischen an 115 unbenutzten Zeilen bestätigt, siehe `ERGEBNIS2_FRISCH.md`.
+
 ## 3 Was das heißt
 - Das spricht für eine **Schreibregel am Zeilenanfang**: das gewöhnliche Wort, davor je nach Wortanfang ein bestimmtes Zeichen. Es spricht dagegen, dass am Zeilenanfang ein eigener Wortschatz steht.
 - **Praktisch:** Wer Voynich-Wörter zählt oder entschlüsseln will, sollte ych…, dch…, ysh…, dsh… am Zeilenanfang als ch…/sh… behandeln oder Zeilenanfänge weglassen.

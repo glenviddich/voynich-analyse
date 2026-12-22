@@ -46,6 +46,21 @@ So the *ch/sh* words missing at line start reappear in roughly equal number behi
 short). The stripped remainders match ordinary *ch/sh* words in hand 1 (p 0.21) but differ in mix in hands 2 and 3
 (p 0.002, < 0.001). After a drawing gap inside a line the effect is weak (hand 1: 23 %).
 
+## Confirmation on unused lines (pre-registered)
+
+Plan: [`original-de/PLAN2_FRISCH.md`](original-de/PLAN2_FRISCH.md). 115 continuation lines by hand 4, hand 5 and f115r (hand
+unassigned) were not used when the pattern was found.
+
+| | New lines | Hand 4 | Hand 5 | f115r | Second word (control) |
+|---|---|---|---|---|---|
+| *ch/sh* words with a glyph in front, line start | **65 %** (30/46) | 67 % | 53 % | 74 % | 7 % |
+| same, interior | 7 % | 7 % | 9 % | 5 % | 7 % |
+| glyph is *y* or *d* | 77 % | 63 % | 63 % | 93 % | – |
+| all *ch/sh* words, start / interior | 1.20 | 1.05 | 0.91 | 1.80 | 1.43 |
+
+All three predictions hold for the pooled lines (p 0.0002; IT2a gives the same verdicts), and for hands 4 and 5 separately.
+The balance fails on f115r alone. The sample is small, so the balance is coarse. The *s* before *o/a* pattern was not tested.
+
 **Reading.** This favours a spelling rule at the line start over a separate line-start vocabulary. It does not show what the glyph means.
 
 ## Prior work
@@ -57,7 +72,7 @@ three hands were not found in a non-exhaustive web search.
 
 ## Caveats
 
-- The exploratory rule was found on the lines it describes; few untouched line starts remain.
+- The rule was found on hands 1–3; the confirmation lines had entered study 04's overall share, though not separately.
 - Some table entries are ambiguous (*ol* may be *o+l* or an ordinary word); the *ch/sh* counts do not depend on them.
 - Influence of the preceding line end on the choice of glyph was not tested.
 
@@ -68,5 +83,6 @@ three hands were not found in a non-exhaustive web search.
 python3 kontrolle.py ../data/kontrolle.json 12 && python3 eichung.py ../data/kontrolle.json   # about 20 min on 4 cores
 python3 haupt.py ../data/haupt.json; KS_ZL=$KS_IT python3 haupt.py ../data/haupt_it2a.json
 python3 rest.py; python3 regel.py ../data/regel.json; python3 bank.py; python3 rest_bank.py; python3 rest_was.py
+python3 frisch.py eich; python3 frisch.py echt; KS_ZL=$KS_IT python3 frisch.py echt
 ```
 `data/plan.sha256` refers to the scripts before path adaptation for this repository.

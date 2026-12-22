@@ -56,6 +56,8 @@ be excluded.
 - Turenne (2026), arXiv 2609.20835 [preprint]: "pastiche hypothesis", LLM-based image matching
   (uncalibrated).
 - Touwaide (2015), *L'Erbario Voynich*; Tucker & Janick (2018/2019): herbal identifications (study 09).
+- Knowles, "Matching Plant Images Internally", voynich.ninja thread 4067 (about 108 pairs), with Stolfi's
+  2025 remarks on market specimens in the same thread (study 15).
 
 ## Not evidence
 

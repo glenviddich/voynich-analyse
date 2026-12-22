@@ -1,0 +1,16 @@
+== neu kodierte Bilder 279
+V1 Blatt 14 Treffer [('234a', 'all/321.jpg'), ('297a', 'all/312.jpg')]
+V2 Blatt 82 Treffer [('100a', 'all/292.jpg'), ('265b', 'im/Sl_090v.jpg')]
+V3 Blatt 49 Treffer [('37a', 'im/Sl_067r.jpg'), ('323a', 'all/360.jpg')]
+V4 Blatt 12 Treffer [('79a', 'all/387.jpg')]
+V5 Blatt 21 Treffer []
+V6 Blatt 14 Treffer [('62a', 'all/285.jpg')]
+V7 Blatt 24 Treffer [('315a', 'all/009.jpg')]
+V8 Blatt 42 Treffer []
+V9 Blatt 1 Treffer []
+V10 Blatt 45 Treffer []
+Pflanzen mit Treffer 6 Zufall 5.9 p 0.6513 | Bildtreffer 9 Zufall 15.31 p 0.9413
+== alt kodierte Bilder 248
+Pflanzen mit Treffer 6 Zufall 5.5 p 0.5073 | Bildtreffer 20 Zufall 16.2 p 0.2546
+== zusammen kodierte Bilder 527
+Pflanzen mit Treffer 8 Zufall 7.5 p 0.5192 | Bildtreffer 29 Zufall 31.52 p 0.6402

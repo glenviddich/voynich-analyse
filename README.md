@@ -36,6 +36,9 @@ work. Author: Denis Reiss, with Claude (Anthropic) as analysis tool. Started Oct
   edge coupling, but its fixed affix tables reproduce the word-building rigidity; our generators H4/H5
   (variant echoes + vocabulary drift + those tables, H5 with a tail of rare parts) match rigidity; H5 is
   our closest model overall (9-metric distance 5.6, 4/8 on Ou's bench), still short on hapax and line end. → [study 12](studies/12-chunaev-copy-metrics/)
+- **No recurring topics.** Words that share a page do not share distant pages again (1.005×, p 0.20), unlike all 14
+  plain-text controls; word codes would show it, ciphers that re-bundle letters would not.
+  → [study 14](studies/14-recurring-topics-and-hidden-structure/)
 - **No readable channel and no tested cipher family fits.** ~150 feature channels, historical
   ciphers alone and combined, vowel-less writing, per-scribe keys and a two-key nomenclator are
   excluded; no copy or sub-vocabulary generator reproduces the word-building rigidity (h2/h1 0.556).
@@ -71,6 +74,7 @@ tools/                  fetch_data.sh (third-party data), env.sh (paths)
 | [11](studies/11-ou-statistical-turing-test/) | Replication and critique of Ou (2026) | replication |
 | [12](studies/12-chunaev-copy-metrics/) | Generators versus Chunaev's copy metrics; Naibbe re-implementation; models H/H3/H4/H5 | re-implementation |
 | [13](studies/13-stars-cosmology-rosettes/) | Words versus images II: Q20 stars (placement, ray count), cosmological diagrams, rosettes; blind star-to-line check | pre-registered |
+| [14](studies/14-recurring-topics-and-hidden-structure/) | Recurring topics, glyph variants, line quotas, alphabetical order, degree tables | pre-registered |
 
 Study numbering starts at 02; the October 2026 survey (in `legacy/`) counts as 01.
 

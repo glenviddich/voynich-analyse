@@ -37,13 +37,16 @@ work. Author: Denis Reiss, with Claude (Anthropic) as analysis tool. Started Oct
   (variant echoes + vocabulary drift + those tables, H5 with a tail of rare parts) match rigidity; H5 is
   our closest model overall (9-metric distance 5.6, 4/8 on Ou's bench), still short on hapax and line end. → [study 12](studies/12-chunaev-copy-metrics/)
 - **No recurring topics.** Words that share a page do not share distant pages again (1.005×, p 0.20), unlike all 14
-  plain-text controls; word codes would show it. A second test sees through Naibbe-type ciphers (14/14
+  plain-text controls; word codes would show it, but real recipe books often would not (4/8, see study 16). A second test sees through Naibbe-type ciphers (14/14
   detected) and finds no comparable trace in the Voynich (C 1.10 vs 1.24–1.94).
   → [study 14](studies/14-recurring-topics-and-hidden-structure/)
 - **Swapping plant parts back does not yield real plants, and two Lombard herbals match no better than chance.** Coarse shapes
   cannot solve the puzzle even for real plants; leaf and root stay together where a plant is drawn twice. Against the complete
   Casanatense 459 and Sloane 4016, 8 of 10 plants find a match, 7.5 by chance (p 0.52).
   → [study 15](studies/15-composite-plants-and-herbals/)
+- **Line starts are unusual, line ends mostly are not.** Against about 135 texts with the scribe's own line breaks, the line-start
+  effect exceeds every one; the line-end effect of hands 1 and 2 is in the normal range. Real recipe books and lists, plain,
+  abbreviated or enciphered in the tested ways, would have been noticed. → [study 16](studies/16-real-manuscript-baselines/)
 - **No readable channel and no tested cipher family fits.** ~150 feature channels, historical
   ciphers alone and combined, vowel-less writing, per-scribe keys and a two-key nomenclator are
   excluded; no copy or sub-vocabulary generator reproduces the word-building rigidity (h2/h1 0.556).
@@ -81,6 +84,8 @@ tools/                  fetch_data.sh (third-party data), env.sh (paths)
 | [13](studies/13-stars-cosmology-rosettes/) | Words versus images II: Q20 stars (placement, ray count), cosmological diagrams, rosettes; blind star-to-line check | pre-registered |
 | [14](studies/14-recurring-topics-and-hidden-structure/) | Recurring topics, glyph variants, line quotas, alphabetical order, degree tables | pre-registered |
 | [15](studies/15-composite-plants-and-herbals/) | Composite plants: swapping parts back; doubly drawn plants versus two herbals (c. 1400–1440) | pre-registered |
+| [16](studies/16-real-manuscript-baselines/) | Real manuscripts as baseline: recipe books and lists, line edges, line-final *m*, paragraph formulas | exploration + pre-registered tests |
+| [17](studies/17-line-start-mechanism/) | Does one extra glyph explain the line start? Addition, selection and substitution compared | pre-registered + exploration |
 
 Study numbering starts at 02; the October 2026 survey (in `legacy/`) counts as 01.
 

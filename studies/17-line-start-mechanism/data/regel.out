@@ -1,0 +1,49 @@
+HAND 1 {'n': 1244, 'gewinn': {'N': 0, 'NA': 929, 'S': 417, 'SA': 1132, 'SAR': 1216, 'K': 1242, 'KS': 1349}, 'K_SAR': [-92, 140], 'KS_K': [64, 147], 'KS_SAR': [9, 254], 'passt_K': {'g12': np.float64(0.85), 'laenge': np.float64(0.93), 'neu': np.float64(0.94)}, 'passt_KS': {'g12': np.float64(1.0), 'laenge': np.float64(0.88), 'neu': np.float64(0.97)}}
+    ch {'innen': 0.208, 'bilanz': 0.158, 'zusatz': 0.9, 'welche': {'y': 0.37, 'd': 0.25, 'o': 0.11, 's': 0.07}}
+    o {'innen': 0.166, 'bilanz': 0.215, 'zusatz': 0.67, 'welche': {'ch': 0.19, 's': 0.16, 'sh': 0.1, 't': 0.07}}
+    d {'innen': 0.143, 'bilanz': 0.132, 'zusatz': 0.15, 'welche': {'y': 0.08, 'o': 0.05}}
+    q {'innen': 0.098, 'bilanz': 0.145, 'zusatz': 0.01, 'welche': {}}
+    sh {'innen': 0.09, 'bilanz': 0.094, 'zusatz': 0.44, 'welche': {'d': 0.2, 'y': 0.13, 'o': 0.06}}
+    y {'innen': 0.049, 'bilanz': 0.036, 'zusatz': 0.2, 'welche': {'o': 0.17}}
+    s {'innen': 0.045, 'bilanz': 0.015, 'zusatz': 0.23, 'welche': {'o': 0.14, 'y': 0.09}}
+    k {'innen': 0.045, 'bilanz': 0.058, 'zusatz': 0.94, 'welche': {'o': 0.5, 'y': 0.42}}
+    cth {'innen': 0.042, 'bilanz': 0.007, 'zusatz': 0.64, 'welche': {'o': 0.29, 'sh': 0.23, 'y': 0.12}}
+    t {'innen': 0.023, 'bilanz': 0.07, 'zusatz': 0.69, 'welche': {'o': 0.4, 'y': 0.29}}
+    a {'innen': 0.019, 'bilanz': 0.036, 'zusatz': 1.0, 'welche': {'s': 0.44, 'o': 0.26, 't': 0.11, 'd': 0.11}}
+    ckh {'innen': 0.012, 'bilanz': 0.002, 'zusatz': 1.0, 'welche': {'o': 0.66, 'y': 0.34}}
+    r {'innen': 0.011, 'bilanz': 0.009, 'zusatz': 1.0, 'welche': {'o': 1.0}}
+    l {'innen': 0.011, 'bilanz': 0.012, 'zusatz': 0.78, 'welche': {'o': 0.71, 'a': 0.06}}
+    aus K {'n': 1244, 'gewinn': {'N': 0, 'NA': 1166, 'S': 323, 'SA': 1297, 'SAR': 1296, 'K': 1586, 'KS': 1526}, 'K_SAR': [205, 374], 'KS_K': [-113, -22], 'KS_SAR': [136, 311]}
+    aus KS {'n': 1244, 'gewinn': {'N': 0, 'NA': 1133, 'S': 402, 'SA': 1294, 'SAR': 1313, 'K': 1553, 'KS': 1659}, 'K_SAR': [142, 342], 'KS_K': [61, 148], 'KS_SAR': [237, 466]}
+    aus SA {'n': 1244, 'gewinn': {'N': 0, 'NA': 1632, 'S': 395, 'SA': 1869, 'SAR': 1866, 'K': 1520, 'KS': 1635}, 'K_SAR': [-419, -272], 'KS_K': [65, 161], 'KS_SAR': [-308, -163]}
+HAND 2 {'n': 1067, 'gewinn': {'N': 0, 'NA': 940, 'S': 827, 'SA': 1317, 'SAR': 1328, 'K': 1458, 'KS': 1490}, 'K_SAR': [10, 243], 'KS_K': [-18, 97], 'KS_SAR': [48, 276], 'passt_K': {'g12': np.float64(1.0), 'laenge': np.float64(0.8), 'neu': np.float64(0.96)}, 'passt_KS': {'g12': np.float64(1.02), 'laenge': np.float64(1.01), 'neu': np.float64(1.0)}}
+    o {'innen': 0.241, 'bilanz': 0.164, 'zusatz': 0.8, 'welche': {'s': 0.36, 'q': 0.13, 't': 0.1, 'l': 0.05}}
+    q {'innen': 0.204, 'bilanz': 0.187, 'zusatz': 0.01, 'welche': {}}
+    ch {'innen': 0.146, 'bilanz': 0.11, 'zusatz': 0.83, 'welche': {'d': 0.27, 't': 0.22, 'y': 0.19, 'l': 0.08}}
+    sh {'innen': 0.106, 'bilanz': 0.104, 'zusatz': 0.79, 'welche': {'d': 0.34, 'y': 0.19, 'l': 0.08, 's': 0.07}}
+    d {'innen': 0.075, 'bilanz': 0.035, 'zusatz': 0.24, 'welche': {'o': 0.17, 'y': 0.04}}
+    a {'innen': 0.049, 'bilanz': 0.131, 'zusatz': 1.0, 'welche': {'d': 0.5, 's': 0.28, 't': 0.09, 'p': 0.04}}
+    y {'innen': 0.038, 'bilanz': 0.06, 'zusatz': 0.07, 'welche': {}}
+    l {'innen': 0.037, 'bilanz': 0.033, 'zusatz': 0.59, 'welche': {'o': 0.53, 'd': 0.04}}
+    k {'innen': 0.029, 'bilanz': 0.027, 'zusatz': 0.94, 'welche': {'y': 0.59, 'o': 0.33}}
+    s {'innen': 0.024, 'bilanz': 0.054, 'zusatz': 0.02, 'welche': {}}
+    t {'innen': 0.018, 'bilanz': 0.048, 'zusatz': 0.62, 'welche': {'y': 0.45, 'o': 0.18}}
+    r {'innen': 0.014, 'bilanz': 0.007, 'zusatz': 0.74, 'welche': {'o': 0.48, 'a': 0.26}}
+    aus K {'n': 1067, 'gewinn': {'N': 0, 'NA': 1444, 'S': 691, 'SA': 1645, 'SAR': 1647, 'K': 2034, 'KS': 1989}, 'K_SAR': [293, 467], 'KS_K': [-83, -14], 'KS_SAR': [248, 426]}
+    aus KS {'n': 1067, 'gewinn': {'N': 0, 'NA': 1162, 'S': 784, 'SA': 1507, 'SAR': 1504, 'K': 1738, 'KS': 1789}, 'K_SAR': [135, 337], 'KS_K': [0, 101], 'KS_SAR': [194, 375]}
+    aus SA {'n': 1067, 'gewinn': {'N': 0, 'NA': 1777, 'S': 863, 'SA': 2251, 'SAR': 2248, 'K': 1750, 'KS': 1917}, 'K_SAR': [-630, -392], 'KS_K': [93, 238], 'KS_SAR': [-454, -213]}
+HAND 3 {'n': 885, 'gewinn': {'N': 0, 'NA': 1806, 'S': 1508, 'SA': 2393, 'SAR': 2407, 'K': 2355, 'KS': 2564}, 'K_SAR': [-284, 165], 'KS_K': [119, 301], 'KS_SAR': [-44, 354], 'passt_K': {'g12': np.float64(0.86), 'laenge': np.float64(-0.38), 'neu': np.float64(0.87)}, 'passt_KS': {'g12': np.float64(1.02), 'laenge': np.float64(0.68), 'neu': np.float64(0.99)}}
+    o {'innen': 0.246, 'bilanz': 0.142, 'zusatz': 0.5, 'welche': {'s': 0.2, 't': 0.09, 'q': 0.07, 'sh': 0.06}}
+    q {'innen': 0.193, 'bilanz': 0.066, 'zusatz': 0.01, 'welche': {}}
+    ch {'innen': 0.174, 'bilanz': 0.15, 'zusatz': 0.82, 'welche': {'y': 0.45, 'd': 0.22, 't': 0.08}}
+    a {'innen': 0.082, 'bilanz': 0.145, 'zusatz': 1.0, 'welche': {'s': 0.51, 'd': 0.21, 't': 0.07, 'sh': 0.06}}
+    l {'innen': 0.072, 'bilanz': 0.037, 'zusatz': 0.94, 'welche': {'o': 0.9, 'a': 0.03}}
+    sh {'innen': 0.071, 'bilanz': 0.11, 'zusatz': 0.76, 'welche': {'y': 0.33, 'd': 0.26, 's': 0.07, 'l': 0.04}}
+    k {'innen': 0.037, 'bilanz': 0.036, 'zusatz': 1.0, 'welche': {'o': 0.61, 'y': 0.32, 'l': 0.06}}
+    d {'innen': 0.032, 'bilanz': 0.106, 'zusatz': 0.03, 'welche': {'o': 0.03}}
+    y {'innen': 0.025, 'bilanz': 0.091, 'zusatz': 0.04, 'welche': {}}
+    t {'innen': 0.019, 'bilanz': 0.039, 'zusatz': 0.32, 'welche': {'y': 0.14, 'o': 0.09, 'd': 0.06}}
+    r {'innen': 0.018, 'bilanz': 0.014, 'zusatz': 1.0, 'welche': {'o': 0.84, 'y': 0.08, 'a': 0.08}}
+    aus K {'n': 885, 'gewinn': {'N': 0, 'NA': 1720, 'S': 947, 'SA': 1973, 'SAR': 1972, 'K': 2409, 'KS': 2346}, 'K_SAR': [321, 556], 'KS_K': [-119, -21], 'KS_SAR': [221, 514]}
+    aus KS {'n': 885, 'gewinn': {'N': 0, 'NA': 1892, 'S': 1567, 'SA': 2533, 'SAR': 2534, 'K': 2583, 'KS': 2854}, 'K_SAR': [-109, 217], 'KS_K': [190, 352], 'KS_SAR': [174, 468]}
+    aus SA {'n': 885, 'gewinn': {'N': 0, 'NA': 2405, 'S': 1476, 'SA': 3165, 'SAR': 3165, 'K': 2475, 'KS': 2860}, 'K_SAR': [-844, -543], 'KS_K': [258, 515], 'KS_SAR': [-433, -182]}

@@ -1,0 +1,18 @@
+VOYNICH-H1-mitte L_anf 512 len_anf 1.16 hap_anf 0.16 senkr 0.50 z -5.5
+VOYNICH-H1-mitte gekuerzt 0.55 L_anf 254 len_anf 1.01 hap_anf -0.03 senkr 0.93 z -1.0
+VOYNICH-H2-mitte L_anf 883 len_anf 1.14 hap_anf 0.16 senkr 0.59 z -6.3
+VOYNICH-H2-mitte gekuerzt 0.53 L_anf 120 len_anf 1.02 hap_anf 0.02 senkr 0.77 z -2.7
+VOYNICH-H3-mitte L_anf 1199 len_anf 1.06 hap_anf 0.20 senkr 0.81 z -2.2
+VOYNICH-H3-mitte gekuerzt 0.61 L_anf 310 len_anf 0.92 hap_anf 0.01 senkr 0.97 z -0.3
+corema-bs1/ab L_anf 271 len_anf 1.01 hap_anf -0.01 senkr 0.95 z -2.0
+corema-bs1/ab gekuerzt 0.04 L_anf 286 len_anf 1.00 hap_anf -0.01 senkr 0.95 z -1.9
+corema-so1/ab L_anf 105 len_anf 1.01 hap_anf 0.06 senkr 0.95 z -0.6
+corema-so1/ab gekuerzt 0.07 L_anf 122 len_anf 0.99 hap_anf 0.03 senkr 1.05 z 0.6
+corema-w1/ab L_anf 130 len_anf 0.91 hap_anf 0.01 senkr 0.77 z -3.3
+corema-w1/ab gekuerzt 0.04 L_anf 126 len_anf 0.90 hap_anf 0.00 senkr 0.78 z -3.1
+corema-wo9/ab L_anf 82 len_anf 1.04 hap_anf 0.03 senkr 0.85 z -2.3
+corema-wo9/ab gekuerzt 0.04 L_anf 87 len_anf 1.03 hap_anf 0.02 senkr 0.81 z -2.9
+lat-BIS-193/ab L_anf 129 len_anf 1.07 hap_anf 0.13 senkr 0.88 z -0.7
+lat-BIS-193/ab gekuerzt 0.12 L_anf 87 len_anf 1.04 hap_anf 0.08 senkr 1.20 z 1.1
+lat-CLM13027/ab L_anf 226 len_anf 0.99 hap_anf 0.14 senkr 0.92 z -0.4
+lat-CLM13027/ab gekuerzt 0.11 L_anf 168 len_anf 0.97 hap_anf 0.09 senkr 0.73 z -1.6

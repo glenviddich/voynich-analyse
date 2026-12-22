@@ -1,0 +1,7 @@
+VOYNICH-H1 1024 2 L_end 281 L_anf 495 max_end 3.2 len_anf 1.14 senkr 0.45 z -6.8 m m p p
+VOYNICH-H1-mitte 662 1 L_end 255 L_anf 492 max_end 3.0 len_anf 1.14 senkr 0.49 z -5.2 m y
+VOYNICH-H2 1108 2 L_end 304 L_anf 985 max_end 7.7 len_anf 1.11 senkr 0.55 z -7.0 m m p p
+VOYNICH-H2-mitte 801 1 L_end 392 L_anf 833 max_end 7.3 len_anf 1.12 senkr 0.58 z -6.0 m y
+VOYNICH-H3 1162 2 L_end 679 L_anf 1381 max_end 7.7 len_anf 1.07 senkr 0.56 z -6.4 m m p s
+VOYNICH-H3-mitte 579 1 L_end 895 L_anf 1169 max_end 8.2 len_anf 1.05 senkr 0.81 z -2.2 m s
+wauchier/ab 4000 9 L_end 171 L_anf 38 max_end 1.7 len_anf 1.00 senkr 1.14 z 2.5 m m n a m u  t r r r r g 

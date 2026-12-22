@@ -110,11 +110,17 @@ def text(name):
                     a,b=r.choice(V),r.choice(V); c=a[:r.randint(1,len(a))]+b[-r.randint(1,len(b)):]
                 if c not in used: used.add(c); return c
         return [[r.choice(code.setdefault(w,[neu() for _ in range(k)]) if w not in code else code[w]) for w in p] for p in base],True
-    if len(m)>1 and m[1]=='naibbe':    # Naibbe-Chiffre (Studie 12) ueber fortlaufendem Klartext
+    if len(m)>1 and m[1].startswith('naibbe'):   # naibbe[78][:Verschreiberanteil]
+        fq=float(m[1].partition(':')[2] or 0); dk=78 if '78' in m[1] else 52    # Naibbe-Chiffre (Studie 12) ueber fortlaufendem Klartext
         sys.path.insert(0,os.environ['CH_SKRIPTE']); import naibbe
-        base=gut('g16439.txt','CONDITUM PARADOXUM') if m[0]=='Apicius' else bib(m[0].partition('+')[0],int(m[0].partition('+')[2] or 0))
-        c=naibbe.ciphertext(base[:60000],sum(LEN),seed=3); 
+        base=gut('g16439.txt','CONDITUM PARADOXUM') if m[0]=='Apicius' else gut('g49513.txt','AMARA DULCIS') if m[0]=='Culpeper' else bib(m[0].partition('+')[0],int(m[0].partition('+')[2] or 0))
+        c=naibbe.ciphertext(base[:60000],sum(LEN),seed=3,deck=dk)
         if len(c)<sum(LEN): c=c+c[:sum(LEN)-len(c)]
+        if fq:
+            r=random.Random(8); gl=[x for y in c[:5000] for x in TOK.findall(y)]
+            def f(x):
+                u=TOK.findall(x); u[r.randrange(len(u))]=r.choice(gl); return ''.join(u)
+            c=[f(x) if r.random()<fq else x for x in c]
         return cut(c),True
     q=float(m[1]) if len(m)>1 else 0
     if m[0].startswith('Culpeper'): ws=gut('g49513.txt','AMARA DULCIS')[int((m[0][8:] or 0)):]

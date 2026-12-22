@@ -59,10 +59,11 @@ controls failed.
 | C16 | Cosmological diagrams / rosettes with the same picture type share more text (exploratory) | face vs other p 0.65; four types p 0.21; rosettes p ≥ 0.44 | [13](../studies/13-stars-cosmology-rosettes/) |
 | C17 | Q20 stars inside a paragraph mark entry-like (gallows-initial) lines | 16.7 % vs 4.4 % (p 0.0003) only under ZL's star-to-line assignment; most stars sit between lines; blind scan check 2/20 on-line stars, p 0.22 (weak power); hint at most | [13](../studies/13-stars-cosmology-rosettes/) (**not confirmed**) |
 | C15 | Naibbe cipher as published (re-implemented, Latin/Italian, 52/78 cards) | no local repetition (Δgain ≈ 0 vs 0.49), edge coupling 0.004 vs 0.143 bit, hapax 0.51 vs 0.70; 9-metric distance 17 | [12](../studies/12-chunaev-copy-metrics/) |
-| C18 | Topics recur across distant pages (word pairs co-occur again) | Voynich 1.005×, p 0.20; 14 plain texts 1.017–1.205×; word codes with up to 8 spellings detected 13/13; Naibbe-type ciphers would hide it | [14](../studies/14-recurring-topics-and-hidden-structure/) |
+| C18 | Topics recur across distant pages (word pairs co-occur again) | Voynich 1.005×, p 0.20; 14 plain texts 1.017–1.205×; word codes with up to 8 spellings detected 13/13; Naibbe-type ciphers hide it (see C22) | [14](../studies/14-recurring-topics-and-hidden-structure/) |
 | C19 | Glyph variants merged by EVA (y, sh, o) carry information | detection 100 %; d (v101 8/7) corrected p ≈ 0.005, a hint at most | [14](../studies/14-recurring-topics-and-hidden-structure/) |
 | C20 | Alphabetical order of Q20 paragraph openings; zodiac labels follow astrological degree tables | second word clusters equally (1.31 vs 1.30); smallest corrected p 0.61 | [14](../studies/14-recurring-topics-and-hidden-structure/) |
 | C21 | *-n* words (daiin, aiin) avoid each other | 0.80 where found, 0.97 (p 0.32) on untouched lines | [14](../studies/14-recurring-topics-and-hidden-structure/) (**not confirmed**) |
+| C22 | Running text behind a word-dissolving homophonic cipher (Naibbe type) | adjacent-pair recurrence C 1.10 (p 0.005, below threshold), 1.06 without split words, vs 1.24–1.94 in 14/14 Naibbe texts; 0/10 false alarms | [14](../studies/14-recurring-topics-and-hidden-structure/) |
 
 ## D. Models
 

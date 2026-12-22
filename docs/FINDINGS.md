@@ -27,6 +27,7 @@ controls failed.
 | A10 | Remaining S2 excess against model G occurs almost only in Currier B | 25/25 channels in B vs 2/25 in A | **internal, not for publication** (relaxed null, controls < 90 %) | [03](../studies/03-channel-search-and-generators/) |
 | A11 | Line starts are unusual against real manuscripts with original line breaks; line ends of hands 1 and 2 are not | line start 501–1391 mbit vs ≤ 494 in about 135 texts; line end 236–857 vs ≤ 492 | line start: prediction confirmed on 79 fresh texts, hand 1 at the boundary; line end: exploratory | [16](../studies/16-real-manuscript-baselines/) |
 | A12 | Line starts contain an extra glyph (21–28 %), but addition alone is not sufficient; the glyph depends on the word it precedes and *ch/sh* words are roughly conserved | addition alone reaches 68–76 % of the gain in all hands; *ch/sh* words with a glyph in front 60–77 % at line start vs 7–9 % inside, totals 33.0/24.6/29.9 % vs 32.2/28.4/26.9 % | insufficiency: pre-registered; glyph before *ch/sh* and balance: found on hands 1–3, **confirmed (pre-registered)** on 115 unused lines of hands 4, 5 and f115r (65 % vs 7 %, p 0.0002); idea: Smith 2021 | [17](../studies/17-line-start-mechanism/) |
+| A13 | Beyond the following word, the opening glyph depends on the glyph directly above, weakly; bare *ch/sh* words concentrate under *q* | p 0.0002 in three outcomes; held-out uncertainty of the extra glyph 2.12 → 2.06 bit; bare *ch/sh* under *q* 28/22/30 % vs 12/2/8 % elsewhere (hands 1–3) | influence: pre-registered on already used lines, **provisional**; *q* pattern: exploratory; vertical pairs: tavie 2024 | [18](../studies/18-line-start-glyph-choice/) |
 
 ## B. Labels and images
 
@@ -71,6 +72,7 @@ controls failed.
 | C25 | Recipe book, ingredient list, name list or heavily abbreviated text behind plain writing, word codes (1–8 spellings) or Naibbe | tests V and W together detect 88/88 control texts; Voynich below threshold in both (V: z 2.7, weakest detected control 3.1) | [16](../studies/16-real-manuscript-baselines/) |
 | C26 | Paragraphs open or close with fixed formulas, as recipes do | no group passes; detection 23/29 recipe books | [16](../studies/16-real-manuscript-baselines/) (**below 90 % power**) |
 | C27 | Line-final *m* is an abbreviation of one particular ending | iin, r, in, l fit equally well (lead 1.00, required 1.58) | [16](../studies/16-real-manuscript-baselines/) (**undecidable**) |
+| C28 | The opening glyph follows from the previous line's end, a paragraph key or regular alternation | p 0.36–0.60, 0.25–0.87, 0.07–0.66 (the last without the all-lines outcome, where it reflects the line above); a rule obeyed by 10 % of lines would be seen among all lines, 20–30 % among *ch/sh* words | [18](../studies/18-line-start-glyph-choice/) |
 
 ## D. Models
 

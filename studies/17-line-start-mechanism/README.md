@@ -74,7 +74,7 @@ three hands were not found in a non-exhaustive web search.
 
 - The rule was found on hands 1–3; the confirmation lines had entered study 04's overall share, though not separately.
 - Some table entries are ambiguous (*ol* may be *o+l* or an ordinary word); the *ch/sh* counts do not depend on them.
-- Influence of the preceding line end on the choice of glyph was not tested.
+- Influence of the preceding line end on the choice of glyph was not tested here; see [study 18](../18-line-start-glyph-choice/).
 
 ## Reproduce
 

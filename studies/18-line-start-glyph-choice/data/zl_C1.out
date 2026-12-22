@@ -1,0 +1,10 @@
+== C (zweites Wort) 3287 {'ckh': 43, 'sh': 515, 'o': 561, 'y': 103, 'k': 123, 'ch': 789, 't': 51, 'cth': 64, 'a': 199, 'd': 164, 'q': 448, 'Rest': 33, 's': 46, 'r': 34, 'l': 114}
+  ende_davor        z   0.9 p 0.17097  
+  wort_davor        z   0.1 p 0.42510  
+  zeichen_darueber  z   1.0 p 0.14898  
+  rest_darueber     z   1.2 p 0.11565  
+  zwei_darueber     z   0.6 p 0.26579  
+  letzte_wahl       z   1.5 p 0.06566  
+  absatz_erstes     z   0.3 p 0.37594  
+  wort2             z  73.1 p 0.00017 *** [('ch', 'ch', 789, 465.4, 35.1), ('sh', 'sh', 515, 248.0, 33.8), ('ch', 'sh', 0, 191.6, -25.0), ('sh', 'ch', 0, 189.0, -24.3), ('o', 'o', 561, 443.5, 18.0), ('cth', 'cth', 64, 20.8, 13.1)]
+  zeichen_darunter  z  -0.1 p 0.52941  

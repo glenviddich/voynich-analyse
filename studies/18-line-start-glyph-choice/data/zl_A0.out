@@ -1,0 +1,13 @@
+== A 992 {'mit': 674, '-': 318}
+  ende_davor        z   0.2 p 0.35844  
+  wort_davor        z   0.1 p 0.42210  
+  zeichen_darueber  z   9.6 p 0.00017 *** [('f:q', '-', 116, 87.1, 6.7), ('f:q', 'mit', 88, 116.9, -6.7), ('m:-', '-', 10, 23.6, -4.0), ('f:s', '-', 10, 15.0, -2.0), ('f:s', 'mit', 46, 41.0, 2.0), ('m:-', 'mit', 46, 37.2, 2.0)]
+  rest_darueber     z   3.7 p 0.00167 *** [('o', '-', 151, 133.8, 3.4), ('o', 'mit', 210, 227.2, -3.4), ('e', '-', 2, 7.6, -3.0), ('e', 'mit', 22, 16.4, 3.0), ('a', '-', 27, 34.4, -2.0), ('a', 'mit', 87, 79.6, 2.0)]
+  zwei_darueber     z   1.2 p 0.12048  
+  letzte_wahl       z  -0.6 p 0.65806  
+  absatz_erstes     z   0.6 p 0.24879  
+  wort2             z   0.5 p 0.26779  
+  zeichen_darunter  z   0.0 p 0.43659  
+   Hand 1 408 {'ende_davor': 0.082, 'wort_davor': 0.5822, 'zeichen_darueber': 0.0355, 'rest_darueber': 0.4793, 'zwei_darueber': 0.1944, 'letzte_wahl': 0.6737, 'absatz_erstes': 0.2459, 'wort2': 0.3458, 'zeichen_darunter': 0.5737}
+   Hand 2 257 {'ende_davor': 0.904, 'wort_davor': 0.7676, 'zeichen_darueber': 0.0005, 'rest_darueber': 0.0005, 'zwei_darueber': 0.049, 'letzte_wahl': 0.5217, 'absatz_erstes': 0.9475, 'wort2': 0.8221, 'zeichen_darunter': 0.8061}
+   Hand 3 264 {'ende_davor': 0.5427, 'wort_davor': 0.4203, 'zeichen_darueber': 0.0055, 'rest_darueber': 0.0135, 'zwei_darueber': 0.8221, 'letzte_wahl': 0.9355, 'absatz_erstes': 0.4268, 'wort2': 0.8381, 'zeichen_darunter': 0.5317}

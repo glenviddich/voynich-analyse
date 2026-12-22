@@ -24,6 +24,7 @@ They are downloaded or placed locally under `data/external/` (git-ignored). Path
 | Brindley visual scores (`all_visual_scores.json`) | Brindley 2026, Zenodo 19372575 | manual (`CC_BRINDLEY`) | 10 |
 | Ou (2026) preprint and code | Research Square rs-9755825; github.com/yangou2012/voynich_stt | read/clone yourself | 11 |
 | Rohonc Codex transcription | Király & Tokai, rechnitzer-kodex.hu | `legacy/…/ktfetch.sh` | legacy |
+| Diplomatic transcriptions with original lines | CoReMA (Graz), Zenodo 8407213, 8362890, 17911438, 7506657, 13757090, 17193069, 17533798 | manual → `data/external/manuscripts/` (`LI_DL`) | 16 |
 
 Check the terms of use of each source before redistributing anything.
 

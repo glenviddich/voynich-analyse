@@ -1,0 +1,42 @@
+VOYNICH-H1-mitte Anteil kuerzbar je Wortplatz [0.55, 0.33, 0.39, 0.39, 0.35]
+VOYNICH-H2-mitte Anteil kuerzbar je Wortplatz [0.53, 0.25, 0.26, 0.26, 0.32]
+VOYNICH-H3-mitte Anteil kuerzbar je Wortplatz [0.61, 0.24, 0.28, 0.35, 0.28]
+VOYNICH-H1-mitte ohne Erstwort L_anf 78 len_anf 1.01 hap_anf 0.04
+VOYNICH-H1-mitte ZUSATZ q0.25 L_anf 26 len_anf 1.08 hap_anf 0.15
+VOYNICH-H1-mitte ZUSATZ q0.25 gekuerzt 0.44 L_anf 113 len_anf 0.94 hap_anf -0.03
+VOYNICH-H1-mitte ZUSATZ q0.5 L_anf 95 len_anf 1.15 hap_anf 0.27
+VOYNICH-H1-mitte ZUSATZ q0.5 gekuerzt 0.51 L_anf 40 len_anf 1.00 hap_anf -0.00
+VOYNICH-H1-mitte ZUSATZ q1.0 L_anf 397 len_anf 1.30 hap_anf 0.40
+VOYNICH-H1-mitte ZUSATZ q1.0 gekuerzt 0.76 L_anf 45 len_anf 1.08 hap_anf 0.03
+VOYNICH-H1-mitte TAUSCH q0.25 L_anf 26 len_anf 1.01 hap_anf 0.10
+VOYNICH-H1-mitte TAUSCH q0.25 gekuerzt 0.39 L_anf 160 len_anf 0.89 hap_anf -0.03
+VOYNICH-H1-mitte TAUSCH q0.5 L_anf 95 len_anf 1.01 hap_anf 0.14
+VOYNICH-H1-mitte TAUSCH q0.5 gekuerzt 0.44 L_anf 232 len_anf 0.87 hap_anf -0.02
+VOYNICH-H1-mitte TAUSCH q1.0 L_anf 397 len_anf 1.01 hap_anf 0.20
+VOYNICH-H1-mitte TAUSCH q1.0 gekuerzt 0.59 L_anf 434 len_anf 0.83 hap_anf -0.02
+VOYNICH-H2-mitte ohne Erstwort L_anf 127 len_anf 0.98 hap_anf -0.03
+VOYNICH-H2-mitte ZUSATZ q0.25 L_anf 86 len_anf 1.04 hap_anf 0.10
+VOYNICH-H2-mitte ZUSATZ q0.25 gekuerzt 0.38 L_anf 77 len_anf 0.95 hap_anf -0.05
+VOYNICH-H2-mitte ZUSATZ q0.5 L_anf 216 len_anf 1.10 hap_anf 0.22
+VOYNICH-H2-mitte ZUSATZ q0.5 gekuerzt 0.55 L_anf 69 len_anf 0.97 hap_anf -0.03
+VOYNICH-H2-mitte ZUSATZ q1.0 L_anf 725 len_anf 1.22 hap_anf 0.44
+VOYNICH-H2-mitte ZUSATZ q1.0 gekuerzt 0.87 L_anf 97 len_anf 1.01 hap_anf -0.02
+VOYNICH-H2-mitte TAUSCH q0.25 L_anf 86 len_anf 0.98 hap_anf 0.06
+VOYNICH-H2-mitte TAUSCH q0.25 gekuerzt 0.31 L_anf 68 len_anf 0.91 hap_anf -0.05
+VOYNICH-H2-mitte TAUSCH q0.5 L_anf 216 len_anf 0.98 hap_anf 0.15
+VOYNICH-H2-mitte TAUSCH q0.5 gekuerzt 0.40 L_anf 122 len_anf 0.89 hap_anf -0.01
+VOYNICH-H2-mitte TAUSCH q1.0 L_anf 725 len_anf 0.98 hap_anf 0.29
+VOYNICH-H2-mitte TAUSCH q1.0 gekuerzt 0.56 L_anf 349 len_anf 0.85 hap_anf 0.03
+VOYNICH-H3-mitte ohne Erstwort L_anf 108 len_anf 0.96 hap_anf 0.03
+VOYNICH-H3-mitte ZUSATZ q0.25 L_anf 184 len_anf 1.01 hap_anf 0.18
+VOYNICH-H3-mitte ZUSATZ q0.25 gekuerzt 0.38 L_anf 109 len_anf 0.92 hap_anf -0.02
+VOYNICH-H3-mitte ZUSATZ q0.5 L_anf 415 len_anf 1.07 hap_anf 0.33
+VOYNICH-H3-mitte ZUSATZ q0.5 gekuerzt 0.50 L_anf 106 len_anf 0.95 hap_anf 0.01
+VOYNICH-H3-mitte ZUSATZ q1.0 L_anf 1323 len_anf 1.19 hap_anf 0.49
+VOYNICH-H3-mitte ZUSATZ q1.0 gekuerzt 0.80 L_anf 116 len_anf 1.01 hap_anf 0.02
+VOYNICH-H3-mitte TAUSCH q0.25 L_anf 184 len_anf 0.96 hap_anf 0.14
+VOYNICH-H3-mitte TAUSCH q0.25 gekuerzt 0.31 L_anf 95 len_anf 0.88 hap_anf 0.02
+VOYNICH-H3-mitte TAUSCH q0.5 L_anf 415 len_anf 0.96 hap_anf 0.22
+VOYNICH-H3-mitte TAUSCH q0.5 gekuerzt 0.35 L_anf 142 len_anf 0.87 hap_anf 0.05
+VOYNICH-H3-mitte TAUSCH q1.0 L_anf 1323 len_anf 0.96 hap_anf 0.29
+VOYNICH-H3-mitte TAUSCH q1.0 gekuerzt 0.46 L_anf 543 len_anf 0.85 hap_anf 0.06

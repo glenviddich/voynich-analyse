@@ -60,6 +60,9 @@ errors only 2 of 4 texts are detected. Kummervold (arXiv 2612.17262) reports adj
 
 ## Interpretation
 
+> **Correction (22 December 2026, [study 16](../16-real-manuscript-baselines/)):** on real recipe manuscripts W detects only 4 of 8.
+> The statement below holds for topical running text; for recipe books the exclusion rests on test V.
+
 If the text had recurring subject matter and stable word spellings, W would have seen it. This is a second,
 independent argument against plain text, letter substitution and word codes. Follow-up V extends it to
 Naibbe-type ciphers. Neither excludes ciphers that additionally blur letter sequences, lists without recurring words, or a text without content. **No study here shows

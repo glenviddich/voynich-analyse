@@ -49,4 +49,4 @@ Wortcodes waren bei uns schon über Kopier-Kennzahlen raus (Studie 12); das hier
 - Literaturabgleich über Websuche, nicht erschöpfend; Mitgliederbereiche im Forum nicht einsehbar.
 
 ## Offen
-- Wort ≠ Klartextwort ist jetzt die einzige Chiffren-Richtung, die W übersteht. Nächster Schritt wäre, W auf Glyphengruppen über Wortgrenzen hinweg umzubauen und an Naibbe zu eichen: Findet er dort das Themen-Signal, kann man Voynich damit prüfen.
+- Erledigt am selben Tag: Test V prüft wortauflösende Chiffren, siehe `ERGEBNIS2_FOLGEN.md` (Naibbe-Typ so gut wie raus).

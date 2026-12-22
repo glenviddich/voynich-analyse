@@ -37,7 +37,8 @@ work. Author: Denis Reiss, with Claude (Anthropic) as analysis tool. Started Oct
   (variant echoes + vocabulary drift + those tables, H5 with a tail of rare parts) match rigidity; H5 is
   our closest model overall (9-metric distance 5.6, 4/8 on Ou's bench), still short on hapax and line end. → [study 12](studies/12-chunaev-copy-metrics/)
 - **No recurring topics.** Words that share a page do not share distant pages again (1.005×, p 0.20), unlike all 14
-  plain-text controls; word codes would show it, ciphers that re-bundle letters would not.
+  plain-text controls; word codes would show it. A second test sees through Naibbe-type ciphers (14/14
+  detected) and finds no comparable trace in the Voynich (C 1.10 vs 1.24–1.94).
   → [study 14](studies/14-recurring-topics-and-hidden-structure/)
 - **No readable channel and no tested cipher family fits.** ~150 feature channels, historical
   ciphers alone and combined, vowel-less writing, per-scribe keys and a two-key nomenclator are

@@ -39,11 +39,30 @@ astrological degree tables (G)?
 | Exploration | every one of 9 languages has a frequent word class that avoids itself in adjacent position (O/E 0–0.54); the Voynich minimum is 0.78 | no function-word-like class |
 | Follow-up | self-avoidance of *-n* words (daiin, aiin): 0.80, p 0.0002 where found, 0.97, p 0.32 on untouched lines | **not confirmed** (detection of the hold-out only ~58 %) |
 
+## Follow-up V: ciphers that dissolve word boundaries
+
+Report (German): [`original-de/ERGEBNIS2_FOLGEN.md`](original-de/ERGEBNIS2_FOLGEN.md). Such ciphers hide topic words, but frequent
+plaintext sequences still produce recurring pairs of adjacent cipher words. Statistic C: excess recurrence (pages ≥ 8 apart)
+of adjacent pairs relative to pairs at distance 4–6. Null: only words with the same first and last glyph are swapped within
+the page, so page vocabulary and edge coupling are preserved exactly. Rules were frozen after calibration, before Voynich.
+
+| Text | C | z |
+|---|---|---|
+| 14 Naibbe ciphertexts (7 languages, both decks, 4 with 20 % errors) | 1.24–1.94 | 4.5–15.3 |
+| **Voynich** | **1.10** | 2.7 (p 0.005, threshold 0.002; Currier A 0.3, B 1.9) |
+| Voynich without short words (< 3 glyphs; not pre-registered) | 1.06 | 1.2 |
+| 10 generator texts (D, H5) | 0.89–1.08 | ≤ 1.5 |
+
+**Verdict:** negative for Naibbe-type ciphers over running text. The raw excess of adjacent pairs (1.21×, z 9, all three main
+hands) is partly clustering and partly split words: "or aiin" alone recurs on 441 distant page pairs against 145 expected. Limits: one
+cipher of this family was tested; stronger homophony, added transposition or list-like content could hide the signal; at 60 %
+errors only 2 of 4 texts are detected. Kummervold (arXiv 2612.17262) reports adjacent-word leakage of Naibbe with another method.
+
 ## Interpretation
 
 If the text had recurring subject matter and stable word spellings, W would have seen it. This is a second,
-independent argument against plain text, letter substitution and word codes. It does not exclude ciphers that
-dissolve word boundaries, lists without recurring words, or a text without content. **No study here shows
+independent argument against plain text, letter substitution and word codes. Follow-up V extends it to
+Naibbe-type ciphers. Neither excludes ciphers that additionally blur letter sequences, lists without recurring words, or a text without content. **No study here shows
 that the manuscript is meaningful, nor that it is meaningless.**
 
 ## Caveats
@@ -60,4 +79,5 @@ that the manuscript is meaningful, nor that it is meaningless.**
 cd studies/14-recurring-topics-and-hidden-structure/scripts
 W_NORMAL=1 python3 w_paare.py "Voynich#11,Voynich#12,Voynich#13,Voynich#14" 250 ../data/w_voynich.json
 python3 f_feinformen.py; python3 q_quoten.py; python3 a_alphabet.py; python3 g_grade.py; python3 z_abstossung.py; python3 z3_pruef.py
+python3 v_folgen.py "Voynich#1,Voynich#2,Voynich#3,Voynich#4" 500 ../data/v_voynich.json   # V_MINLEN=3 drops short words
 ```

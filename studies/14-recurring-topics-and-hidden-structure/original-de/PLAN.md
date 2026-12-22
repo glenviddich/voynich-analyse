@@ -55,3 +55,13 @@ v101 (GC2a) unterscheidet Varianten, die EVA zusammenwirft (z. B. Häkchen von s
 ## Nachtrag 3: W gegen Chiffren mit Mehrfachschreibung (Eichung, Voynich-Wert ist bekannt und bleibt unverändert)
 - Wortcodes mit k = 1, 2, 4, 8 festen Schreibungen je Klartextwort (Formen aus dem Voynich-Wortschatz) und die Naibbe-Chiffre. Klartexte: Latein ab Wort 200.000, Culpeper, Deutsch ab 300.000, Apicius.
 - Lesart: Erkennt der Test eine Chiffre bei z > 2,88, ist sie mit solchen Klartexten durch W ausgeschlossen.
+
+## Nachtrag 4: Test V für wortauflösende Chiffren (nach Eichung an 11 Kontrolltexten, vor dem ersten Blick auf Voynich)
+- Idee: Löst eine Chiffre Wortgrenzen auf, sieht man keine Themenwörter mehr, aber häufige Klartextfolgen erzeugen weiter wiederkehrende FOLGEN benachbarter Chiffrenwörter.
+- Prüfgröße: Wiederholungen des Paars (w_i, w_i+k) in der Zeile auf Seiten >= 8 auseinander, k = 1–6, ohne Doppelungen und Randwörter.
+- Null: innerhalb der Seite nur Wörter mit gleichem ersten und letzten Glyph getauscht. Seitenwortschatz und Randkopplung bleiben exakt erhalten.
+- Eichung: Naibbe k1 1,36–1,67-fach (z 12–27), ab k3 nahe 1. Generator D 1,2–1,4 über ALLE Abstände (Klumpung), H5 ~1.
+- Entscheidungsgröße gegen Klumpung: C = ln(Verhältnis k1) − Mittel ln(Verhältnis k4–k6), z und p aus den Nullläufen.
+- Ja (Sprachspur) = C p < 0,002 und C > 0 in A und B getrennt mit z > 2. Nein nur, wenn Naibbe in >= 90 % der Läufe (andere Klartexte, Decks, 20 % Verschreiber) über p < 0,002 liegt.
+- Ein Ja allein beweist keine Sprache: Eine Grammatik des Wortinneren über die Randglyphen hinaus kann es auch erzeugen. Dann folgen Gegenproben je Hand und mit engerer Formklasse.
+- Vorarbeit: Kummervold (arXiv 2612.17262) meldet, dass Naibbe benachbarte Wörter „verrät“ (Z 5,66), mit anderer Null und ohne Fernwiederholung.

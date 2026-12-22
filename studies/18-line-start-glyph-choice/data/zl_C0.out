@@ -1,0 +1,13 @@
+== C 3338 {'s': 408, 'y': 586, 'd': 618, 'o': 513, 'sh': 185, 'ch': 133, 'q': 501, 't': 220, 'Rest': 37, 'k': 26, 'l': 67, 'p': 44}
+  ende_davor        z  -0.3 p 0.59123  
+  wort_davor        z   0.4 p 0.33028  
+  zeichen_darueber  z  12.6 p 0.00017 *** [('m:q', 'ch', 57, 33.8, 6.4), ('m:q', 'q', 18, 45.2, -6.4), ('m:y', 'd', 114, 78.9, 5.5), ('m:o', 'o', 13, 41.1, -5.4), ('m:o', 'q', 126, 97.5, 5.3), ('m:y', 'q', 35, 58.6, -4.4)]
+  rest_darueber     z   5.0 p 0.00017 *** [('o', 'q', 119, 137.7, -4.4), ('o', 'ch', 75, 58.1, 4.2), ('a', 'd', 72, 90.7, -3.0), ('e', 'Rest', 6, 3.1, 2.7), ('a', 'ch', 4, 9.9, -2.5), ('d', 'ch', 5, 2.4, 2.5)]
+  zwei_darueber     z   1.9 p 0.03683  
+  letzte_wahl       z  10.6 p 0.00017 *** [('m:q', 'ch', 59, 35.2, 6.4), ('m:q', 'q', 23, 48.9, -6.0), ('m:o', 'q', 129, 100.5, 5.2), ('m:o', 'o', 33, 61.7, -5.0), ('m:y', 'd', 134, 101.6, 4.7), ('m:y', 'q', 40, 61.7, -4.0)]
+  absatz_erstes     z  -0.6 p 0.71238  
+  wort2             z   2.9 p 0.00400  [('o', 'd', 84, 107.0, -3.5), ('ch', 'ch', 33, 44.2, -2.8), ('ch', 'd', 154, 137.2, 2.6), ('o', 'p', 16, 10.1, 2.5), ('ch', 'p', 1, 6.2, -2.4), ('d', 'ch', 13, 8.4, 2.3)]
+  zeichen_darunter  z   9.6 p 0.00017 *** [('m:ch', 'q', 57, 33.8, 6.4), ('m:q', 'q', 18, 45.2, -6.4), ('m:d', 'y', 114, 78.9, 5.5), ('m:o', 'o', 13, 41.1, -5.4), ('m:q', 'o', 126, 97.5, 5.3), ('m:q', 'y', 35, 58.6, -4.4)]
+   Hand 1 1234 {'ende_davor': 0.9135, 'wort_davor': 0.037, 'zeichen_darueber': 0.0005, 'rest_darueber': 0.2184, 'zwei_darueber': 0.2159, 'letzte_wahl': 0.0005, 'absatz_erstes': 0.1434, 'wort2': 0.2784, 'zeichen_darunter': 0.0005}
+   Hand 2 1051 {'ende_davor': 0.1904, 'wort_davor': 0.7036, 'zeichen_darueber': 0.0005, 'rest_darueber': 0.006, 'zwei_darueber': 0.6187, 'letzte_wahl': 0.0005, 'absatz_erstes': 0.1599, 'wort2': 0.1639, 'zeichen_darunter': 0.0005}
+   Hand 3 884 {'ende_davor': 0.8866, 'wort_davor': 0.2609, 'zeichen_darueber': 0.0095, 'rest_darueber': 0.2134, 'zwei_darueber': 0.7451, 'letzte_wahl': 0.0155, 'absatz_erstes': 0.6487, 'wort2': 0.3503, 'zeichen_darunter': 0.1104}

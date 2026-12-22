@@ -1,0 +1,60 @@
+== A 992 Unsicherheit ohne alles 908 mbit
+  rand                     Unsicherheit   908  Treffer 0.679 
+  grund                    Unsicherheit   775  Treffer 0.741 
+  +darueber                Unsicherheit   735  Treffer 0.756 ('Gewinn gegen Grundmodell 40', [8, 73])
+  +ende_davor              Unsicherheit   781  Treffer 0.742 ('Gewinn gegen Grundmodell -6', [-16, 3])
+  +darueber+alle_festen    Unsicherheit   771  Treffer 0.741 ('Gewinn gegen Grundmodell 4', [-37, 45])
+  +gleich                  Unsicherheit   775  Treffer 0.741 ('Gewinn gegen Grundmodell 0', [0, 0])
+  darueber gegen gleich 40 [8, 73]
+  mit Zeichen darueber im Grundmodell: {'ende_davor': (-0.8, 0.7817), 'wort_davor': (-0.1, 0.4978), 'rest_darueber': (0.1, 0.4159), 'absatz_erstes': (-0.1, 0.5282), 'wort2': (0.9, 0.1883)}
+  Tafel beob/erw (Grundmodell): oben -> ['-', 'mit']
+       q 116/76.6   88/127.4
+       y  46/51.8  100/94.2 
+       d  46/49.8   91/87.2 
+       o  39/39.9   77/76.1 
+       p  18/20.1   82/79.9 
+       t  16/23.5   81/73.5 
+       s  13/20.1   56/48.9 
+      sh   8/14.2   31/24.8 
+    Rest   7/7.9    28/27.1 
+   Hand 1 mit Zeichen unter q: 0.45 (89), sonst 0.64 (319)
+   Hand 2 mit Zeichen unter q: 0.42 (80), sonst 0.92 (177)
+   Hand 3 mit Zeichen unter q: 0.33 (27), sonst 0.77 (237)
+== B 674 Unsicherheit ohne alles 2179 mbit
+  rand                     Unsicherheit  2179  Treffer 0.303 
+  grund                    Unsicherheit  2120  Treffer 0.430 
+  +darueber                Unsicherheit  2063  Treffer 0.429 ('Gewinn gegen Grundmodell 57', [13, 100])
+  +ende_davor              Unsicherheit  2153  Treffer 0.417 ('Gewinn gegen Grundmodell -33', [-57, -9])
+  +darueber+alle_festen    Unsicherheit  2228  Treffer 0.401 ('Gewinn gegen Grundmodell -108', [-190, -31])
+  +gleich                  Unsicherheit  2104  Treffer 0.434 ('Gewinn gegen Grundmodell 16', [-1, 33])
+  darueber gegen gleich 41 [1, 80]
+  mit Zeichen darueber im Grundmodell: {'ende_davor': (-0.5, 0.6438), 'wort_davor': (0.7, 0.2229), 'rest_darueber': (-1.0, 0.8457), 'absatz_erstes': (-1.0, 0.8384), 'wort2': (1.0, 0.1743)}
+  Tafel beob/erw (Grundmodell): oben -> ['d', 'l', 'o', 's', 't', 'y']
+       y  47/32.7    4/6.3    17/6.3     0/7.3    11/13.3   21/34.1 
+       d  22/30.0   10/6.1     1/4.7    11/6.9    19/11.5   28/31.8 
+       q  38/31.3    4/5.4     5/7.2     7/6.9     2/10.7   32/26.4 
+       p  28/32.9    3/2.6     6/4.7     3/3.9     6/5.6    36/32.4 
+       t  33/29.0    1/4.9     4/4.5     4/4.8     8/9.2    31/28.6 
+       o   8/23.8    4/3.6     0/5.5    12/5.6    14/10.1   39/28.4 
+       s  18/18.9    6/4.1     0/2.3     3/4.5     9/7.6    20/18.6 
+      sh  12/10.4    2/1.3     5/2.6     3/2.3     2/3.0     7/11.4 
+    Rest  11/10.2    1/1.3     2/1.9     2/1.6     2/2.8    10/10.2 
+== C 3338 Unsicherheit ohne alles 3094 mbit
+  rand                     Unsicherheit  3094  Treffer 0.185 
+  grund                    Unsicherheit  1878  Treffer 0.532 
+  +darueber                Unsicherheit  1827  Treffer 0.547 ('Gewinn gegen Grundmodell 51', [34, 68])
+  +ende_davor              Unsicherheit  1893  Treffer 0.533 ('Gewinn gegen Grundmodell -15', [-23, -7])
+  +darueber+alle_festen    Unsicherheit  1913  Treffer 0.538 ('Gewinn gegen Grundmodell -35', [-61, -6])
+  +gleich                  Unsicherheit  1868  Treffer 0.540 ('Gewinn gegen Grundmodell 10', [2, 17])
+  darueber gegen gleich 41 [26, 57]
+  mit Zeichen darueber im Grundmodell: {'ende_davor': (0.2, 0.3885), 'wort_davor': (0.2, 0.4022), 'rest_darueber': (-0.2, 0.5432), 'absatz_erstes': (-0.7, 0.7541), 'wort2': (2.9, 0.0037)}
+  Tafel beob/erw (Grundmodell): oben -> ['Rest', 'ch', 'd', 'k', 'l', 'o', 'p', 'q', 's', 'sh', 't', 'y']
+       d   4/4.8    10/22.5   52/72.4    4/3.5    15/10.3   54/56.4    5/6.2   125/114.4  63/57.9   36/32.7   49/34.4   79/80.5 
+       q   7/6.7    64/26.3   75/64.9    0/3.8     9/11.5   81/73.0    3/6.7    18/50.1   65/58.6   52/38.9    7/32.6   75/82.9 
+       y   5/5.3    21/18.8  118/89.0    8/3.5    10/9.2    95/71.9    1/6.2    35/42.0   30/54.5   25/25.5   32/34.4   60/79.8 
+       o   4/4.1    17/20.9   51/63.8    3/3.9     7/7.2    21/45.6    1/4.1   132/111.6  54/47.2   22/29.8   35/27.6   88/69.4 
+       p   3/4.0     9/9.5    85/91.4    4/3.0     4/5.1    77/74.1    4/3.6    25/26.6   47/44.8    9/9.6    21/20.0   74/70.3 
+       t   8/3.7     5/8.7    81/77.6    2/2.6     4/7.5    67/72.2    9/5.5    20/23.3   41/41.3   11/11.9   14/20.5   84/71.2 
+       s   3/3.5     1/8.7    55/56.9    0/1.6     8/9.0    21/28.1   14/6.8    75/71.7   62/50.4   12/13.6   23/22.9   42/42.9 
+      sh   0/1.4     2/6.6    28/29.0    2/1.5     3/2.3    29/28.1    4/1.5    32/27.1   17/16.7    6/8.6    15/10.7   24/28.5 
+      ch   3/1.4     0/3.4    16/18.3    1/0.6     2/1.9    20/16.1    1/1.0    25/21.4    8/9.7     2/5.3    10/5.4    14/17.6 

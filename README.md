@@ -86,6 +86,7 @@ tools/                  fetch_data.sh (third-party data), env.sh (paths)
 | [15](studies/15-composite-plants-and-herbals/) | Composite plants: swapping parts back; doubly drawn plants versus two herbals (c. 1400–1440) | pre-registered |
 | [16](studies/16-real-manuscript-baselines/) | Real manuscripts as baseline: recipe books and lists, line edges, line-final *m*, paragraph formulas | exploration + pre-registered tests |
 | [17](studies/17-line-start-mechanism/) | Does one extra glyph explain the line start? Addition, selection and substitution compared | pre-registered + exploration |
+| [18](studies/18-line-start-glyph-choice/) | What decides which glyph opens the line? Nine possible influences, among them the previous line end and the glyph above | pre-registered + exploration |
 
 Study numbering starts at 02; the October 2026 survey (in `legacy/`) counts as 01.
 

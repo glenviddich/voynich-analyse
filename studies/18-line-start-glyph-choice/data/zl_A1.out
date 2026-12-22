@@ -1,0 +1,10 @@
+== A (zweites Wort) 1408 {'-': 1304, 'mit': 104}
+  ende_davor        z  -1.1 p 0.89368  
+  wort_davor        z  -0.2 p 0.52708  
+  zeichen_darueber  z  -0.2 p 0.53874  
+  rest_darueber     z  -1.0 p 0.85519  
+  zwei_darueber     z  -0.1 p 0.49942  
+  letzte_wahl       z  -0.2 p 0.46742  
+  absatz_erstes     z   0.7 p 0.22713  
+  wort2             z  57.0 p 0.00017 *** [('l', '-', 0, 41.8, -15.6), ('l', 'mit', 54, 12.2, 15.6), ('ch', '-', 789, 735.1, 13.2), ('ch', 'mit', 0, 53.9, -13.2), ('Rest', '-', 0, 19.0, -9.6), ('Rest', 'mit', 28, 9.0, 9.6)]
+  zeichen_darunter  z  -0.1 p 0.46392  

@@ -1,0 +1,13 @@
+A 992 Counter({'mit': 674, '-': 318})
+  Fehlalarm bei 5 % {'ende_davor': 0.05, 'wort_davor': 0.025, 'zeichen_darueber': 0.075, 'rest_darueber': 0.05, 'zwei_darueber': 0.025, 'letzte_wahl': 0.025, 'absatz_erstes': 0.025, 'wort2': 0.075, 'zeichen_darunter': 0.05} gesamt 0.044
+  Trennschaerfe f=0.1 {'ende_davor': 0.17, 'zeichen_darueber': 0.0, 'letzte_wahl': 0.08}
+  Trennschaerfe f=0.2 {'ende_davor': 0.58, 'zeichen_darueber': 0.58, 'letzte_wahl': 0.58}
+  Trennschaerfe f=0.3 {'ende_davor': 1.0, 'zeichen_darueber': 1.0, 'letzte_wahl': 0.67}
+B 674 Counter({'y': 237, 'd': 234, 't': 77, 's': 46, 'o': 43, 'l': 37})
+  Fehlalarm bei 5 % {'ende_davor': 0.025, 'wort_davor': 0.05, 'zeichen_darueber': 0.025, 'rest_darueber': 0.0, 'zwei_darueber': 0.0, 'letzte_wahl': 0.1, 'absatz_erstes': 0.125, 'wort2': 0.075, 'zeichen_darunter': 0.025} gesamt 0.047
+  Trennschaerfe f=0.1 {'ende_davor': 0.25, 'zeichen_darueber': 0.25, 'letzte_wahl': 0.08}
+  Trennschaerfe f=0.2 {'ende_davor': 1.0, 'zeichen_darueber': 0.83, 'letzte_wahl': 1.0}
+  Trennschaerfe f=0.3 {'ende_davor': 1.0, 'zeichen_darueber': 1.0, 'letzte_wahl': 1.0}
+C 3338 Counter({'d': 618, 'y': 586, 'o': 513, 'q': 501, 's': 408, 't': 220, 'sh': 185, 'ch': 133, 'l': 67, 'p': 44, 'Rest': 37, 'k': 26})
+  Fehlalarm bei 5 % {'ende_davor': 0.025, 'wort_davor': 0.05, 'zeichen_darueber': 0.0, 'rest_darueber': 0.05, 'zwei_darueber': 0.0, 'letzte_wahl': 0.05, 'absatz_erstes': 0.025, 'wort2': 0.0, 'zeichen_darunter': 0.025} gesamt 0.025
+  Trennschaerfe f=0.1 {'ende_davor': 1.0, 'zeichen_darueber': 1.0, 'letzte_wahl': 1.0}

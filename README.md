@@ -85,6 +85,7 @@ tools/                  fetch_data.sh (third-party data), env.sh (paths)
 | [14](studies/14-recurring-topics-and-hidden-structure/) | Recurring topics, glyph variants, line quotas, alphabetical order, degree tables | pre-registered |
 | [15](studies/15-composite-plants-and-herbals/) | Composite plants: swapping parts back; doubly drawn plants versus two herbals (c. 1400–1440) | pre-registered |
 | [16](studies/16-real-manuscript-baselines/) | Real manuscripts as baseline: recipe books and lists, line edges, line-final *m*, paragraph formulas | exploration + pre-registered tests |
+| [17](studies/17-line-start-mechanism/) | Does one extra glyph explain the line start? Addition, selection and substitution compared | pre-registered + exploration |
 
 Study numbering starts at 02; the October 2026 survey (in `legacy/`) counts as 01.
 

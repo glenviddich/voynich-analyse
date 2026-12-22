@@ -26,6 +26,7 @@ controls failed.
 | A9 | At most weak vertical copying from the line above (~2 % of copies), only in B hands | V_phys 1.072 [1.003; 1.143] | undecidable formally (controls biased) | [05](../studies/05-vertical-copying-and-page-seams/) |
 | A10 | Remaining S2 excess against model G occurs almost only in Currier B | 25/25 channels in B vs 2/25 in A | **internal, not for publication** (relaxed null, controls < 90 %) | [03](../studies/03-channel-search-and-generators/) |
 | A11 | Line starts are unusual against real manuscripts with original line breaks; line ends of hands 1 and 2 are not | line start 501–1391 mbit vs ≤ 494 in about 135 texts; line end 236–857 vs ≤ 492 | line start: prediction confirmed on 79 fresh texts, hand 1 at the boundary; line end: exploratory | [16](../studies/16-real-manuscript-baselines/) |
+| A12 | Line starts contain an extra glyph (21–28 %), but addition alone is not sufficient; the glyph depends on the word it precedes and *ch/sh* words are roughly conserved | addition alone reaches 68–76 % of the gain in all hands; *ch/sh* words with a glyph in front 60–77 % at line start vs 7–9 % inside, totals 33.0/24.6/29.9 % vs 32.2/28.4/26.9 % | insufficiency: pre-registered; dependence and balance: **exploratory** (idea: Smith 2021) | [17](../studies/17-line-start-mechanism/) |
 
 ## B. Labels and images
 

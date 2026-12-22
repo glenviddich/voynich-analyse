@@ -64,6 +64,8 @@ controls failed.
 | C20 | Alphabetical order of Q20 paragraph openings; zodiac labels follow astrological degree tables | second word clusters equally (1.31 vs 1.30); smallest corrected p 0.61 | [14](../studies/14-recurring-topics-and-hidden-structure/) |
 | C21 | *-n* words (daiin, aiin) avoid each other | 0.80 where found, 0.97 (p 0.32) on untouched lines | [14](../studies/14-recurring-topics-and-hidden-structure/) (**not confirmed**) |
 | C22 | Running text behind a word-dissolving homophonic cipher (Naibbe type) | adjacent-pair recurrence C 1.10 (p 0.005, below threshold), 1.06 without split words, vs 1.24–1.94 in 14/14 Naibbe texts; 0/10 false alarms | [14](../studies/14-recurring-topics-and-hidden-structure/) |
+| C23 | Herbal drawings can be swapped back into real plants using coarse root/leaf/flower types | even real plants: ~1 % of roots recovered; Voynich fit p 0.60 (detection only 50 %, so no proof either way); page shift p 0.75; leaf and root agree in 6 of 8 comparable herbal/pharma pairs, 2 unclear | [15](../studies/15-composite-plants-and-herbals/) |
+| C24 | The ten doubly drawn plants match Casanatense 459 / Sloane 4016 in leaf and root better than chance | 8/10 vs 7.5, p 0.52 (both books complete); control 7/10, p 0.005, not blind; coarse features, weak relations would be missed | [15](../studies/15-composite-plants-and-herbals/) |
 
 ## D. Models
 

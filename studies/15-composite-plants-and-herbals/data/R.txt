@@ -1,0 +1,8 @@
+f1 f1 f0 p1 p0 r1 k1 f0 f0 w1 w0 f0 w1 r0 f0
+w1 k1 x0 r1 k0 f0 w1 f0 k0 k0 f1 w0 k0 f0 f0
+w0 x0 r0 w1 p0 f0 p0 r0 f1 k0 w1 f0 k1 w1 k1
+f0 f0 w1 r1 k1 f0 x0 k0 r1 r1 w0 w0 r1 r0 f0
+f0 p1 f0 k0 f0 f1 p1 k1 r1 k1 k0 f1 f0 f0 f1
+w1 r1 f0 k0 w1 f0 f1 p0 f0 r1 w1 p1 p1 r0 f1
+p1 w1 f0 w1 r0 f0 w0 w1 f0 w1 k0 w0 p1 p0 p1
+w1 w0 k0 f0 r1 r1 p1 k1 f0 p1 f0 k1 w1 f0 k1

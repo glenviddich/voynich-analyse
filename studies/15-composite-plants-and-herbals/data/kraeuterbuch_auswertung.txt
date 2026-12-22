@@ -1,0 +1,28 @@
+kodierte Bilder 367
+K1 De camomilla richtige Seiten [97, 256] Blatt trifft ['97a', '256a'] Treffer ['97a', '256a'] | Treffer gesamt 14 Blatt gesamt 27
+K2 De herba sancte Marie richtige Seiten [205, 308] Blatt trifft ['308b'] Treffer ['308b'] | Treffer gesamt 23 Blatt gesamt 42
+K3 De vincetosice richtige Seiten [44, 200] Blatt trifft ['200b'] Treffer ['200b'] | Treffer gesamt 24 Blatt gesamt 41
+K4 De epithimo richtige Seiten [92] Blatt trifft [] Treffer [] | Treffer gesamt 8 Blatt gesamt 19
+K5 De cucurbita richtige Seiten [127, 168] Blatt trifft ['127a', '168a'] Treffer [] | Treffer gesamt 9 Blatt gesamt 29
+K6 De acetoso richtige Seiten [315, 333] Blatt trifft ['315b', '333a'] Treffer ['315b', '333a'] | Treffer gesamt 3 Blatt gesamt 7
+K7 De elleboro nigro richtige Seiten [33] Blatt trifft ['33a'] Treffer ['33a'] | Treffer gesamt 4 Blatt gesamt 12
+K8 De herba paralisis richtige Seiten [251, 263] Blatt trifft [] Treffer [] | Treffer gesamt 0 Blatt gesamt 19
+K9 De electerio richtige Seiten [175] Blatt trifft ['175a'] Treffer ['175a'] | Treffer gesamt 3 Blatt gesamt 14
+K10 De gelesia richtige Seiten [38, 252] Blatt trifft ['38a', '252b'] Treffer ['38a', '252b'] | Treffer gesamt 16 Blatt gesamt 35
+K = 7 /10
+V1 Blatt 8 Treffer [('65a', 'Casanatense_459_f.116v.jpg', ['De galanga']), ('290a', 'Casanatense_459_f.089r.jpg', ['De deronici']), ('298a', 'BL_Sloane_4016_f.037r.jpg', ['De deronici', 'De diagridio'])]
+V2 Blatt 65 Treffer [('181a', 'Casanatense_459_f.008r.jpg', ['De agarico'])]
+V3 Blatt 45 Treffer [('87a', 'Casanatense_459_f.004r.jpg', ['De acatia']), ('154a', 'Casanatense_459_f.042r.jpg', ['De brictanica']), ('157b', 'BL_Sloane_4016_f.018v.jpg', ['De bectonica', 'De bistorta', 'De blacte Bizantiis', 'De bleta']), ('167a', 'Casanatense_459_f.078v.jpg', ['De consolida maiori']), ('199a', 'BL_Sloane_4016_f.033v.jpg', ['De consolida maiori', 'De consolida media', 'De consolida minori', 'De corallo']), ('215b', 'BL_Sloane_4016_f.021v.jpg', ['De brusci', 'De buglosa']), ('298b', 'BL_Sloane_4016_f.037r.jpg', ['De deronici', 'De diagridio']), ('302a', 'BL_Sloane_4016_f.017v.jpg', ['De bedeguard', 'De beem'])]
+V4 Blatt 8 Treffer []
+V5 Blatt 24 Treffer [('19a', 'Casanatense_459_f.006r.jpg', ['De adianthos']), ('153a', 'BL_Sloane_4016_f.037v.jpg', ['De diptamo', 'De dragaganto']), ('179a', 'Casanatense_459_f.071r.jpg', ['De cicuta']), ('215a', 'BL_Sloane_4016_f.021v.jpg', ['De brusci', 'De buglosa']), ('275a', 'Casanatense_459_f.267v.jpg', ['De titimallum'])]
+V6 Blatt 19 Treffer [('55a', 'Casanatense_459_f.283r.jpg', ['De viticella']), ('203b', 'BL_Sloane_4016_f.106v.jpg', ['De viticella'])]
+V7 Blatt 24 Treffer []
+V8 Blatt 32 Treffer [('94a', 'BL_Sloane_4016_f.005r.jpg', ['De anthora', 'De appio', 'De appio ranino', 'De appio riso'])]
+V9 Blatt 4 Treffer []
+V10 Blatt 43 Treffer []
+V Pflanzen mit Treffer 6 Zufall 5.49815 p 0.5072549274507255 | Bildtreffer 20 Zufall 16.20325 p 0.25456745432545674
+K Pflanzen mit Treffer 9 Zufall 8.59981 p 0.5619343806561934 | Bildtreffer 104 Zufall 79.95196 p 0.007619923800761992
+EXPLORATIV beide Bücher V {'V1': ['De deronici'], 'V3': ['De consolida maiori'], 'V6': ['De viticella']} Zufall 1.40008 p 0.123757524849503
+EXPLORATIV beide Bücher K {'K1': ['De calacanta', 'De camomilla', 'De carvi'], 'K2': ['De ambroxiana', 'De camepitheos', 'De candellaria', 'De urtica', 'De viperina'], 'K3': ['De auricula muris', 'De granorum solis', 'De gratiadeo', 'De ipericon'], 'K5': ['De viola'], 'K6': ['De acetoso'], 'K7': ['De gariofilata'], 'K10': ['De gelesia']} Zufall 5.49948 p 0.15429691406171878
+K mit vertauschten Wurzeln: Mittel 3.40618 p(>=7) 0.004679906401871963
+K mit vertauschter ganzer Pflanze: Mittel 1.1966 max 6 Anteil>=7 0.0

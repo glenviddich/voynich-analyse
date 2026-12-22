@@ -18,7 +18,8 @@ They are downloaded or placed locally under `data/external/` (git-ignored). Path
 | Parallel Bible corpus (19 languages) | christos-c/bible-corpus (GitHub) | `tools/fetch_data.sh` → `data/external/bib/` | 02, 03, 07, 11, 12 |
 | Latin plain texts (Beda, Cato, Caesar, Apicius, Columella) | The Latin Library | manual → `data/external/corp/` | 02, 05 |
 | Arabic (Quran), Hebrew Bible, other plain texts for abjad tests | public-domain editions | manual → `data/external/lang/` | 02 |
-| Beinecke MS 408 images | Yale Beinecke Library IIIF | scripts download on demand | 06, 08, 09, 10, 13 |
+| Beinecke MS 408 images | Yale Beinecke Library IIIF | scripts download on demand | 06, 08, 09, 10, 13, 15 |
+| Herbals Casanatense 459, Sloane 4016, Egerton 747 (images) | Wikimedia Commons; Library of Congress item 2021667882; British Library | `studies/15…/scripts/kraeuterbuch_laden.py` (Commons part), rest manual | 15 (viewing only) |
 | Stolfi zodiac tables, Report 091 | J. Stolfi, unicamp.br | manual → `data/external/stolfi/` (`BL_STOLFI`) | 06 |
 | Brindley visual scores (`all_visual_scores.json`) | Brindley 2026, Zenodo 19372575 | manual (`CC_BRINDLEY`) | 10 |
 | Ou (2026) preprint and code | Research Square rs-9755825; github.com/yangou2012/voynich_stt | read/clone yourself | 11 |
@@ -30,7 +31,7 @@ Check the terms of use of each source before redistributing anything.
 
 | Data | Where | Notes |
 |---|---|---|
-| Image codings (pharma, zodiac, herbal, bio quire) | `studies/06…/data`, `08…/data`, `09…/data`, `10…/data` | AI coders; frozen with timestamps / SHA-256 before analysis |
+| Image codings (pharma, zodiac, herbal, bio quire) | `studies/06…/data`, `08…/data`, `09…/data`, `10…/data`, `15…/data` | AI coders; frozen with timestamps / SHA-256 before analysis |
 | Test outputs (`*.json`, `*.out`) | `studies/*/data`, `studies/*/scripts` | as produced by the runs reported |
 | Ou baseline statistics | `studies/11…/data/ou_baseline_stats.json` | numbers only |
 | Legacy ratings and own transcriptions | `legacy/2026-10-initial-survey/` | e.g. 13 entries of UVM MS 2 |

@@ -40,6 +40,10 @@ work. Author: Denis Reiss, with Claude (Anthropic) as analysis tool. Started Oct
   plain-text controls; word codes would show it. A second test sees through Naibbe-type ciphers (14/14
   detected) and finds no comparable trace in the Voynich (C 1.10 vs 1.24–1.94).
   → [study 14](studies/14-recurring-topics-and-hidden-structure/)
+- **Swapping plant parts back does not yield real plants, and two Lombard herbals match no better than chance.** Coarse shapes
+  cannot solve the puzzle even for real plants; leaf and root stay together where a plant is drawn twice. Against the complete
+  Casanatense 459 and Sloane 4016, 8 of 10 plants find a match, 7.5 by chance (p 0.52).
+  → [study 15](studies/15-composite-plants-and-herbals/)
 - **No readable channel and no tested cipher family fits.** ~150 feature channels, historical
   ciphers alone and combined, vowel-less writing, per-scribe keys and a two-key nomenclator are
   excluded; no copy or sub-vocabulary generator reproduces the word-building rigidity (h2/h1 0.556).
@@ -76,6 +80,7 @@ tools/                  fetch_data.sh (third-party data), env.sh (paths)
 | [12](studies/12-chunaev-copy-metrics/) | Generators versus Chunaev's copy metrics; Naibbe re-implementation; models H/H3/H4/H5 | re-implementation |
 | [13](studies/13-stars-cosmology-rosettes/) | Words versus images II: Q20 stars (placement, ray count), cosmological diagrams, rosettes; blind star-to-line check | pre-registered |
 | [14](studies/14-recurring-topics-and-hidden-structure/) | Recurring topics, glyph variants, line quotas, alphabetical order, degree tables | pre-registered |
+| [15](studies/15-composite-plants-and-herbals/) | Composite plants: swapping parts back; doubly drawn plants versus two herbals (c. 1400–1440) | pre-registered |
 
 Study numbering starts at 02; the October 2026 survey (in `legacy/`) counts as 01.
 
